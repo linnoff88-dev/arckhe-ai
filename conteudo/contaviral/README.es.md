@@ -6,7 +6,7 @@
 
 ## Qué es
 
-contaviral hace, solo, videos cortos (9:16) con el resumen de lo que dijeron los 10 mayores canales brasileños de contabilidad e impuestos de YouTube: nuevas leyes y ordenanzas, la Reforma Tributaria brasileña (IBS y CBS, los nuevos impuestos sobre el consumo, e Imposto Seletivo, el impuesto selectivo) y su impacto en las empresas, MEI (régimen brasileño de microemprendedor individual) y Simples Nacional (régimen tributario simplificado para pequeñas empresas), impuesto sobre la renta, obligaciones fiscales (SPED, facturas), IA en los despachos contables y oportunidades para contadores. Mira los videos a través de la transcripción, separa los números y los hechos con la fuente de cada uno y arma un video con números grandes, sellos (MUDOU A REGRA (cambió la regla), PROPOSTA (propuesta), PRAZO (plazo), ALERTA) y Arckhé comentando (avatar). Una propuesta se trata como propuesta, la política no tiene bando y nada se convierte en consejo: no sustituye la orientación de un contador. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen. Es hermano de [futviral](https://github.com/inematds/futviral), de [advviral](https://github.com/inematds/advviral), de [saudeviral](https://github.com/inematds/saudeviral) y de [finviral](https://github.com/inematds/finviral) (mismo motor, otro tema).
+contaviral hace, solo, videos cortos (9:16) con el resumen de lo que dijeron los 10 mayores canales brasileños de contabilidad e impuestos de YouTube: nuevas leyes y ordenanzas, la Reforma Tributaria brasileña (IBS y CBS, los nuevos impuestos sobre el consumo, e Imposto Seletivo, el impuesto selectivo) y su impacto en las empresas, MEI (régimen brasileño de microemprendedor individual) y Simples Nacional (régimen tributario simplificado para pequeñas empresas), impuesto sobre la renta, obligaciones fiscales (SPED, facturas), IA en los despachos contables y oportunidades para contadores. Mira los videos a través de la transcripción, separa los números y los hechos con la fuente de cada uno y arma un video con números grandes, sellos (MUDOU A REGRA (cambió la regla), PROPOSTA (propuesta), PRAZO (plazo), ALERTA) y ARCKHÉ comentando (avatar). Una propuesta se trata como propuesta, la política no tiene bando y nada se convierte en consejo: no sustituye la orientación de un contador. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen. Es hermano de [futviral](https://github.com/linnoff88-dev/futviral), de [advviral](https://github.com/linnoff88-dev/advviral), de [saudeviral](https://github.com/linnoff88-dev/saudeviral) y de [finviral](https://github.com/linnoff88-dev/finviral) (mismo motor, otro tema).
 
 ## 📖 Guía de uso
 
@@ -14,7 +14,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 
 ## Los 10 canales
 
-Elegidos el 27/10/2026 con medición propia (yt-dlp, mediana de vistas de los últimos 15 videos, canal activo y hablado), a partir de la lista de Arckhé. Detalles en [`pesquisa/canais.md`](pesquisa/canais.md) (en portugués); lista viva en `canais.json`.
+Elegidos el 27/10/2026 con medición propia (yt-dlp, mediana de vistas de los últimos 15 videos, canal activo y hablado), a partir de la lista de ARCKHÉ. Detalles en [`pesquisa/canais.md`](pesquisa/canais.md) (en portugués); lista viva en `canais.json`.
 
 Central do Microempreendedor · Sua Contadora · Flávia Holanda Gaeta · Gerando Empreendedores · Tenha Renda · Econet Editora · Receita Federal · Contabilidade Facilitada · Fellipe Guerra · Paulo Henrique Pêgas (IPECRJ TV).
 
@@ -27,11 +27,11 @@ Central do Microempreendedor · Sua Contadora · Flávia Holanda Gaeta · Gerand
 | 3 | Toma el subtítulo de YouTube; si no lo hay, descarga el audio y lo transcribe localmente (arckhevoz, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ⚙️ script |
 | 4 | Escribe `base.md` (hecho + fragmento literal), `roteiro.json` y `legenda.txt` | `claude -p` con `auto/roteiro.md` | 🤖 `claude -p` |
 | 5 | Verifica fragmentos, números escritos en letras, 5+ temas y el aviso "No sustituye la orientación de un contador"; 1 corrección | `auto/checar.py` | ⚙️ script |
-| 6 | Avatar de Arckhé en el estudio HeyGen (suscripción); si falla, foto + voz de Arckhé | `motor/avatar_heygen.sh` / `motor/narrar.py` | ⚙️ script |
+| 6 | Avatar de ARCKHÉ en el estudio HeyGen (suscripción); si falla, foto + voz de ARCKHÉ | `motor/avatar_heygen.sh` / `motor/narrar.py` | ⚙️ script |
 | 7 | Renderiza el video (palco.html cuadro a cuadro) y compone el avatar | `motor/gerar_cena.py` + `motor/compor_avatar.sh` | ⚙️ script |
 | 8 | Generación a las 10 h: el video va al bot como vista previa. Desde las 12 h el Radar Viral publica en YouTube **Radar Viral (lives24)** y se manda el enlace al bot (`touch <edición>/SEGURAR` lo retiene) | `auto/publicar.sh` + `auto/publicar-pendente.sh` (yt-pubx) | ⚙️ timer 10:00 / 13:00 |
 | 9 | Sáb/dom: largo 16:9 "La semana explicada" | `auto/roteiro-longo.md` → `auto/longo.sh` | 🤖 + ⚙️ |
-| 10 | Aprobar el formato, incluir/quitar canales, activar la agenda | `canais.json`, `systemd/` | 🧠 sesión con Arckhé |
+| 10 | Aprobar el formato, incluir/quitar canales, activar la agenda | `canais.json`, `systemd/` | 🧠 sesión con ARCKHÉ |
 
 Ronda a mano (siempre con `systemd-run --user`, con `PATH` incluyendo `~/.npm-global/bin` y `DISPLAY=:99`, como en `systemd/*.service`):
 
@@ -50,7 +50,7 @@ Agenda (`systemd/contaviral-*.timer`): generación a las 10:00 (diario lun–vie
 - Ley, instrucción normativa, ordenanza, alícuota, plazo y valor solo tal como están en el habla del influencer.
 - Una propuesta, un proyecto o una reglamentación pendiente no es una regla vigente (sello PROPOSTA, propuesta).
 - Política sin bando; la publicidad del influencer (curso, mentoría, despacho) no entra; "paga menos impuestos" no se convierte en titular.
-- Habla en el tono de Arckhé, directo al espectador, con los números escritos en letras. Al final: pregunta para comentar y CTA de linnoff88-dev.github.io/arckhe-ai.
+- Habla en el tono de ARCKHÉ, directo al espectador, con los números escritos en letras. Al final: pregunta para comentar y CTA de https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 - HeyGen solo por el estudio de la suscripción. La oferta de cambio de plan siempre se rechaza.
 
 ## Licencia

@@ -6,7 +6,7 @@
 
 ## What it is
 
-gitbombando automatically creates a vertical reel (9:16) called **Bombando no GitHub** every day (published at 11:00) and two Instagram carousels: **Top 10 do GitHub** (14:00) and **Top da área** (18:00, one area per weekday). The reel shows the 10 projects that gained the most stars on GitHub that day, in a countdown from #10 to #1. Each project appears on a card with its position, the owner's photo, what it does in plain Portuguese, and the number of stars, with a counter and chart below. Arckhé's avatar presents everything with a strong hook and closes by asking for a comment. On Sundays, the Top 10 of the week is also published, and on the 1st, the Top 10 of the month. The video goes to YouTube (channel lives4), Instagram and TikTok @arckhe.tds, Arckhé's bot, and a pinned topic in the ARCKHÉ.TOOLS group on Telegram. The carousels go to Instagram and TikTok @arckhe.tds and a pinned topic in the ARCKHÉ.DEV group on Telegram. It's for anyone who wants to know what's trending in technology without reading English or code. It runs on Arckhé's machine (Python, Node, Codex, Claude Code, and a HeyGen subscription).
+gitbombando automatically creates a vertical reel (9:16) called **Bombando no GitHub** every day (published at 11:00) and two Instagram carousels: **Top 10 do GitHub** (14:00) and **Top da área** (18:00, one area per weekday). The reel shows the 10 projects that gained the most stars on GitHub that day, in a countdown from #10 to #1. Each project appears on a card with its position, the owner's photo, what it does in plain Portuguese, and the number of stars, with a counter and chart below. ARCKHÉ's avatar presents everything with a strong hook and closes by asking for a comment. On Sundays, the Top 10 of the week is also published, and on the 1st, the Top 10 of the month. The video goes to YouTube (channel lives4), Instagram and TikTok @arckhe.tds, ARCKHÉ's bot, and a pinned topic in the ARCKHÉ.TOOLS group on Telegram. The carousels go to Instagram and TikTok @arckhe.tds and a pinned topic in the ARCKHÉ.DEV group on Telegram. It's for anyone who wants to know what's trending in technology without reading English or code. It runs on ARCKHÉ's machine (Python, Node, Codex, Claude Code, and a HeyGen subscription).
 
 ## 📖 User guide
 
@@ -16,7 +16,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 
 ## The process, from start to finish (13 steps)
 
-🧠 = session with Arckhé (uses tokens) · ⚙️ = script/timer (zero tokens) · 🤖 = short `claude -p` (new session)
+🧠 = session with ARCKHÉ (uses tokens) · ⚙️ = script/timer (zero tokens) · 🤖 = short `claude -p` (new session)
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
@@ -24,12 +24,12 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 | 1 | Schedule | `gitbombando.timer` at **06:30** → `auto/rodar.sh <dia>` (generates while the HeyGen studio is free): the daily one, always published at **11 AM** (`GB_PUBLICAR_AS`); on Sundays, after that, the weekly one, and on the 1st, the monthly one, which come out as soon as they're ready (early afternoon) | ⚙️ |
 | 2 | Collection | `coleta/trending.py <pasta> dia\|semana\|mes`: GitHub Trending page + GitHub API (description, README, language, stars, owner's photo); Top 10 ranked by stars gained → `pesquisa/top10.json` | ⚙️ |
 | 3 | Script | `claude -p` with `auto/roteiro.md` writes `ficha.yaml`: sensational hook with the strongest fact, overview, #10 → #1, final question | 🤖 |
-| 4 | Script gate | `python3 gb.py checar <pasta>`: 13 parts in order, correct projects, 1,300–2,500 characters, headline ≤ 6 words, no numerals in spoken lines, "you", CTA only linnoff88-dev.github.io/arckhe-ai | ⚙️ |
-| 5 | Avatar + images | `gb.py fazer`: sends the script to the HeyGen studio (subscription; Arckhé's authorization in place, 28/10/2026) and, at the same time, creates the headline cover (Codex), ranking, 10 cards, and linnoff88-dev.github.io/arckhe-ai screenshot | ⚙️ |
+| 4 | Script gate | `python3 gb.py checar <pasta>`: 13 parts in order, correct projects, 1,300–2,500 characters, headline ≤ 6 words, no numerals in spoken lines, "you", CTA only https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai | ⚙️ |
+| 5 | Avatar + images | `gb.py fazer`: sends the script to the HeyGen studio (subscription; ARCKHÉ's authorization in place, 28/10/2026) and, at the same time, creates the headline cover (Codex), ranking, 10 cards, and https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai screenshot | ⚙️ |
 | 6 | Assembly | Timing for each word (Whisper), pacing (~182 words/min, pause before #1), scene with counter and chart for each project, render in the news broadcast engine | ⚙️ |
 | 7 | Review | `claude -p` with `auto/revisor.md` reads the 18-frame sheet: approved means it continues; rejected means it stops and notifies in v3 | 🤖 |
 | 8 | Publish | `gb.py publicar`: YouTube **lives4** (yt-pubx, title with #Shorts, links to all 10 in the description) → bot **v3** → pinned topic **BOMBANDO NO GITHUB** in ARCKHÉ.TOOLS | ⚙️ |
-| 8b | Metritds | `auto/metritds.sh <pasta>`: uploads the video to the repo's `social` release and schedules it (now + 10 min) on **Instagram + TikTok arckhe.tds** through the Metricool account for inematds (connector `metricool-inematds`, via `claude -p`); blue notification in v3 | 🤖 |
+| 8b | Metritds | `auto/metritds.sh <pasta>`: uploads the video to the repo's `social` release and schedules it (now + 10 min) on **Instagram + TikTok arckhe.tds** through the Metricool account for linnoff88-dev (connector `metricool-linnoff88-dev`, via `claude -p`); blue notification in v3 | 🤖 |
 | 9 | Save | git commit + push (script, data, and history; media stays out) | ⚙️ |
 | 10 | Top 10 carousel | `gitbombando-carrossel-top10` timer at 12:45 → `auto/carrossel.sh <dia> top10` (publishes at **14:00**): reuses the video collection; `claude -p` with `carrossel/textos.md` writes the hook, "what it is", 2 benefits, and each project's workflow; screenshot of each project taken from its README (`carrossel/prints.py`); 12 slides 1080×1350 (`carrossel/render.mjs`); copy and design gates; reviewer `claude -p` (`carrossel/revisor.md`) | ⚙️🤖 |
 | 11 | Area carousel | `gitbombando-carrossel-area` timer at 16:45 → `auto/carrossel.sh <dia> area` (publishes at **18:00**): `carrossel/area.py` searches GitHub for repositories in the day's area created in the last 120 days, ranked by stars per day, without repeating those from the last 8 weeks and excluding adult content; then follows the same process as step 10 with 8 projects | ⚙️🤖 |
@@ -55,7 +55,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando.timer gitbom
 - **Each project:** card with `#position`, owner's photo, name, what it does in Portuguese, language, total stars, and creation
   date. Below, the counter for stars gained reaches the number at the moment it's spoken, and the chart shows the hourly curve
   (day) or daily curve (week/month) when snapshots are available, or "before × now" with growth as a %.
-- **Closing:** question in a red box, the gesture of a comment being typed, and the linnoff88-dev.github.io/arckhe-ai pill.
+- **Closing:** question in a red box, the gesture of a comment being typed, and the https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai pill.
 
 ## The carousels
 
@@ -63,7 +63,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando.timer gitbom
   the total stars.
 - **One slide per project** (starting at #1): position, name, 2-line hook, README screenshot with stars gained, "What it
   is", 2 benefits, "how to use" in 3 steps, and repository link with total stars.
-- **Closing:** "links are in the caption", the list of projects, the day's schedule, and linnoff88-dev.github.io/arckhe-ai. The caption includes the links.
+- **Closing:** "links are in the caption", the list of projects, the day's schedule, and https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai. The caption includes the links.
 - **Areas:** Monday AI agents · Tuesday Claude Code and MCP · Wednesday AI for video and images · Thursday security · Friday
   automation · Saturday web development and apps · Sunday AI on your PC (`carrossel/area.py`, `AREAS`).
 

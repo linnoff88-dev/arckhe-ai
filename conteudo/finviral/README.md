@@ -1,11 +1,11 @@
 # finviral
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [inematds/finviral](https://github.com/inematds/finviral) (licença MIT preservada). Rebranding Arckhé AI.
+Adaptado do projeto original [linnoff88-dev/finviral](https://github.com/linnoff88-dev/finviral) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![finviral — Radar Financeiro](guia/assets/banner.jpg)](https://inematds.github.io/finviral/guia/)
+[![finviral — Radar Financeiro](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ O finviral é um sistema que faz, sozinho, vídeos curtos (9:16) sobre o que os 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/finviral/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
 
 ## Como funciona
 
@@ -78,7 +78,7 @@ Se aparecer em destaque outro nome consolidado e confiável, o sistema sugere a 
 - Só entra número que está na transcrição, com a fonte (canal, data, título) na tela. Não é recomendação de investimento.
 - Eleição e política: o vídeo relata o que cada um disse, sempre atribuído, sem tomar lado.
 - Fala no tom do Nei, tratando por "você", com números e anos por extenso.
-- Fim: gancho de comentário e CTA de gestão de agentes de IA no linnoff88-dev.github.io/arckhe-ai.
+- Fim: gancho de comentário e CTA de gestão de agentes de IA no https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 - HeyGen só pelo estúdio da assinatura. A oferta de troca de plano é sempre recusada.
 
 ## Requisitos

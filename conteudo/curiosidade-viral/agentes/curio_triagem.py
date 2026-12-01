@@ -96,7 +96,7 @@ def main():
     if not a or a[0] in ("-h", "--help", "--ajuda"):
         print(__doc__)
         sys.exit(0)
-    link = a[a.index("--link") + 1] if "--link" in a else "https://linnoff88-dev.github.io/arckhe-ai"
+    link = a[a.index("--link") + 1] if "--link" in a else "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai"
     est = Path(a[a.index("--estado") + 1]) if "--estado" in a else None
     vistos = json.loads(est.read_text())["vistos"] if est and est.exists() else []
     r = triar(json.load(open(a[0], encoding="utf-8")), link, vistos)

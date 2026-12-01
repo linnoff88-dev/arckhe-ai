@@ -1,6 +1,6 @@
 # Influenciadores de direito do Brasil no YouTube — pesquisa de 13/10/2026
 
-Base da lista do advviral (`canais.json`). Pedido da Arckhé: "os principais juristas e pessoas de direito, que viralizam e que agregam para as pessoas".
+Base da lista do advviral (`canais.json`). Pedido da ARCKHÉ: "os principais juristas e pessoas de direito, que viralizam e que agregam para as pessoas".
 
 ## Como foi medido
 

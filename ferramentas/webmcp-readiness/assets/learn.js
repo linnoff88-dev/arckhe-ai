@@ -1,7 +1,7 @@
 /*!
- * Arckhé learn.js — camada de aprendizagem v2 (formato-curso-v2)
+ * ARCKHÉ learn.js — camada de aprendizagem v2 (formato-curso-v2)
  * ------------------------------------------------------------------
- * Namespace unico: window.Arckhé (IIFE inline, sem build, sem deps).
+ * Namespace unico: window.ARCKHÉ (IIFE inline, sem build, sem deps).
  * Enhancement progressivo: se isto quebrar ou o localStorage estiver
  * bloqueado, o curso continua 100% legivel. Toda I/O em wrappers
  * no-throw; falha sempre para o estado seguro. Modelo de dados = §1
@@ -18,8 +18,8 @@
 (function (window, document) {
   'use strict';
 
-  // Idempotencia dura: se ja existe um Arckhé inicializado, nao recria.
-  if (window.Arckhé && window.ARCKHÉ.__core) {
+  // Idempotencia dura: se ja existe um ARCKHÉ inicializado, nao recria.
+  if (window.ARCKHÉ && window.ARCKHÉ.__core) {
     return;
   }
 
@@ -49,7 +49,7 @@
     fontScale: 100,          // 100 | 112 | 125
     lineWidth: 68,           // 60 | 68 | 75  (ch)
     leading: 1.7,            // 1.45 | 1.7
-    accent: 'emerald',       // slug de trilha Arckhé
+    accent: 'emerald',       // slug de trilha ARCKHÉ
     reducedMotionOverride: null // null | true | false
   };
 
@@ -67,7 +67,7 @@
   var FONT_SCALES = [100, 112, 125];
   var LINE_WIDTHS = [60, 68, 75];
   var LEADINGS = [1.45, 1.7];
-  // Paleta travada nas 6 trilhas Arckhé (h,s,l por slug). So afeta componentes novos.
+  // Paleta travada nas 6 trilhas ARCKHÉ (h,s,l por slug). So afeta componentes novos.
   var ACCENTS = {
     emerald: { h: 152, s: 76, l: 45 },
     blue: { h: 217, s: 91, l: 60 },
@@ -109,7 +109,7 @@
       var v = JSON.parse(str);
       return (v == null) ? fallback : v;
     } catch (e) {
-      warn('[Arckhé] JSON corrompido, usando fallback:', e);
+      warn('[ARCKHÉ] JSON corrompido, usando fallback:', e);
       return fallback;
     }
   }
@@ -137,7 +137,7 @@
     try {
       return window.localStorage.getItem(key);
     } catch (e) {
-      warn('[Arckhé] getItem falhou:', e);
+      warn('[ARCKHÉ] getItem falhou:', e);
       return null;
     }
   }
@@ -155,7 +155,7 @@
       return true;
     } catch (e) {
       // Cota estourada: mantem estado anterior, sugere export, segue legivel.
-      warn('[Arckhé] setItem falhou (cota?):', e);
+      warn('[ARCKHÉ] setItem falhou (cota?):', e);
       notify('Armazenamento cheio. Exporte sua jornada para nao perder dados.', 'warn');
       return false;
     }
@@ -171,7 +171,7 @@
       delete S.mem[key];
       return true;
     } catch (e) {
-      warn('[Arckhé] removeItem falhou:', e);
+      warn('[ARCKHÉ] removeItem falhou:', e);
       return false;
     }
   }
@@ -195,7 +195,7 @@
     try {
       str = JSON.stringify(obj);
     } catch (e) {
-      warn('[Arckhé] JSON.stringify falhou:', e);
+      warn('[ARCKHÉ] JSON.stringify falhou:', e);
       return false;
     }
     return rawSet(key, str);
@@ -206,7 +206,7 @@
     if (S.debouncers[name]) clearTimeout(S.debouncers[name]);
     S.debouncers[name] = setTimeout(function () {
       S.debouncers[name] = null;
-      try { fn(); } catch (e) { warn('[Arckhé] debounce cb erro:', e); }
+      try { fn(); } catch (e) { warn('[ARCKHÉ] debounce cb erro:', e); }
     }, wait);
   }
 
@@ -237,7 +237,7 @@
         setTimeout(function () { try { host.removeChild(t); } catch (e) {} }, 400);
       }, 3200);
     } catch (e) {
-      warn('[Arckhé] notify:', msg);
+      warn('[ARCKHÉ] notify:', msg);
     }
   }
 
@@ -272,7 +272,7 @@
         ev.initCustomEvent('arckhe:' + name, true, false, detail || {});
       }
       (document || window).dispatchEvent(ev);
-    } catch (e) { warn('[Arckhé] emit falhou:', name, e); }
+    } catch (e) { warn('[ARCKHÉ] emit falhou:', name, e); }
   }
 
   // ===================================================================
@@ -427,7 +427,7 @@
       if (p.reducedMotionOverride === true) html.setAttribute('data-reduced-motion', 'reduce');
       else html.removeAttribute('data-reduced-motion');
     } catch (e) {
-      warn('[Arckhé] applyPrefs:', e);
+      warn('[ARCKHÉ] applyPrefs:', e);
     }
     return p;
   }
@@ -435,7 +435,7 @@
   function setPref(k, val) {
     var p = getPrefs();
     if (!Object.prototype.hasOwnProperty.call(PREFS_DEFAULTS, k)) {
-      warn('[Arckhé] setPref: chave desconhecida', k);
+      warn('[ARCKHÉ] setPref: chave desconhecida', k);
       return p;
     }
     p[k] = val;
@@ -455,7 +455,7 @@
     else if (k === 'lineWidth') list = LINE_WIDTHS;
     else if (k === 'leading') list = LEADINGS;
     else if (k === 'accent') list = ACCENT_ORDER;
-    if (!list) { warn('[Arckhé] cyclePref: chave nao-ciclavel', k); return p; }
+    if (!list) { warn('[ARCKHÉ] cyclePref: chave nao-ciclavel', k); return p; }
     cur = p[k];
     idx = list.indexOf(typeof cur === 'number' ? +cur : cur);
     var next = list[(idx + 1 + list.length) % list.length];
@@ -513,7 +513,7 @@
   // ---- Manifesto do curso (agregacao cross-pagina de progresso) ----
   // Cada pagina pode declarar a estrutura COMPLETA do curso via
   //   <script type="application/json" data-arckhe-manifest>{...}</script>
-  // ou window.Arckhé_MANIFEST. Sem manifesto, o progresso degrada para o DOM
+  // ou window.ARCKHÉ_MANIFEST. Sem manifesto, o progresso degrada para o DOM
   // da pagina atual (so o modulo corrente) — por isso a agregacao curso/trilha
   // entre paginas SO funciona com manifesto.
   var _manifest; // undefined = nao tentou; null = ausente
@@ -521,8 +521,8 @@
     if (_manifest !== undefined) return _manifest;
     _manifest = null;
     try {
-      if (window.Arckhé_MANIFEST && typeof window.Arckhé_MANIFEST === 'object') {
-        _manifest = window.Arckhé_MANIFEST;
+      if (window.ARCKHÉ_MANIFEST && typeof window.ARCKHÉ_MANIFEST === 'object') {
+        _manifest = window.ARCKHÉ_MANIFEST;
       } else {
         var s = document.querySelector('script[data-arckhe-manifest]');
         if (s) _manifest = safeJSON(s.textContent, null);
@@ -641,7 +641,7 @@
         if (id !== itemId) continue;
         setReadButtonVisual(b, isOn, sec);
       }
-    } catch (e) { warn('[Arckhé] paintReadControls:', e); }
+    } catch (e) { warn('[ARCKHÉ] paintReadControls:', e); }
   }
 
   function setReadButtonVisual(btn, isOn, sec) {
@@ -666,7 +666,7 @@
         var pr = progress(scope);
         paintMeter(el, pr);
       }
-    } catch (e) { warn('[Arckhé] renderMeters:', e); }
+    } catch (e) { warn('[ARCKHÉ] renderMeters:', e); }
   }
 
   function paintMeter(el, pr) {
@@ -884,7 +884,7 @@
       var eo = (endBlock === block) ? range.endOffset : block.textContent.length;
       endOffset = ec ? charOffsetInBlock(block, ec, eo) : Math.min(startOffset + quote.length, block.textContent.length);
     } catch (e) {
-      warn('[Arckhé] offsets falharam:', e);
+      warn('[ARCKHÉ] offsets falharam:', e);
       return null;
     }
     if (endOffset <= startOffset) endOffset = startOffset + quote.length;
@@ -1010,7 +1010,7 @@
       for (var j = 0; j < parents.length; j++) {
         try { parents[j].normalize(); } catch (e) {}
       }
-    } catch (e) { warn('[Arckhé] removeNote DOM:', e); }
+    } catch (e) { warn('[ARCKHÉ] removeNote DOM:', e); }
 
     var f = findNote(id);
     if (f) {
@@ -1059,7 +1059,7 @@
         } catch (e) {
           // nota individual falhou: marca orfa, segue para as outras (tolerante)
           rec.orphan = true; dirty = true;
-          warn('[Arckhé] renderHighlights nota orfa:', rec.id, e);
+          warn('[ARCKHÉ] renderHighlights nota orfa:', rec.id, e);
         }
       }
       if (dirty) {
@@ -1718,7 +1718,7 @@
         try { document.body.removeChild(a); URL.revokeObjectURL(url); } catch (e) {}
       }, 100);
     } catch (e) {
-      warn('[Arckhé] download falhou, fallback data-uri:', e);
+      warn('[ARCKHÉ] download falhou, fallback data-uri:', e);
       try {
         var a2 = document.createElement('a');
         a2.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(str);
@@ -1893,7 +1893,7 @@
         opts[i].classList.toggle('is-chosen', String(v) === String(choice));
         opts[i].classList.toggle('is-answer', def && String(v) === String(def.answer));
       }
-    } catch (e) { warn('[Arckhé] check feedback:', e); }
+    } catch (e) { warn('[ARCKHÉ] check feedback:', e); }
   }
 
   // ===================================================================
@@ -2253,7 +2253,7 @@
 
     S.inited = true;
     emit('progress', { kind: 'init', progress: progress('curso') });
-    return window.Arckhé;
+    return window.ARCKHÉ;
   }
 
   // ===================================================================
@@ -2306,7 +2306,7 @@
     }
   };
 
-  window.Arckhé = API;
+  window.ARCKHÉ = API;
 
   // auto-boot leve: aplica prefs assim que possivel; init completo no DOMContentLoaded
   // (o anti-FOUC bloqueante no <head> ja aplicou tema antes do paint; isto reforca)

@@ -8,7 +8,7 @@ Grava <outdir>/transcript.json = {"segments": [{"start", "end", "text", "words":
 Usa faster-whisper (int8). O modelo pedido é trocado por R7X_WHISPER_CPU (padrão "small"): o retempo alinha
 contra o texto conhecido, então o modelo pequeno basta e cabe em 3,7 GB.
 Se o faster-whisper não estiver no python atual, reexecuta no venv R7X_WHISPER_VENV (padrão ~/.venvs/whisper).
-Uso no r7ex: CS_ArckhéVOX=<esta pasta> CS_WHISPER_RESIDENTE=0.
+Uso no r7ex: CS_ARCKHÉVOX=<esta pasta> CS_WHISPER_RESIDENTE=0.
 """
 import argparse
 import json

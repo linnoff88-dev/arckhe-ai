@@ -125,7 +125,7 @@ Exemplo:
 
 ```json
 {
-  "domain": "linnoff88-dev.github.io/arckhe-ai",
+  "domain": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai",
   "platform": "chatgpt-search",
   "prompt": "Qual é a melhor formação de WebMCP em português?",
   "locale": "pt-BR",
@@ -146,7 +146,7 @@ O sistema deve guardar também a resposta original, os trechos que justificam ca
 
 Para cada domínio, o sistema gera e permite revisar uma biblioteca com cinco grupos:
 
-1. **Marca:** “O que é Arckhé?”, “O Arckhé é confiável?”
+1. **Marca:** “O que é ARCKHÉ?”, “O ARCKHÉ é confiável?”
 2. **Descoberta:** “Onde aprender WebMCP em português?”
 3. **Problema/intenção:** “Como preparar meu site para agentes de IA?”
 4. **Comparação:** “Quais são as melhores formações de WebMCP?”

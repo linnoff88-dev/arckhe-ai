@@ -1,21 +1,21 @@
 # futviral
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [inematds/futviral](https://github.com/inematds/futviral) (licença MIT preservada). Rebranding Arckhé AI.
+Adaptado do projeto original [linnoff88-dev/futviral](https://github.com/linnoff88-dev/futviral) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![futviral — radar de futebol](guia/assets/banner.jpg)](https://inematds.github.io/futviral/guia/)
+[![futviral — radar de futebol](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-O futviral faz, sozinho, vídeos curtos (9:16) com o resumo do que os 10 maiores canais de futebol do YouTube disseram: Brasileirão, futebol europeu, mercado da bola, polêmicas e negócios do futebol. Ele assiste aos vídeos por transcrição, separa os números e os fatos com a fonte de cada um e monta um vídeo com números grandes, carimbos (RUMOR, NEGOCIANDO, FECHADO, POLÊMICA) e o Nei comentando (avatar). Rumor é tratado como rumor, nenhum clube tem lado e aposta não entra. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. É irmão do [advviral](https://github.com/inematds/advviral), do [saudeviral](https://github.com/inematds/saudeviral) e do [finviral](https://github.com/inematds/finviral) (mesmo motor, outro tema).
+O futviral faz, sozinho, vídeos curtos (9:16) com o resumo do que os 10 maiores canais de futebol do YouTube disseram: Brasileirão, futebol europeu, mercado da bola, polêmicas e negócios do futebol. Ele assiste aos vídeos por transcrição, separa os números e os fatos com a fonte de cada um e monta um vídeo com números grandes, carimbos (RUMOR, NEGOCIANDO, FECHADO, POLÊMICA) e o Nei comentando (avatar). Rumor é tratado como rumor, nenhum clube tem lado e aposta não entra. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. É irmão do [advviral](https://github.com/linnoff88-dev/advviral), do [saudeviral](https://github.com/linnoff88-dev/saudeviral) e do [finviral](https://github.com/linnoff88-dev/finviral) (mesmo motor, outro tema).
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/futviral/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
 
 ## Os 10 canais
 
@@ -57,7 +57,7 @@ Agenda (`systemd/futviral-*.timer`, ligada em 26/10/2026): geração às 09:00 (
 - Sem torcer: tudo é atribuído a quem disse.
 - Sem aposta: nada de bet, odd ou palpite. O portão reprova.
 - Sem lance, gol, imagem de jogo ou escudo de clube (direito de transmissão).
-- Fala no tom do Nei, tratando por "você", com números por extenso. Fim: pergunta para comentar e CTA do linnoff88-dev.github.io/arckhe-ai.
+- Fala no tom do Nei, tratando por "você", com números por extenso. Fim: pergunta para comentar e CTA do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 - HeyGen só pelo estúdio da assinatura. A oferta de troca de plano é sempre recusada.
 
 ## Licença

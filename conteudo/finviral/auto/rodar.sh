@@ -50,7 +50,7 @@ $1" || echo "falhou o envio do aviso"
 # máquina ocupada (a vaga não abriu a tempo, saída 75): avisa e sai limpo; a pauta não é marcada como usada
 ocupado() { avisar "máquina ocupada: $1 não pegou vaga a tempo (fila-vaga saiu 75); a pauta não foi usada" 0 ocupado; }
 
-AVISO_LONGO=""  # CTA é só o linnoff88-dev.github.io/arckhe-ai (Arckhé, 11/10/2026): nada de mandar para o vídeo longo / canal do YouTube
+AVISO_LONGO=""  # CTA é só o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai (Arckhé, 11/10/2026): nada de mandar para o vídeo longo / canal do YouTube
 INSTR_L=""
 case "$MODO" in
   diario)  DE=$(d -2); ATE=$(d -1); MAXV=10  # 1 por canal (resumo dos dez, Arckhé 13/10/2026)

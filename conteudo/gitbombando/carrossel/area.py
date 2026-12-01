@@ -24,7 +24,7 @@ QTD = 8
 # conteúdo adulto/sem filtro não entra (revisor reprovou em 04/11/2026)
 IMPROPRIO = re.compile(r"nsfw|uncensor|adult|porn|hentai|nude|nudify|undress|18\+|xxx|deepnude|jailbreak|sex", re.I)
 
-# 1 = segunda … 7 = domingo (Arckhé, 04/11/2026: "um por dia, pegando assunto e vendo os melhores de cada um")
+# 1 = segunda … 7 = domingo (ARCKHÉ, 04/11/2026: "um por dia, pegando assunto e vendo os melhores de cada um")
 AREAS = {
     1: {"chave": "agentes", "nome": "AGENTES DE IA", "curto": "agentes de IA",
         "topicos": ["ai-agents", "ai-agent", "agents", "llm-agent", "multi-agent", "agentic-ai"]},
@@ -91,7 +91,7 @@ def buscar(area, dia, dias_criado):
 
 
 def no_tema(area, itens, n=16):
-    """09/11/2026 (revisor + Arckhé): android-ad-cleaner (removedor de anúncios) entrou em "agentes" só porque se marcou
+    """09/11/2026 (revisor + ARCKHÉ): android-ad-cleaner (removedor de anúncios) entrou em "agentes" só porque se marcou
     ai-agent. O claude -p (assinatura) olha os n primeiros e diz quais fogem do tema. Falhou → lista intacta."""
     import os
     cand = [{"nome": it["nome"], "descricao": it["descricao_en"][:200], "topicos": it["topicos"][:10]} for it in itens[:n]]

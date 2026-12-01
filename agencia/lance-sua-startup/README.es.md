@@ -24,7 +24,7 @@ Guía completa (landing + paso a paso + tabla con filtros): **https://linnoff88-
 | `lancar.py` | `lista` (filtros), `checa` (ficha), `plano` (4 grupos + rastreador), `marca`, `status`, `confere` |
 | `agente/PROMPT-LANCAMENTO.es.md` | el prompt para pegar en el agente: entrevista → ficha → plan → envío, con 2 puntos de aprobación |
 | `marca/marca.modelo.json` | modelo de la ficha de la marca (textos, logo, números con fuente, presupuesto, acepta sello) |
-| `exemplo/` | ficha lista de un proyecto real de Arckhé, para probar el plan antes de llenar la tuya |
+| `exemplo/` | ficha lista de un proyecto real de ARCKHÉ, para probar el plan antes de llenar la tuya |
 | `scripts/junta_sites.py` | junta la investigación de `sites/` y actualiza la tabla de las guías |
 
 **Fuerza** es una estimación (alta, media, baja) por el tamaño y la reputación del sitio, no un número oficial de autoridad.
@@ -46,7 +46,7 @@ Con presupuesto 0 y sin sello (la ficha de ejemplo), el plan hoy queda: **A = 22
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/lance-sua-startup && cd lance-sua-startup` | 🧠 tú |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/lance-sua-startup && cd lance-sua-startup` | 🧠 tú |
 | 2 | Ver los sitios y filtros | `python3 lancar.py lista --agente --gratis` | ⚙️ script |
 | 3 | Probar con el ejemplo | `python3 lancar.py plano --marca exemplo/marca.json --saida exemplo/trabalho` | ⚙️ script |
 | 4 | Preparar correo de registro, logo y capturas en `marca/` (ej.: `marca/logo-512.png`, `marca/captura-1.png`) | — | 🧠 tú |
@@ -77,4 +77,4 @@ python3 scripts/junta_sites.py
 
 ## Licencia
 
-MIT. Hecho por [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai).
+MIT. Hecho por [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).

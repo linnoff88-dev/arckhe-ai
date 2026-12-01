@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="pt-BR"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;900&display=swap" rel="stylesheet">
 <script src="cena.js"></script>
 <style>
@@ -8,7 +9,7 @@
 html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-family:Inter,sans-serif;color:#fff}
 /* fundo: miniatura do vídeo citado INTEIRA (16:9, sem corte nem zoom grande), no meio da tela escura */
 .fundo{position:absolute;inset:0;opacity:0}
-.fundo .desf{display:none} /* o preenchimento desfocado parecia esconder algo quando não havia texto (Arckhé, 10/10/2026): em volta fica o fundo escuro com a grade */
+.fundo .desf{display:none} /* o preenchimento desfocado parecia esconder algo quando não havia texto (ARCKHÉ, 10/10/2026): em volta fica o fundo escuro com a grade */
 .fundo .nit{position:absolute;left:0;right:0;top:680px;height:608px;background:var(--img) center/contain no-repeat;filter:brightness(.45) saturate(1.05);-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
 #grade{position:absolute;inset:0;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:60px 60px}
 #vinheta{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,12,.92) 0,rgba(5,8,12,.3) 360px,rgba(5,8,12,.35) 880px,rgba(5,8,12,.94) 1080px,rgba(5,8,12,.98) 1920px)}
@@ -68,9 +69,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-fam
 #caixa.cta .b{font:700 27px/1.3 Inter;margin-top:14px}
 #club{position:absolute;left:40px;right:40px;top:1290px;opacity:0}
 /* avatar (piloto: imagem) */
-#avbox{position:absolute;left:636px;top:1286px;width:408px;height:461px;background:#E2A23B;opacity:0}
+#avbox{position:absolute;left:636px;top:1286px;width:408px;height:461px;background:#6C67BD;opacity:0}
 #avbox div{position:absolute;left:4px;top:4px;width:400px;height:453px;background-size:cover;background-position:center 20%}
-/* quadro 0 (capa): rosto da Arckhé ocupa toda a parte de baixo, sem moldura (Arckhé, 13/10/2026) */
+/* quadro 0 (capa): rosto da ARCKHÉ ocupa toda a parte de baixo, sem moldura (ARCKHÉ, 13/10/2026) */
 #avbox.capa{left:0;top:1200px;width:1080px;height:720px;background:none}
 #avbox.capa div{left:0;top:0;width:1080px;height:720px;background-position:center 8%}
 #avtag{position:absolute;left:640px;top:1700px;width:400px;height:43px;background:rgba(11,15,20,.85);font:900 19px Inter;padding:11px 16px;letter-spacing:1px;opacity:0}
@@ -79,7 +80,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-fam
 #fonte b{color:#fff}
 #leg{position:absolute;left:40px;right:40px;top:1112px;text-align:center;font:900 60px/1.1 Inter;letter-spacing:1px;text-transform:uppercase;white-space:nowrap;text-shadow:0 4px 18px rgba(0,0,0,.95)}
 #leg span{margin:0 8px}
-/* manchete no topo quando a fala não tem ficha nem número (o topo não fica escuro e vazio) — Arckhé, 14/10/2026 */
+/* manchete no topo quando a fala não tem ficha nem número (o topo não fica escuro e vazio) — ARCKHÉ, 14/10/2026 */
 #manchete{position:absolute;left:56px;right:56px;top:200px;opacity:0}
 #manchete .k{font:900 32px Inter;letter-spacing:3px;color:var(--amb);margin-bottom:10px}
 #manchete .t{font:400 118px/0.98 'Archivo Black';letter-spacing:-2px;text-shadow:0 8px 40px rgba(0,0,0,.8)}
@@ -95,12 +96,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-fam
 #virada .t{font:400 128px/0.98 'Archivo Black';letter-spacing:-2px}
 #virada .im{margin-top:46px;width:940px;aspect-ratio:16/9;border-radius:22px;border:5px solid var(--amb);background-size:cover;background-position:center}
 #virada .bar{position:absolute;left:0;top:0;bottom:0;width:22px;background:var(--amb)}
-/* virada de folha em 3D (Arckhé, 14/10/2026): a tela gira presa na borda esquerda como página de livro */
+/* virada de folha em 3D (ARCKHÉ, 14/10/2026): a tela gira presa na borda esquerda como página de livro */
 body{perspective:2600px}
 #pagina{position:absolute;inset:0;transform-origin:0 50%;backface-visibility:hidden;background:#05080c;z-index:2}
 #virada{transform-origin:0 50%;backface-visibility:hidden}
 #voo{position:absolute;z-index:60;transform-origin:0 0;border-radius:22px;border:5px solid var(--amb);background-size:cover;background-position:center;box-sizing:border-box;opacity:0}
-/* pergunta da cidade: avatar grande no centro, sem moldura; a caixa ocupa a largura toda (Arckhé, 14/10/2026) */
+/* pergunta da cidade: avatar grande no centro, sem moldura; a caixa ocupa a largura toda (ARCKHÉ, 14/10/2026) */
 #avbox.centro{left:0;top:490px;width:1080px;height:600px;background:none}
 #avbox.centro div{left:0;top:0;width:1080px;height:600px;background-position:center 15%}
 #caixa.largo{right:40px}
@@ -184,7 +185,7 @@ function desenhar(t){
     V.style.zIndex=3; const im=V.querySelector('.im'), ft=$('ficha').querySelector('.ft');
     V.style.transform=''; const W=$('voo');
     if(im&&ft&&$('ficha').style.opacity>.5){
-      // a imagem do cartão se solta e encolhe até a miniatura do influenciador no topo, enquanto o cartão vira (Arckhé, 14/10/2026)
+      // a imagem do cartão se solta e encolhe até a miniatura do influenciador no topo, enquanto o cartão vira (ARCKHÉ, 14/10/2026)
       const a=im.getBoundingClientRect(), b=ft.getBoundingClientRect(); im.style.visibility='hidden';
       W.style.backgroundImage=`url('${v.img}')`; Object.assign(W.style,{left:a.left+'px',top:a.top+'px',width:a.width+'px',height:a.height+'px',opacity:1});
       W.style.transform=`translate(${(b.left-a.left)*k}px,${(b.top-a.top)*k}px) scale(${lerp(1,b.width/a.width,k)},${lerp(1,b.height/a.height,k)})`;

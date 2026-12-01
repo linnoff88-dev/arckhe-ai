@@ -129,7 +129,7 @@ def montar(pasta, ficha, falas):
             d["selo"] = selo
         telas.append(d)
 
-    # D14 (Arckhé, 20/10/2026): embaixo só UMA coisa (título, número ou logo); a lista sobe para cima da imagem.
+    # D14 (ARCKHÉ, 20/10/2026): embaixo só UMA coisa (título, número ou logo); a lista sobe para cima da imagem.
     # Ficha antiga com painel.itens: os itens viram a lista do alto (rótulo = painel.k).
     paineis, listas = [], []
     for i, p in enumerate(partes):
@@ -170,7 +170,7 @@ def montar(pasta, ficha, falas):
             d["l"] = pn["l"]
         paineis.append(d)
 
-    # diagramas (19/10/2026, pedido da Arckhé: "não só imagem, animações e diagramas"): fluxo | hub | terminal,
+    # diagramas (19/10/2026, pedido da ARCKHÉ: "não só imagem, animações e diagramas"): fluxo | hub | terminal,
     # cada nó/linha acende na palavra falada (de)
     diagramas = []
     for i, p in enumerate(partes):
@@ -198,7 +198,7 @@ def montar(pasta, ficha, falas):
     fala_fim = F[ult]["palavras"][-1]["f"]
     if DUR - fala_fim >= 4:   # cartão segurado (28/10/2026): o gesto de comentar é encenado depois da última palavra
         cta.update(fala_fim=fala_fim, comentario=comentario(ficha["cta"]))
-    club = {"ini": em(ult, "linnoff88-dev.github.io/arckhe-ai"), "fim": DUR, "a": "linnoff88-dev.github.io/arckhe-ai", "b": ficha["club"]}
+    club = {"ini": em(ult, "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai"), "fim": DUR, "a": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", "b": ficha["club"]}
     fontes = [{"ini": .3, "fim": DUR, "html": ficha["fonte"]}]
 
     cores = {n(k): v for k, v in (ficha.get("cores") or {}).items()}
@@ -222,7 +222,7 @@ def montar(pasta, ficha, falas):
     for a, b in zip(legenda, legenda[1:]):
         a["fim"] = min(max(a["fim"], b["ini"]), b["ini"])
 
-    # avatar (Arckhé, 21/10/2026): abre em MEIA tela na metade de baixo (1080x960) durante a parte 1 (gancho) e depois
+    # avatar (ARCKHÉ, 21/10/2026): abre em MEIA tela na metade de baixo (1080x960) durante a parte 1 (gancho) e depois
     # vai para o PiP do canto; a ficha pode pedir `avatar: meia` em outra parte (o plano decide). O compor lê meia.txt.
     meia = []
     for i, p in enumerate(partes):

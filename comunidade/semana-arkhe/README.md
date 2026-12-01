@@ -1,11 +1,11 @@
 # semana-arckhe — a semana sem sobrecarga
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [inematds/semana-arckhe](https://github.com/inematds/semana-arckhe) (licença MIT preservada). Rebranding Arckhé AI.
+Adaptado do projeto original [linnoff88-dev/semana-arckhe](https://github.com/linnoff88-dev/semana-arckhe) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![semana-arckhe](guia/assets/banner.jpg)](https://inematds.github.io/semana-arckhe/guia/)
+[![semana-arckhe](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,7 +17,7 @@ O semana-arckhe é um kit gratuito para quem cuida de uma comunidade (grupo de T
 
 ## 📖 Guia de uso
 
-Guia completo (o método + passo a passo): **https://inematds.github.io/semana-arckhe/guia/**
+Guia completo (o método + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
 
 ## O processo, do início ao fim
 
@@ -39,7 +39,7 @@ Para uma semana que não termina hoje, passe as datas nos passos 4 e 7: `--ate A
 ## Começar
 
 ```bash
-git clone https://github.com/inematds/semana-arckhe.git
+git clone https://github.com/linnoff88-dev/semana-arckhe.git
 cd semana-arckhe
 python3 -m unittest discover -s tests
 python3 semana.py gerar --config config.exemplo.json --de 2026-11-01 --ate 2026-11-08
@@ -120,4 +120,4 @@ python3 semana.py gerar    --de 2026-11-01 --ate 2026-11-08 --saida exemplos
 
 ## Licença
 
-MIT. Feito pelo [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai).
+MIT. Feito pelo [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).

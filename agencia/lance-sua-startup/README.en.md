@@ -24,7 +24,7 @@ Full guide (landing + step by step + table with filters): **https://linnoff88-de
 | `lancar.py` | `lista` (filters), `checa` (brand sheet), `plano` (4 groups + tracker), `marca`, `status`, `confere` |
 | `agente/PROMPT-LANCAMENTO.en.md` | the prompt to paste into the agent: interview → brand sheet → plan → submission, with 2 approval gates |
 | `marca/marca.modelo.json` | brand sheet template (texts, logo, numbers with a source, budget, accepts badge) |
-| `exemplo/` | ready-made sheet from a real Arckhé project, to test the plan before filling in your own |
+| `exemplo/` | ready-made sheet from a real ARCKHÉ project, to test the plan before filling in your own |
 | `scripts/junta_sites.py` | merges the research in `sites/` and updates the table in the guides |
 
 **Strength** is an estimate (high, medium, low) based on the site's size and reputation, not an official authority score.
@@ -45,7 +45,7 @@ With a budget of 0 and no badges (the example sheet), the plan today comes out a
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/lance-sua-startup && cd lance-sua-startup` | 🧠 you |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/lance-sua-startup && cd lance-sua-startup` | 🧠 you |
 | 2 | See the sites and filters | `python3 lancar.py lista --agente --gratis` | ⚙️ script |
 | 3 | Test with the example | `python3 lancar.py plano --marca exemplo/marca.json --saida exemplo/trabalho` | ⚙️ script |
 | 4 | Prepare the sign-up email, logo and screenshots in `marca/` (e.g. `marca/logo-512.png`, `marca/captura-1.png`) | — | 🧠 you |
@@ -77,4 +77,4 @@ python3 scripts/junta_sites.py
 
 ## License
 
-MIT. Made by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai).
+MIT. Made by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).

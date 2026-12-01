@@ -6,7 +6,7 @@
 
 ## Qué es
 
-finviral es un sistema que hace, por sí solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de finanzas de Brasil. Mira los videos de YouTube a través de la transcripción, separa los números, los hechos y las polémicas, y arma un video con números grandes animados, la fuente de cada dato en pantalla y Arckhé comentando (avatar). Sirve para quien quiere seguir el mercado en un minuto, sin recomendación de inversión. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen.
+finviral es un sistema que hace, por sí solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de finanzas de Brasil. Mira los videos de YouTube a través de la transcripción, separa los números, los hechos y las polémicas, y arma un video con números grandes animados, la fuente de cada dato en pantalla y ARCKHÉ comentando (avatar). Sirve para quien quiere seguir el mercado en un minuto, sin recomendación de inversión. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen.
 
 ## 📖 Guía de uso
 
@@ -20,14 +20,14 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
    - `roteiro.json`: parlamentos y visuales;
    - `legenda.txt`: el texto para aprobación.
 3. **Verificación (`auto/checar.py`):** verifica que cada fragmento de `base.md` esté de verdad en la transcripción. También verifica que los números del parlamento estén escritos en letras, que las imágenes existan, que el CTA esté presente y que aparezca "no es recomendación". Si falla, el guion vuelve una vez para corrección. Si falla de nuevo, el video no se hace.
-4. **Avatar:** HeyGen genera el avatar de Arckhé por el estudio (suscripción, sin API de generación).
+4. **Avatar:** HeyGen genera el avatar de ARCKHÉ por el estudio (suscripción, sin API de generación).
    - `motor/retempo.py` alinea el arte con el habla del avatar.
-   - Si HeyGen falla, sale la versión con la foto y la voz de Arckhé (Chatterbox).
+   - Si HeyGen falla, sale la versión con la foto y la voz de ARCKHÉ (Chatterbox).
 5. **Video:**
    - `motor/palco.html` se renderiza cuadro a cuadro con Playwright, con contadores, gráfico, sello de polémica, subtítulos palabra por palabra y la fuente en cada escena.
    - El avatar queda en la esquina, con música de fondo.
 6. **Publicación:** el video se publica en YouTube Radar Viral (lives24) con `yt-pubx` (`auto/publicar.sh`) y siempre va al bot v3 en Telegram, con el enlace. Si el avatar falla, la versión con foto solo va al bot.
-7. **Sábado y domingo — el largo 16:9:** después del corto, "La semana explicada" (5 a 7 min, un capítulo por influencer), con las escenas animadas del explicavideo v2 y piezas de finanzas (`motor/longo.html`, `auto/roteiro-longo.md`, `auto/checar.py --longo`, `auto/longo.sh`). El corto avisa al final que la explicación completa está en Arckhé TIA.
+7. **Sábado y domingo — el largo 16:9:** después del corto, "La semana explicada" (5 a 7 min, un capítulo por influencer), con las escenas animadas del explicavideo v2 y piezas de finanzas (`motor/longo.html`, `auto/roteiro-longo.md`, `auto/checar.py --longo`, `auto/longo.sh`). El corto avisa al final que la explicación completa está en ARCKHÉ TIA.
 
 ## Agenda (systemd, usuario)
 
@@ -57,7 +57,7 @@ Para una edición hecha a mano (como `edicoes/2026-10-09-semana`):
 
 ```bash
 E=edicoes/<data>-<slug>
-python3 motor/narrar.py $E 1.12 && python3 motor/gerar_cena.py $E && motor/montar.sh $E $E/video.mp4   # voz de Arckhé + foto
+python3 motor/narrar.py $E 1.12 && python3 motor/gerar_cena.py $E && motor/montar.sh $E $E/video.mp4   # voz de ARCKHÉ + foto
 motor/avatar_heygen.sh $E FINVIRAL-<titulo> && python3 motor/gerar_cena.py $E --avatar && motor/compor_avatar.sh $E $E/video.mp4   # avatar
 ```
 
@@ -65,15 +65,15 @@ motor/avatar_heygen.sh $E FINVIRAL-<titulo> && python3 motor/gerar_cena.py $E --
 
 La lista está en `canais.json`, con `"ativo": false` para pausar. Hoy es el Top 10 del ranking Anbima FInfluence (10.ª edición): Bruno Perini, Economista Sincero, Ricardo Amorim, O Primo Rico, Hermann Greb, Café com Ferri, Pablo Spyer, Primo Pobre, Nathalia Arcuri (Me Poupe!) y Tiago Reis.
 
-Si aparece en destaque otro nombre consolidado y confiable, el sistema sugiere incluirlo en el mensaje del bot. Un nombre emergente nunca entra, y la inclusión solo ocurre con el ok de Arckhé.
+Si aparece en destaque otro nombre consolidado y confiable, el sistema sugiere incluirlo en el mensaje del bot. Un nombre emergente nunca entra, y la inclusión solo ocurre con el ok de ARCKHÉ.
 
 ## Reglas de cada video
 
 - Cuadro 0 lleno: fecha dd/mm/aaaa y el número más fuerte.
 - Solo entra un número que está en la transcripción, con la fuente (canal, fecha, título) en pantalla. No es recomendación de inversión.
 - Elecciones y política: el video relata lo que dijo cada uno, siempre atribuido, sin tomar partido.
-- Habla en el tono de Arckhé ("tu" informal del portugués), con números y años escritos en letras.
-- Final: gancho de comentario y CTA de gestión de agentes de IA en linnoff88-dev.github.io/arckhe-ai.
+- Habla en el tono de ARCKHÉ ("tu" informal del portugués), con números y años escritos en letras.
+- Final: gancho de comentario y CTA de gestión de agentes de IA en https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 - HeyGen solo por el estudio de la suscripción. La oferta de cambio de plan siempre se rechaza.
 
 ## Requisitos

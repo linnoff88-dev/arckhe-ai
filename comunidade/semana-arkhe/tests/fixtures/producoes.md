@@ -5,7 +5,7 @@
 |---|---|---|---|---|---|
 | Bolha da IA — o tombo de 5–6/11/2026 (Nasdaq) | explicavideo | x | `pasta` | sessão wifi, 06/11/2026 | **publicado** 07/11 — lives1 https://www.youtube.com/watch?v=H8EPdBbxuSs |
 | MovieFlow — filme de IA de graça (refazvideo) | refazvideo | x | x | sessão wifi, 06/11/2026 | **publicado** 06/11 — lives3 16:9 https://www.youtube.com/watch?v=0zyz-H-1qXQ |
-| claude-diretor — mascote Arckhé animado | short | x | x | sessão wifi, 07/11/2026 | **publicado** 07/11 — lives3 `dc1A1sZbREc` (short) |
+| claude-diretor — mascote ARCKHÉ animado | short | x | x | sessão wifi, 07/11/2026 | **publicado** 07/11 — lives3 `dc1A1sZbREc` (short) |
 | video-codigo — kit/skill: vídeos feitos com código | kit | x | x | sessão wifi, 06/11/2026 | **publicado** 06/11 — lives3 explicativo tkT2I6nrMAk |
 | Lance sua Startup — 50+ sites | explicavideo | x | x | sessão wifi, 07/11/2026 | **publicado lives4** 16:9 https://www.youtube.com/watch?v=Zk3NfXRPrgM |
 | Agentes que se autoaprimoram | refazvideo | x | x | sessão wifi, 07/11/2026 | **em produção** — lives3, depois publicado 09/11 |

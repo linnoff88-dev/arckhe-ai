@@ -15,7 +15,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 ## Usar
 
 ```bash
-git clone https://github.com/inematds/radar-pautas ~/projetos/radar-pautas
+git clone https://github.com/linnoff88-dev/radar-pautas ~/projetos/radar-pautas
 cd ~/projetos/radar-pautas
 python3 radar.py --dry          # ver los 6 temas sin guardar
 python3 radar.py --angulos      # guardar + titular/gancho/formato en PT (Claude Code)
@@ -33,7 +33,7 @@ Abre `~/projetos/output/radar-pautas/<data>/radar.html` en el navegador.
 
 ## El proceso, de principio a fin
 
-🧠 sesión con Arckhé · ⚙️ script/timer · 🤖 `claude -p` (suscripción)
+🧠 sesión con ARCKHÉ · ⚙️ script/timer · 🤖 `claude -p` (suscripción)
 
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Abre `~/projetos/output/radar-pautas/<data>/radar.html` en el navegador.
 | 2 | Agrupa y puntúa | la misma noticia en varios sitios se convierte en un tema; puntuación según las fuentes, actualidad y fuente oficial | ⚙️ |
 | 3 | Comprueba | abre el enlace de cada tema (solo se incluye con un 200) y busca algo parecido en `PRODUCOES-VIDEO.md` | ⚙️ |
 | 4 | Ángulo | `--angulos`: titular PT, gancho, formato (r7ex/explicavideo/carrossel) y palabra | 🤖 |
-| 5 | Elección | Arckhé elige qué temas se convertirán en video o carrusel | 🧠 |
+| 5 | Elección | ARCKHÉ elige qué temas se convertirán en video o carrusel | 🧠 |
 | 6 | Informe diario (opcional) | `systemd/radar-pautas.timer` a las 07:30 — **viene desactivado**; activarlo solo con autorización | ⚙️ |
 
 ## Fuentes

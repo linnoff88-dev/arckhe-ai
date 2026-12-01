@@ -1,11 +1,11 @@
 # gitbombando — Bombando no GitHub
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [inematds/gitbombando](https://github.com/inematds/gitbombando) (licença MIT preservada). Rebranding Arckhé AI.
+Adaptado do projeto original [linnoff88-dev/gitbombando](https://github.com/linnoff88-dev/gitbombando) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![Bombando no GitHub](guia/assets/banner.jpg)](https://inematds.github.io/gitbombando/guia/)
+[![Bombando no GitHub](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -23,7 +23,7 @@ ARCKHÉ.DEV no Telegram. É para quem quer saber o que está bombando em tecnolo
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/gitbombando/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
 
 ---
 
@@ -37,12 +37,12 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/gitbomband
 | 1 | Agenda | timer `gitbombando.timer` às **09:00** → `auto/rodar.sh <dia>` (gera com o estúdio do HeyGen livre): o dia sempre, publicado às **11:00** (`GB_PUBLICAR_AS`); no domingo, depois dele, a semana e, no dia 1º, o mês, que saem assim que ficam prontos (começo da tarde) | ⚙️ |
 | 2 | Coleta | `coleta/trending.py <pasta> dia\|semana\|mes`: página do GitHub Trending + API do GitHub (descrição, README, linguagem, estrelas, foto do dono); Top 10 ordenado pelas estrelas ganhas → `pesquisa/top10.json`; com menos de 10 no Trending espera até 1 h e, se ainda faltar, segue com Top N (mínimo 5) | ⚙️ |
 | 3 | Roteiro | `claude -p` com `auto/roteiro.md` escreve `ficha.yaml`: gancho sensacionalista com o fato mais forte, panorama, #10 → #1, pergunta final | 🤖 |
-| 4 | Portão do roteiro | `python3 gb.py checar <pasta>`: N+3 partes na ordem (13 no Top 10), projetos certos, 1.300–2.500 caracteres, manchete ≤ 6 palavras, sem algarismo na fala, "você", CTA só linnoff88-dev.github.io/arckhe-ai | ⚙️ |
-| 5 | Avatar + imagens | `gb.py fazer`: fala ao estúdio do HeyGen (assinatura; autorização em pé do Nei, 28/10/2026) e, ao mesmo tempo, capa com a manchete (Codex), ranking, 10 cartões e print do linnoff88-dev.github.io/arckhe-ai | ⚙️ |
+| 4 | Portão do roteiro | `python3 gb.py checar <pasta>`: N+3 partes na ordem (13 no Top 10), projetos certos, 1.300–2.500 caracteres, manchete ≤ 6 palavras, sem algarismo na fala, "você", CTA só https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai | ⚙️ |
+| 5 | Avatar + imagens | `gb.py fazer`: fala ao estúdio do HeyGen (assinatura; autorização em pé do Nei, 28/10/2026) e, ao mesmo tempo, capa com a manchete (Codex), ranking, 10 cartões e print do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai | ⚙️ |
 | 6 | Montagem | tempo de cada palavra (Whisper), ritmo (~182 palavras/min, pausa antes do #1), cena com contador e gráfico em cada projeto, render no motor de telejornal | ⚙️ |
 | 7 | Revisão | `claude -p` com `auto/revisor.md` lê a folha de 18 quadros: aprovado segue; reprovado para e avisa no v3 | 🤖 |
 | 8 | Publicar | `gb.py publicar`: YouTube **lives4** (yt-pubx, título com #Shorts, links dos 10 na descrição) → bot **v3** → tópico fixo **BOMBANDO NO GITHUB** no ARCKHÉ.TOOLS | ⚙️ |
-| 8b | Metritds | `auto/metritds.sh <pasta>`: sobe o vídeo na release `social` do repo e agenda (agora + 10 min) no **Instagram + TikTok arckhe.tds** (marca do lives4) pelo Metricool da conta inematds (conector `metricool-inematds`, via `claude -p`); dia ~11:10, semana 13:00, mês 15:00; aviso azul no v3 | 🤖 |
+| 8b | Metritds | `auto/metritds.sh <pasta>`: sobe o vídeo na release `social` do repo e agenda (agora + 10 min) no **Instagram + TikTok arckhe.tds** (marca do lives4) pelo Metricool da conta linnoff88-dev (conector `metricool-linnoff88-dev`, via `claude -p`); dia ~11:10, semana 13:00, mês 15:00; aviso azul no v3 | 🤖 |
 | 9 | Guardar | git commit + push (roteiro, dados e histórico; mídia fica fora) | ⚙️ |
 | 10 | Carrossel Top 10 | timer `gitbombando-carrossel-top10` às 12:45 → `auto/carrossel.sh <dia> top10` (publica às **14:00**): reusa a coleta do vídeo; `claude -p` com `carrossel/textos.md` escreve gancho, "o que é", 2 benefícios e o fluxo de cada um; print de cada projeto tirado do README (`carrossel/prints.py`); 12 slides 1080×1350 (`carrossel/render.mjs`); portão do texto e do desenho; revisor `claude -p` (`carrossel/revisor.md`) | ⚙️🤖 |
 | 11 | Carrossel da área | timer `gitbombando-carrossel-area` às 16:45 → `auto/carrossel.sh <dia> area` (publica às **18:00**): `carrossel/area.py` busca no GitHub os repositórios da área do dia criados nos últimos 120 dias, ordenados por estrelas por dia, sem repetir as últimas 8 semanas e sem conteúdo adulto; depois o mesmo caminho do passo 10 com 8 projetos | ⚙️🤖 |
@@ -68,7 +68,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando.timer gitbom
 - **Cada projeto:** cartão com `#posição`, foto do dono, nome, o que faz em português, linguagem, total de estrelas e data de
   criação. Embaixo, o contador das estrelas ganhas chegando ao número no instante em que é dito e o gráfico: a curva por hora
   (dia) ou por dia (semana/mês) quando já há retratos, ou "antes × agora" com o crescimento em %.
-- **Fecho:** pergunta em caixa vermelha, o gesto do comentário sendo digitado e a pílula linnoff88-dev.github.io/arckhe-ai.
+- **Fecho:** pergunta em caixa vermelha, o gesto do comentário sendo digitado e a pílula https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 
 ## Os carrosséis
 
@@ -76,7 +76,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando.timer gitbom
   a soma das estrelas.
 - **Um slide por projeto** (do #1 em diante): posição, nome, gancho de 2 linhas, o print do README com as estrelas ganhas, "O que
   é", 2 benefícios, "como usa" em 3 passos e o link do repositório com o total de estrelas.
-- **Fecho:** "os links estão na legenda", a lista dos projetos, a agenda do dia e linnoff88-dev.github.io/arckhe-ai. A legenda traz os links.
+- **Fecho:** "os links estão na legenda", a lista dos projetos, a agenda do dia e https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai. A legenda traz os links.
 - **Áreas:** segunda agentes de IA · terça Claude Code e MCP · quarta IA para vídeo e imagem · quinta segurança · sexta
   automação · sábado dev web e apps · domingo IA no seu PC (`carrossel/area.py`, `AREAS`).
 

@@ -27,4 +27,4 @@ action:
   args: {subject: "[sugestão de curso] {tema|trunc80}", body: "Tema: {tema}\nNível: {nivel}\nE-mail: {email}", queue: conteudo}
   idempotency_key: "{session_id}:sugestao:{tema|trunc80}"
 on_success:
-  reply: "Obrigado! Sugestão registrada ({result.id}). Os cursos do ARCKHÉ.AI são abertos e gratuitos — fique de olho em linnoff88-dev.github.io/arckhe-ai/cursos."
+  reply: "Obrigado! Sugestão registrada ({result.id}). Os cursos do ARCKHÉ.AI são abertos e gratuitos — fique de olho em https://linnoff88-dev.github.io/arckhe-ai/cursos."

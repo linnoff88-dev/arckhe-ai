@@ -13,7 +13,7 @@ A standalone menu is **a shop on a quiet street**. People rarely type in a menu�
 | Google (“restaurant near me,” “lunch open now”) | Google Business Profile with an **order link** to the menu, photos of the daily special, accurate hours, and weekly posts |
 | Instagram | Link in bio, a **“Menu” highlight**, and a daily special story with a link |
 | Email and SMS | Opt-in messages with the daily special or a direct link to order; follow local consent and opt-out rules |
-| Local community | Arckhéghbourhood groups or channels (see [local-marketing](marketing-local.md)) |
+| Local community | ARCKHÉghbourhood groups or channels (see [local-marketing](marketing-local.md)) |
 | In person | QR code on tables, at the counter, on the storefront, and on bags for **direct orders** and dine-in orders |
 
 ### 2. A reason: why order here instead of using the usual app?

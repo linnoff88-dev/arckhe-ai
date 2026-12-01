@@ -1,6 +1,6 @@
 Top 10 do GitHub · 05/11/2026
 
-A IA agora abre e clica nos programas do seu computador, e esse é só um dos projetos que mais cresceram hoje no GitHub. Passe o carrossel para ver o Top 10 do dia explicado sem complicação. Cursos grátis de IA no linnoff88-dev.github.io/arckhe-ai.
+A IA agora abre e clica nos programas do seu computador, e esse é só um dos projetos que mais cresceram hoje no GitHub. Passe o carrossel para ver o Top 10 do dia explicado sem complicação. Cursos grátis de IA no https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 
 1. vercel-labs/agent-desktop — https://github.com/vercel-labs/agent-desktop
 2. NVIDIA/auto-ontology — https://github.com/NVIDIA/auto-ontology
@@ -13,5 +13,5 @@ A IA agora abre e clica nos programas do seu computador, e esse é só um dos pr
 9. harry0703/MoneyPrinterTurbo — https://github.com/harry0703/MoneyPrinterTurbo
 10. max-sixty/worktrunk — https://github.com/max-sixty/worktrunk
 
-Cursos grátis de IA em linnoff88-dev.github.io/arckhe-ai
+Cursos grátis de IA em https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai
 #github #opensource #ia #programacao #arckheclub

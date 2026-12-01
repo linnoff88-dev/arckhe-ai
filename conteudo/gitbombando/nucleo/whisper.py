@@ -5,7 +5,7 @@ import json, os, re, subprocess, time, unicodedata, urllib.request
 from pathlib import Path
 
 HOME = Path.home()
-CFG = {"arckhevoz": os.environ.get("CS_ArckhéVOX", str(HOME / "projetos/arckhevoz"))}
+CFG = {"arckhevoz": os.environ.get("CS_ARCKHÉVOX", str(HOME / "projetos/arckhevoz"))}
 
 
 def sh(*a, **k):

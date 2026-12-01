@@ -2,7 +2,7 @@ service: agendar
 version: 1
 review: approved
 intent:
-  description: "Agendar uma conversa com a equipe Arckhé"
+  description: "Agendar uma conversa com a equipe ARCKHÉ"
   examples:
     - "quero agendar"
     - "marcar horário"

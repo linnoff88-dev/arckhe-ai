@@ -10,7 +10,7 @@ Verificação: `npm test`, `npm run check`, leitura dos arquivos e do JSON-LD. P
 
 ## Contrato e manutenção
 
-`arckhe.json` é um manifesto próprio do Arckhé, schema 1.0. Descreve identidade, idiomas, acesso, índices e relações. Não é padrão WebMCP nem comprovação de execução. `runtime_verified: false` significa que esta publicação não certifica o runtime das ferramentas.
+`arckhe.json` é um manifesto próprio do ARCKHÉ, schema 1.0. Descreve identidade, idiomas, acesso, índices e relações. Não é padrão WebMCP nem comprovação de execução. `runtime_verified: false` significa que esta publicação não certifica o runtime das ferramentas.
 
 `llms.txt` orienta a leitura; sitemap lista páginas públicas canônicas. Não colocar APIs, login, parâmetros de busca ou acervo restrito no sitemap. Manter traduções apenas quando a rota existe. Nunca usar o horário do build como atualização do conteúdo.
 

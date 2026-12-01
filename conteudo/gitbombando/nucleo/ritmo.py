@@ -1,4 +1,4 @@
-"""Ritmo da fala e cartão do fecho segurado (Arckhé, 28/10/2026) — corrige o avatar do HeyGen UMA vez, na montagem.
+"""Ritmo da fala e cartão do fecho segurado (ARCKHÉ, 28/10/2026) — corrige o avatar do HeyGen UMA vez, na montagem.
 
 Medido em 4 edições (28/10): 202–222 palavras/min, nenhum silêncio ≥ 0,3 s e o cartão do comentário 0,8–1,6 s na tela,
 com o vídeo cortando na última palavra. O HeyGen fala no ritmo dele (encurtar o roteiro só encurta o vídeo), então:
@@ -14,11 +14,11 @@ avatar/ritmo.json guarda a decisão (lido pelo cena.py e pelo compor_avatar.sh).
 import json, os, shutil, subprocess, wave
 from pathlib import Path
 
-ALVO_WPM = 182          # meio da faixa 160–190 pedida pela Arckhé
+ALVO_WPM = 182          # meio da faixa 160–190 pedida pela ARCKHÉ
 K_MAX = 1.12            # esticar mais que 12% começa a soar arrastado
 PAUSA = 0.75            # silêncio total antes da máxima (vão natural + inserido), dentro de 0,5–0,9 s
 PAUSA_MIN = 0.5         # o inserido nunca é menor que isto (o vão natural do HeyGen tem respiração, não é silêncio)
-CAUDA = 9.0             # segundos de cartão depois da última palavra (Arckhé: 8–10 s)
+CAUDA = 9.0             # segundos de cartão depois da última palavra (ARCKHÉ: 8–10 s)
 VERSAO = 1
 
 

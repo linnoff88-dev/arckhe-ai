@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """uso: motor/narrar.py <pasta-da-edicao> [atempo] [f1,f2 só para teste]
-Grava as falas do roteiro.json com a voz da Arckhé (motor do cardshorts: confere por transcrição e corta o fim),
+Grava as falas do roteiro.json com a voz da ARCKHÉ (motor do cardshorts: confere por transcrição e corta o fim),
 junta com pausa curta e grava o tempo de cada palavra em tempos.json. Mesmo método do eventosextremospub."""
 import json, subprocess, sys
 from pathlib import Path

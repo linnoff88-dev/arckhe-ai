@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radiografía de Margen — encuentre dónde el negocio pierde dinero</title>
@@ -13,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -80,7 +81,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -108,9 +109,9 @@
   <a class="brand" href="#top"><span class="emoji">🩻</span> Radiografía de Margen</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -121,7 +122,7 @@
     <a class="sec" href="#roadmap">Hoja de ruta</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/raio-x-margem" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/raio-x-margem" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -135,10 +136,10 @@
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
         <a class="btn ghost" href="../../app/?lang=es">Abrir la Radiografía</a>
-        <a class="btn ghost" href="https://github.com/inematds/raio-x-margem" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/raio-x-margem" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Radiografía de Margen: encuentre dónde el negocio pierde dinero y recupérelo"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Radiografía de Margen: encuentre dónde el negocio pierde dinero y recupérelo"></figure>
   </div>
 </header>
 
@@ -146,7 +147,7 @@
   <span class="chip">Qué es</span>
   <h2>Una herramienta por cada etapa de la venta</h2>
   <p class="sub">La pregunta deja de ser "¿usted necesita IA?" y pasa a ser "¿por dónde se le está yendo el dinero que ya facturó?". El kit cubre todo el camino, del primer contacto a la mensualidad.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Cazador de clientes, Radiografía, recetas y medición" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Cazador de clientes, Radiografía, recetas y medición" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🎯 Cazador de clientes</h3><p>Lista los negocios de una colonia o barrio con fuentes abiertas (OpenStreetMap en cualquier país, o el CSV de un registro local como el DENUE), lee el sitio de cada uno y puntúa a quien tiene demanda y está perdiendo dinero. Genera el mensaje de contacto listo.</p></div>
     <div class="card"><h3>🩻 Radiografía</h3><p>Se completa con el dueño en 40 minutos: calcula cada fuga en moneda local por mes (en margen, no en facturación), la ordena de la más rápida a la más difícil e imprime el informe "usted está dejando $X al mes".</p></div>
@@ -194,7 +195,7 @@
     <div class="card"><h3>Usar la app</h3><p>Solo un navegador. En línea por GitHub Pages o descargando el repositorio y abriendo el archivo.</p><pre><span class="c"># en línea</span>
 <span class="s">https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/app/?lang=es</span>
 <span class="c"># o local</span>
-<span class="k">git clone</span> https://github.com/inematds/raio-x-margem
+<span class="k">git clone</span> https://github.com/linnoff88-dev/raio-x-margem
 <span class="k">xdg-open</span> raio-x-margem/app/index.html</pre></div>
     <div class="card"><h3>Recolectar clientes</h3><p>Python 3 y Node, sin bibliotecas extra. El recolector de OpenStreetMap funciona en cualquier país; el registro local se descarga como CSV desde el sitio oficial.</p><pre><span class="k">python3</span> --version   <span class="c"># 3.10+</span>
 <span class="k">node</span> --version      <span class="c"># 18+</span></pre></div>
@@ -259,7 +260,7 @@
 <pre><span class="s">app/painel.html?lang=es</span>  →  <span class="k">Abrir diagnóstico</span> (el .json del paso 5)  →  <span class="k">Agregar mes</span>  <span class="c"># antes × después, % de la meta, acumulado y bono</span></pre>
   </div></div>
 
-  <div class="card" style="margin-top:22px;border-color:var(--amb)"><h3>⚖️ Dentro de las reglas</h3><p>El kit no raspa Google Maps, Instagram ni las apps de delivery (los términos lo prohíben), nunca usa el contacto de clientes que entrega la plataforma y solo guarda datos de empresa. La prospección B2B sigue la ley de cada país: en Colombia los datos corporativos quedan fuera de la Ley 1581; en Argentina se permiten datos de fuentes de acceso público irrestricto, con derecho de exclusión; en México la nueva LFPDPPP (2025) exige aviso de privacidad y opción de oposición; en Chile la Ley 21.719 entra en vigor el 01/12/2026, posiblemente aplazada; en Perú rige el nuevo reglamento desde 2025. Los datos de salud son datos sensibles en toda la región, y en México la publicidad médica puede requerir aviso o permiso de COFEPRIS (dato de proveedor, verifique la norma). Detalles en <a href="https://github.com/inematds/raio-x-margem/blob/main/docs/TERMOS.md" target="_blank" rel="noopener">docs/TERMOS.md</a> (en portugués) y <a href="https://github.com/inematds/raio-x-margem/blob/main/docs/mercados/latam-pesquisa-2026-10.md" target="_blank" rel="noopener">docs/mercados/latam-pesquisa-2026-10.md</a> (notas de investigación, en portugués).</p></div>
+  <div class="card" style="margin-top:22px;border-color:var(--amb)"><h3>⚖️ Dentro de las reglas</h3><p>El kit no raspa Google Maps, Instagram ni las apps de delivery (los términos lo prohíben), nunca usa el contacto de clientes que entrega la plataforma y solo guarda datos de empresa. La prospección B2B sigue la ley de cada país: en Colombia los datos corporativos quedan fuera de la Ley 1581; en Argentina se permiten datos de fuentes de acceso público irrestricto, con derecho de exclusión; en México la nueva LFPDPPP (2025) exige aviso de privacidad y opción de oposición; en Chile la Ley 21.719 entra en vigor el 01/12/2026, posiblemente aplazada; en Perú rige el nuevo reglamento desde 2025. Los datos de salud son datos sensibles en toda la región, y en México la publicidad médica puede requerir aviso o permiso de COFEPRIS (dato de proveedor, verifique la norma). Detalles en <a href="https://github.com/linnoff88-dev/raio-x-margem/blob/main/docs/TERMOS.md" target="_blank" rel="noopener">docs/TERMOS.md</a> (en portugués) y <a href="https://github.com/linnoff88-dev/raio-x-margem/blob/main/docs/mercados/latam-pesquisa-2026-10.md" target="_blank" rel="noopener">docs/mercados/latam-pesquisa-2026-10.md</a> (notas de investigación, en portugués).</p></div>
 </div></section>
 
 <section id="fontes"><div class="wrap">
@@ -271,7 +272,7 @@
     <thead><tr><th>Fuente</th><th>Daría</th><th>Qué lo impide</th><th>En su lugar</th></tr></thead>
     <tbody><tr><td><b>Google Maps</b></td><td>calificación, reseñas, teléfono, horario</td><td>Términos de Maps Platform 3.2.3 (sin raspado)</td><td>verificación en el Cazador · Places API (solo place_id) · Perfil de Empresa del dueño</td></tr><tr><td><b>Instagram</b></td><td>actividad, publicaciones, seguidores</td><td>Términos de Instagram y Meta (recolección automatizada)</td><td>@ del sitio · verificación · API Business Discovery · Estadísticas del dueño</td></tr><tr><td><b>Apps de delivery</b></td><td>presencia, calificación, precios</td><td>términos de cada app</td><td>enlace en el sitio del restaurante · búsqueda web · reportes del portal de socios</td></tr><tr><td><b>Sitios de reserva</b></td><td>presencia, calificación, precios</td><td>Booking A15.2, Airbnb 11.1, Tripadvisor</td><td>registros de turismo · sitio del hotel · extranet de la OTA con el dueño</td></tr></tbody>
   </table></div>
-  <div class="card" style="margin-top:18px;border-color:var(--amb)"><p><b>Recolección automática, toda con fuentes abiertas:</b> la pantalla <a href="../../app/coletar.html?lang=es">Recolectar</a> (con <code>python3 coletor/servidor.py</code>) o un comando: <code>bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba</code>. Los recolectores de registros hoy cubren Brasil; en otros países use OpenStreetMap más un CSV del registro local.</p><p><a href="https://github.com/inematds/raio-x-margem/blob/main/docs/es/FONTES-E-LIMITES.md" target="_blank" rel="noopener">Informe completo: Fuentes y límites</a></p></div>
+  <div class="card" style="margin-top:18px;border-color:var(--amb)"><p><b>Recolección automática, toda con fuentes abiertas:</b> la pantalla <a href="../../app/coletar.html?lang=es">Recolectar</a> (con <code>python3 coletor/servidor.py</code>) o un comando: <code>bash coletor/rodar.sh --setor restaurante --uf PR --cidade Curitiba</code>. Los recolectores de registros hoy cubren Brasil; en otros países use OpenStreetMap más un CSV del registro local.</p><p><a href="https://github.com/linnoff88-dev/raio-x-margem/blob/main/docs/es/FONTES-E-LIMITES.md" target="_blank" rel="noopener">Informe completo: Fuentes y límites</a></p></div>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
@@ -305,8 +306,8 @@
   <div class="wrap">
     <div class="pill">HTML + JS puro</div><div class="pill">Python 3 + Node</div><div class="pill">Datos abiertos</div><div class="pill">MIT</div>
     <p style="margin-top:18px">Radiografía de Margen · kit abierto y gratuito ·
-      <a href="https://github.com/inematds/raio-x-margem">inematds/raio-x-margem</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai">ARCKHÉ.AI</a></p>
+      <a href="https://github.com/linnoff88-dev/raio-x-margem">linnoff88-dev/raio-x-margem</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai">ARCKHÉ.AI</a></p>
   </div>
 </footer>
 

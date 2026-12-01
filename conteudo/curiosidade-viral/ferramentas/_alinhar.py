@@ -40,7 +40,7 @@ with open("/tmp/explicavideos-whisper.lock", "w") as lock:
     for sg in req["segs"]:
         wav, dur = trim(sg["wav"])
         segs, _ = model.transcribe(wav, language=req.get("lang", "pt"), word_timestamps=True,
-                                   condition_on_previous_text=False, initial_prompt=req.get("prompt", "Arckhé, Arckhé Maldaner."))
+                                   condition_on_previous_text=False, initial_prompt=req.get("prompt", "ARCKHÉ, ARCKHÉ Maldaner."))
         heard = [(w.word.strip(), float(w.start), float(w.end)) for s in segs for w in (s.words or []) if w.word.strip()]
         want = sg["text"].split()
         a, b = [norm(w) for w in want], [norm(h[0]) for h in heard]

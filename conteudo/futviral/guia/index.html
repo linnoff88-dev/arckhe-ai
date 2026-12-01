@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>futviral — o radar do futebol do YouTube em 3 minutos</title>
-<meta name="description" content="futviral: sistema que transcreve os vídeos dos 10 maiores canais de futebol do YouTube e monta, sozinho, um vídeo 9:16 com os fatos, a fonte na tela e a Arckhé comentando. Rumor é rumor, sem aposta e sem torcer.">
+<meta name="description" content="futviral: sistema que transcreve os vídeos dos 10 maiores canais de futebol do YouTube e monta, sozinho, um vídeo 9:16 com os fatos, a fonte na tela e a ARCKHÉ comentando. Rumor é rumor, sem aposta e sem torcer.">
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/futviral/guia/">
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/futviral/guia/en/">
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/futviral/guia/es/">
@@ -13,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -107,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">⚽</span> futviral</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
@@ -119,7 +120,7 @@
     <a class="sec" href="#regras">Regras</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/futviral" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/futviral" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -129,26 +130,26 @@
     <div>
       <span class="chip">Vídeo 9:16 · Futebol · automático</span>
       <h1>O que o futebol do YouTube disse, em <span class="amb">3 minutos</span></h1>
-      <p class="lead">Os 10 maiores canais de futebol do YouTube (Brasileirão, futebol europeu, mercado da bola e polêmicas), transcritos, conferidos e resumidos num vídeo com a fonte na tela e a Arckhé comentando.</p>
+      <p class="lead">Os 10 maiores canais de futebol do YouTube (Brasileirão, futebol europeu, mercado da bola e polêmicas), transcritos, conferidos e resumidos num vídeo com a fonte na tela e a ARCKHÉ comentando.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/inematds/futviral" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/futviral" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner RADAR FUTEBOL: o que os 10 maiores canais de futebol do YouTube disseram, em 3 minutos"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner RADAR FUTEBOL: o que os 10 maiores canais de futebol do YouTube disseram, em 3 minutos"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O futviral é um sistema que faz, sozinho, vídeos verticais (9:16) de 2 a 3 minutos com o resumo do que os 10 maiores canais de futebol do YouTube disseram: Brasileirão, futebol europeu, mercado da bola, polêmicas e negócios do futebol. Ele "assiste" aos vídeos pela transcrição, separa os fatos e os números com a fonte de cada um e monta um vídeo com números grandes, carimbos (RUMOR, NEGOCIANDO, FECHADO, POLÊMICA) e a Arckhé (Arckhé Maldaner, criador do Arckhé) comentando em avatar. Rumor é tratado como rumor, nenhum clube tem lado e aposta não entra. Serve para quem quer saber, em poucos minutos, o que os principais canais andam falando. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen.</p>
+  <p>O futviral é um sistema que faz, sozinho, vídeos verticais (9:16) de 2 a 3 minutos com o resumo do que os 10 maiores canais de futebol do YouTube disseram: Brasileirão, futebol europeu, mercado da bola, polêmicas e negócios do futebol. Ele "assiste" aos vídeos pela transcrição, separa os fatos e os números com a fonte de cada um e monta um vídeo com números grandes, carimbos (RUMOR, NEGOCIANDO, FECHADO, POLÊMICA) e a ARCKHÉ (ARCKHÉ Maldaner, criador do ARCKHÉ) comentando em avatar. Rumor é tratado como rumor, nenhum clube tem lado e aposta não entra. Serve para quem quer saber, em poucos minutos, o que os principais canais andam falando. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Um radar de futebol que se monta sozinho</h2>
   <p class="sub">O futviral lê o que os canais publicaram, confere cada fato contra a transcrição e publica um vídeo pronto. O vídeo relata o que cada canal disse, sempre com a fonte, sem torcer por ninguém.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Fluxo do futviral: coleta, transcrição, roteiro, conferência, avatar e publicação" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Fluxo do futviral: coleta, transcrição, roteiro, conferência, avatar e publicação" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔎 Só fato com fonte</h3><p>Cada fato ou número precisa estar na transcrição, com o trecho literal. Canal, data e título aparecem na tela. Placar, valor de transferência e multa só entram se o canal disse.</p></div>
     <div class="card"><h3>📰 Rumor é rumor</h3><p>Contratação, saída ou demissão de técnico só vira "fechado" quando o clube confirma; antes disso é "rumor" ou "negociando". Tudo atribuído a quem disse, sem torcer. Aposta não entra.</p></div>
@@ -172,10 +173,10 @@
   <div class="grid g3" style="margin-top:26px">
     <div class="card"><div class="num">1</div><h3>Coleta e transcrição</h3><p>Lista os vídeos dos canais de <code>canais.json</code> (só metadados, yt-dlp), escolhe primeiro o mais visto de cada canal (até 3 por canal, sem repetir vídeo já usado e pulando vídeo/live com mais de 75 min), pega a legenda do YouTube e, se não houver, baixa o áudio e transcreve localmente (arckhevoz, Whisper large-v3; em inglês para o Fabrizio Romano).</p></div>
     <div class="card"><div class="num">2</div><h3>Roteiro</h3><p>O <code>claude -p</code> lê as transcrições e grava <code>base.md</code> (cada fato, quem disse, o vídeo e o trecho literal), <code>roteiro.json</code> (falas e visuais) e <code>legenda.txt</code>.</p></div>
-    <div class="card"><div class="num">3</div><h3>Conferência</h3><p>O <code>auto/checar.py</code> confere os trechos na transcrição, os números por extenso na fala, pelo menos 5 assuntos, o aviso "Rumor só vale quando o clube confirma.", o CTA do linnoff88-dev.github.io/arckhe-ai e reprova qualquer fala de aposta. Reprovou: volta uma vez para correção.</p></div>
-    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>O HeyGen gera o avatar da Arckhé pelo estúdio (assinatura). Se falhar, sai a versão com a foto e a voz da Arckhé, que só vai ao bot.</p></div>
+    <div class="card"><div class="num">3</div><h3>Conferência</h3><p>O <code>auto/checar.py</code> confere os trechos na transcrição, os números por extenso na fala, pelo menos 5 assuntos, o aviso "Rumor só vale quando o clube confirma.", o CTA do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai e reprova qualquer fala de aposta. Reprovou: volta uma vez para correção.</p></div>
+    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>O HeyGen gera o avatar da ARCKHÉ pelo estúdio (assinatura). Se falhar, sai a versão com a foto e a voz da ARCKHÉ, que só vai ao bot.</p></div>
     <div class="card"><div class="num">5</div><h3>Vídeo</h3><p>O <code>motor/palco.html</code> é renderizado quadro a quadro pelo Playwright, com contadores, carimbos e a fonte na tela. A imagem é a miniatura do vídeo do canal: lance, gol e escudo de clube não entram.</p></div>
-    <div class="card"><div class="num">6</div><h3>Publicação</h3><p>Na agenda, o vídeo pronto vai primeiro ao bot v3 como prévia; ao meio-dia o <code>auto/publicar-pendente.sh</code> publica no YouTube Arckhé Club24 (lives24) pelo <code>yt-pubx</code> e manda o link ao bot.</p></div>
+    <div class="card"><div class="num">6</div><h3>Publicação</h3><p>Na agenda, o vídeo pronto vai primeiro ao bot v3 como prévia; ao meio-dia o <code>auto/publicar-pendente.sh</code> publica no YouTube ARCKHÉ Club24 (lives24) pelo <code>yt-pubx</code> e manda o link ao bot.</p></div>
   </div>
 </div></section>
 
@@ -191,7 +192,7 @@
 <section id="canais"><div class="wrap">
   <span class="chip">Os 10 canais</span>
   <h2>Quem o futviral acompanha</h2>
-  <p class="sub">Escolhidos em 26/10/2026 por medição própria (yt-dlp, mediana de views dos últimos 15 vídeos, canal ativo e falado). Canal de melhores momentos, de reação de torcida e de aposta ficou de fora. Detalhes em <a href="https://github.com/inematds/futviral/blob/main/pesquisa/canais.md" target="_blank" rel="noopener"><code>pesquisa/canais.md</code></a>.</p>
+  <p class="sub">Escolhidos em 26/10/2026 por medição própria (yt-dlp, mediana de views dos últimos 15 vídeos, canal ativo e falado). Canal de melhores momentos, de reação de torcida e de aposta ficou de fora. Detalhes em <a href="https://github.com/linnoff88-dev/futviral/blob/main/pesquisa/canais.md" target="_blank" rel="noopener"><code>pesquisa/canais.md</code></a>.</p>
   <div class="grid g3">
     <div class="card"><h3>🌍 Futebol europeu e mercado mundial</h3><p>Eurão (resumões e histórias do futebol europeu), Fabrizio Romano (mercado mundial, em inglês) e Fred Caldeira (europeu e opinião).</p></div>
     <div class="card"><h3>📺 Notícias, debate e opinião</h3><p>Jovem Pan Esportes (notícias e debate), Jozão (opinião sobre os jogos), Chico Garcia (Brasileirão) e Mauro Cezar (opinião e polêmica).</p></div>
@@ -202,14 +203,14 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que precisa estar na máquina</h2>
-  <p class="sub">O futviral não é um app isolado: ele usa outras ferramentas do ecossistema Arckhé, todas em <code>~/projetos/</code>, num computador com GPU. O repositório fica em <code>~/projetos/futviral</code> (os timers do systemd e os links apontam para lá).</p>
+  <p class="sub">O futviral não é um app isolado: ele usa outras ferramentas do ecossistema ARCKHÉ, todas em <code>~/projetos/</code>, num computador com GPU. O repositório fica em <code>~/projetos/futviral</code> (os timers do systemd e os links apontam para lá).</p>
   <div class="grid g3">
     <div class="card"><h3>Coleta e transcrição</h3><p><code>yt-dlp</code> para listar e baixar. <strong>arckhevoz</strong> (<code>~/projetos/arckhevoz</code>, com <code>baixar_v1.py</code> e <code>transcrever_v1.py</code>) é o kit local de download e transcrição com Whisper.</p></div>
     <div class="card"><h3>Render</h3><p>Node com Playwright e ffmpeg. <code>motor/node_modules</code> é um link para <code>~/projetos/eventosextremospub/motor/node_modules</code>; sem esse projeto, rode <code>npm install playwright</code> em <code>motor/</code>.</p></div>
     <div class="card"><h3>Roteiro</h3><p><code>claude</code> (Claude Code logado na assinatura, chamado como <code>claude -p</code>). O longo de fim de semana usa o motor <code>~/projetos/explicavideos/engine/v2</code>.</p></div>
-    <div class="card"><h3>Avatar e voz</h3><p>O estúdio do HeyGen aberto num navegador em tela virtual (Xvfb <code>:99</code>), com o perfil já logado do projeto explicavideos. Sem ele, a rodada sai com a foto e a voz clonada da Arckhé (Chatterbox, voz <code>nei</code>, pelo projeto <code>~/projetos/cardshorts</code>).</p></div>
-    <div class="card"><h3>Publicação</h3><p><strong>yt-pubx</strong> (<code>~/projetos/yt-pubx</code>), a ferramenta que publica no YouTube; <strong>lives24</strong> é o nome dele para o canal Arckhé Club24.</p></div>
-    <div class="card"><h3>Aviso no Telegram</h3><p>O <strong>bot v3</strong> é o bot de Telegram da Arckhé que recebe cada vídeo e aviso, pelo script <code>~/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs</code>.</p></div>
+    <div class="card"><h3>Avatar e voz</h3><p>O estúdio do HeyGen aberto num navegador em tela virtual (Xvfb <code>:99</code>), com o perfil já logado do projeto explicavideos. Sem ele, a rodada sai com a foto e a voz clonada da ARCKHÉ (Chatterbox, voz <code>nei</code>, pelo projeto <code>~/projetos/cardshorts</code>).</p></div>
+    <div class="card"><h3>Publicação</h3><p><strong>yt-pubx</strong> (<code>~/projetos/yt-pubx</code>), a ferramenta que publica no YouTube; <strong>lives24</strong> é o nome dele para o canal ARCKHÉ Club24.</p></div>
+    <div class="card"><h3>Aviso no Telegram</h3><p>O <strong>bot v3</strong> é o bot de Telegram da ARCKHÉ que recebe cada vídeo e aviso, pelo script <code>~/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs</code>.</p></div>
   </div>
 </div></section>
 
@@ -219,19 +220,19 @@
   <p class="sub">Comandos reais do repositório, executados na raiz do projeto.</p>
   <div class="step"><div class="b">1</div><div>
     <h3>Baixar o projeto e os irmãos</h3>
-    <p>O futviral fica em <code>~/projetos/futviral</code> e usa projetos públicos do Arckhé ao lado dele. Precisa também de <code>yt-dlp</code>, <code>ffmpeg</code>, <code>node</code> e do <code>claude</code> logado na assinatura.</p>
+    <p>O futviral fica em <code>~/projetos/futviral</code> e usa projetos públicos do ARCKHÉ ao lado dele. Precisa também de <code>yt-dlp</code>, <code>ffmpeg</code>, <code>node</code> e do <code>claude</code> logado na assinatura.</p>
     <pre><span class="k">cd</span> ~/projetos
-<span class="k">git clone</span> <span class="s">https://github.com/inematds/futviral</span>
+<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/futviral</span>
 <span class="k">for</span> r <span class="k">in</span> arckhevoz yt-pubx cardshorts explicavideos refazvideo eventosextremospub; <span class="k">do</span>
-  <span class="k">git clone</span> <span class="s">https://github.com/inematds/$r</span>
+  <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/$r</span>
 <span class="k">done</span></pre>
-    <p>Cada irmão tem o próprio README com a configuração: as credenciais do canal no <a href="https://github.com/inematds/yt-pubx" target="_blank" rel="noopener">yt-pubx</a>, o bot de Telegram no <a href="https://github.com/inematds/refazvideo" target="_blank" rel="noopener">refazvideo</a>, o perfil do estúdio HeyGen e a tela virtual no <a href="https://github.com/inematds/explicavideos" target="_blank" rel="noopener">explicavideos</a>, a transcrição no <a href="https://github.com/inematds/arckhevoz" target="_blank" rel="noopener">arckhevoz</a> e a voz no <a href="https://github.com/inematds/cardshorts" target="_blank" rel="noopener">cardshorts</a>. O teste do passo 3 já precisa do arckhevoz, do cardshorts e do refazvideo; a publicação precisa de todos.</p>
+    <p>Cada irmão tem o próprio README com a configuração: as credenciais do canal no <a href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">yt-pubx</a>, o bot de Telegram no <a href="https://github.com/linnoff88-dev/refazvideo" target="_blank" rel="noopener">refazvideo</a>, o perfil do estúdio HeyGen e a tela virtual no <a href="https://github.com/linnoff88-dev/explicavideos" target="_blank" rel="noopener">explicavideos</a>, a transcrição no <a href="https://github.com/linnoff88-dev/arckhevoz" target="_blank" rel="noopener">arckhevoz</a> e a voz no <a href="https://github.com/linnoff88-dev/cardshorts" target="_blank" rel="noopener">cardshorts</a>. O teste do passo 3 já precisa do arckhevoz, do cardshorts e do refazvideo; a publicação precisa de todos.</p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
     <h3>Escolher os canais</h3>
     <p>A lista fica em <code>canais.json</code>. Para pausar um canal sem apagar, use <code>"ativo": false</code>. O <code>handle</code> é o caminho do canal no YouTube, <code>rk</code> é o rótulo que aparece na tela e <code>lang</code> é a língua do canal para o Whisper (padrão pt).</p>
     <pre>{<span class="s">"handle"</span>: <span class="s">"channel/UCX1em-uaFMS02Rrk_Bowyng"</span>, <span class="s">"nome"</span>: <span class="s">"Fabrizio Romano"</span>, <span class="s">"rk"</span>: <span class="s">"MERCADO MUNDIAL"</span>, <span class="s">"lang"</span>: <span class="s">"en"</span>, <span class="s">"ativo"</span>: true}</pre>
-    <p>Se outro canal de futebol consolidado aparecer em destaque, o sistema sugere a inclusão na mensagem do bot (nunca canal emergente nem de aposta). Só entra com o ok da Arckhé.</p>
+    <p>Se outro canal de futebol consolidado aparecer em destaque, o sistema sugere a inclusão na mensagem do bot (nunca canal emergente nem de aposta). Só entra com o ok da ARCKHÉ.</p>
   </div></div>
   <div class="step"><div class="b">3</div><div>
     <h3>Testar sem avatar e sem publicar</h3>
@@ -263,7 +264,7 @@
   </div></div>
   <div class="step"><div class="b">7</div><div>
     <h3>Acompanhar no Telegram e no YouTube</h3>
-    <p>Na agenda, o bot v3 recebe a prévia às 09:00 e o link do Arckhé Club24 (lives24) depois do meio-dia. Rodada à mão (passo 4) publica na hora. Se não houver pauta ou algo falhar, o bot recebe o aviso.</p>
+    <p>Na agenda, o bot v3 recebe a prévia às 09:00 e o link do ARCKHÉ Club24 (lives24) depois do meio-dia. Rodada à mão (passo 4) publica na hora. Se não houver pauta ou algo falhar, o bot recebe o aviso.</p>
   </div></div>
 </div></section>
 
@@ -277,7 +278,7 @@
     <div class="card"><h3>⚖️ Sem torcer</h3><p>Tudo é atribuído a quem disse. Polêmica é o que ELES disseram; nenhum clube tem lado.</p></div>
     <div class="card"><h3>🚫 Sem aposta</h3><p>Nada de bet, odd ou palpite. O portão reprova a fala.</p></div>
     <div class="card"><h3>📺 Sem imagem de jogo</h3><p>Lance, gol, imagem de jogo e escudo de clube não entram (direito de transmissão). A tela usa número, tabela, carimbo e a miniatura do vídeo do canal.</p></div>
-    <div class="card"><h3>🗣️ Tom da Arckhé e CTA</h3><p>Fala no tom da Arckhé ("você"), com números por extenso. No fim, uma pergunta para comentar e o CTA do linnoff88-dev.github.io/arckhe-ai.</p></div>
+    <div class="card"><h3>🗣️ Tom da ARCKHÉ e CTA</h3><p>Fala no tom da ARCKHÉ ("você"), com números por extenso. No fim, uma pergunta para comentar e o CTA do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.</p></div>
   </div>
 </div></section>
 
@@ -285,8 +286,8 @@
   <div class="wrap">
     <div class="pill">yt-dlp + Whisper</div><div class="pill">Claude Code</div><div class="pill">Playwright + ffmpeg</div><div class="pill">HeyGen (estúdio)</div>
     <p style="margin-top:18px">futviral · rumor só vale quando o clube confirma · conteúdo citado pertence aos canais de origem · licença MIT ·
-      <a href="https://github.com/inematds/futviral">inematds/futviral</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai">ARCKHÉ.AI</a></p>
+      <a href="https://github.com/linnoff88-dev/futviral">linnoff88-dev/futviral</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai">ARCKHÉ.AI</a></p>
   </div>
 </footer>
 

@@ -1,12 +1,12 @@
 # Piloto ARCKHÉ.AI — resultados (2026-10-02)
 
-Projeto real do framework aplicado ao site [linnoff88-dev.github.io/arckhe-ai](https://www.linnoff88-dev.github.io/arckhe-ai).
+Projeto real do framework aplicado ao site [https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).
 LLM local: Ollama `qwen3.6:35b-a3b` (chat) + `bge-m3` (embeddings), numa GPU NVIDIA GB10.
 
 ## F0 — Inventário
 
 ```
-transformsite inventory --sitemap https://www.linnoff88-dev.github.io/arckhe-ai/sitemap.xml --sitemap https://www.linnoff88-dev.github.io/arckhe-ai/courses-sitemap.xml
+transformsite inventory --sitemap https://linnoff88-dev.github.io/arckhe-ai/sitemap.xml --sitemap https://linnoff88-dev.github.io/arckhe-ai/courses-sitemap.xml
 ```
 
 | | |
@@ -47,7 +47,7 @@ Detalhe por pergunta: `tests/resultados/golden-2026-10-02.jsonl`.
 
 ## F2 — Serviços e conversa
 
-Serviços do piloto: `agendar` (conversa com a equipe Arckhé), `fale_conosco`, `sugerir_curso`.
+Serviços do piloto: `agendar` (conversa com a equipe ARCKHÉ), `fale_conosco`, `sugerir_curso`.
 
 ```
 transformsite eval --scenarios tests/cenarios              → 13/13 (LLM falso, determinístico)

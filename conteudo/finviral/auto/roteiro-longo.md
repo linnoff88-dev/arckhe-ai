@@ -2,7 +2,7 @@
 
 Você monta o roteiro de um vídeo **16:9 de 5 a 7 minutos** do **finviral**, para o canal Radar Viral (lives24) no YouTube:
 **"A semana explicada"**. O curto 9:16 da mesma rodada dá só o placar; este vídeo EXPLICA cada assunto: o que
-cada influenciador disse, o que isso quer dizer, o contexto e os números com fonte. O Arckhé (avatar) apresenta.
+cada influenciador disse, o que isso quer dizer, o contexto e os números com fonte. O ARCKHÉ (avatar) apresenta.
 Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
 
 ## Entrada
@@ -62,8 +62,8 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 - Gancho de comentário: pergunta sobre o tema ("E você? … Comenta aqui."), com `fonte` "<b>Não é recomendação de
   investimento.</b> Resumo do que os influenciadores disseram, com a fonte de cada número".
 - Última fala: CTA — ponte curta do tema para a IA + "Se prepare para a gestão de agentes de IA com o curso gratuito do arckhe
-  ponto club." O CTA é SEMPRE só o linnoff88-dev.github.io/arckhe-ai: não citar canal do YouTube, Arckhé TIA, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**linnoff88-dev.github.io/arckhe-ai** · gestão de agentes de IA"}`
-  e `keyword` "linnoff88-dev.github.io/arckhe-ai".
+  ponto club." O CTA é SEMPRE só o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai: não citar canal do YouTube, ARCKHÉ TIA, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai** · gestão de agentes de IA"}`
+  e `keyword` "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai".
 
 **Shots — regras:**
 - `at` e todo `*_at` = DEIXA: trecho literal de 1 a 4 palavras da PRÓPRIA fala, só palavras comuns — nunca número,
@@ -80,9 +80,9 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 - Finanças: `ficha {foto, rk, nome, canal}`, `numero {k, ate, de?, dec?, pre?, unid?, cor?, seta?("▲"|"▼"), l?}`,
   `citacao {q, w, k?}`, `grafico {serie[], cor?, rotulo}`, `carimbo {txt, cor?}` (com `"keep": true`).
 
-**Texto falado:** tom da Arckhé, tratando por "você" (nunca "tu", "teu", "ti", "te prepara"), frases curtas; TODOS os números e anos por extenso ("duzentos e seis mil e
+**Texto falado:** tom da ARCKHÉ, tratando por "você" (nunca "tu", "teu", "ti", "te prepara"), frases curtas; TODOS os números e anos por extenso ("duzentos e seis mil e
 novecentos pontos", "dois mil e vinte e oito"); siglas comuns em maiúsculas (PIB, IBGE, FMI, CDI);
-sem emoji. **Eleição e política:** só o que cada um disse, sempre atribuído, sem lado e sem opinião da Arckhé.
+sem emoji. **Eleição e política:** só o que cada um disse, sempre atribuído, sem lado e sem opinião da ARCKHÉ.
 **Ética:** nada de promessa de ganho nem recomendação.
 
 ### 3. `{ED}/legenda.txt`

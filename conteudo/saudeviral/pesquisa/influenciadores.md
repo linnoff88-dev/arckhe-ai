@@ -1,6 +1,6 @@
 # Influenciadores de saúde do Brasil — pesquisa de 10/10/2026
 
-Base da lista do saudeviral (`canais.json`). Augusto Cury saiu por decisão da Arckhé (político).
+Base da lista do saudeviral (`canais.json`). Augusto Cury saiu por decisão da ARCKHÉ (político).
 Dados brutos em `pesquisa/2026-10-10/` (`ig_profiles*.json`, `ig_search.json`: Apify; `youtube-freq/`: yt-dlp).
 
 ## Como foi medido

@@ -28,7 +28,7 @@ Y como viralizar es la parte fácil, el kit incluye el resto del modelo: **dos a
 | `ferramentas/` | `novo.py`, `gancho_check.py` (verificador), `storyboard.py`, `voz.py` (voz local sincronizada con la palabra), `montar.py`, `mezcla.py`, `preparar.py` |
 | `motor/` | base del renderizado (HyperFrames + Three.js), fuentes locales |
 | `agentes/` | `curio.md` + `curio_triagem.py`, `clic.md` + `clic_regras.py`, `link.py`, ejemplos |
-| `exemplos/geladeira/` | el reel de demostración, del guion a la página del reel (MP4 en [Releases](https://github.com/inematds/curiosidade-viral/releases/tag/video-v1.0.0)) |
+| `exemplos/geladeira/` | el reel de demostración, del guion a la página del reel (MP4 en [Releases](https://github.com/linnoff88-dev/curiosidade-viral/releases/tag/video-v1.0.0)) |
 | `docs/caso-e-metodo.md` | el caso real (una semana, cuenta desde cero) y lo que enseña |
 | `testes/` | `python3 -m unittest discover -s testes` |
 
@@ -59,14 +59,14 @@ Y como viralizar es la parte fácil, el kit incluye el resto del modelo: **dos a
 ## Instalar
 
 ```bash
-git clone https://github.com/inematds/curiosidade-viral.git
+git clone https://github.com/linnoff88-dev/curiosidade-viral.git
 cd curiosidade-viral
 bash instalar.sh
 ```
 
 Necesita Node.js 22+, ffmpeg y Python 3 con numpy (Ubuntu/Debian: `sudo apt install python3-numpy`; Mac: `python3 -m pip install numpy`).
 
-**Voz local (opcional, requiere GPU NVIDIA):** `voz.py` usa Chatterbox (clona tu voz a partir de 10–20 s de audio) y Whisper (mide el tiempo de cada palabra). Indica dónde están: `CHATTERBOX_PYTHON` (python del entorno de Chatterbox), `ArckhéVOX_DIR`
+**Voz local (opcional, requiere GPU NVIDIA):** `voz.py` usa Chatterbox (clona tu voz a partir de 10–20 s de audio) y Whisper (mide el tiempo de cada palabra). Indica dónde están: `CHATTERBOX_PYTHON` (python del entorno de Chatterbox), `ARCKHÉVOX_DIR`
 (carpeta con el venv de Whisper) y `VC_VOZ=/caminho/tu-voz.wav`. Sin GPU, omite la voz: `montar.py --sem-voz` crea el reel con subtítulos y música.
 
 Nada de esto llama a una API de pago.
@@ -82,4 +82,4 @@ Nada de esto llama a una API de pago.
 
 Las cifras del caso corresponden a una semana y no son una promesa de resultados.
 
-Licencia MIT · Arckhé · https://linnoff88-dev.github.io/arckhe-ai
+Licencia MIT · ARCKHÉ · https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai

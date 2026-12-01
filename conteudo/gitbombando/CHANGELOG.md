@@ -7,9 +7,9 @@
 - Capa: quando título + manchete passam de 600 px, mede pelo TOP 10 amarelo e sobe a arte (manchete não cai atrás do avatar).
 - Whisper: tapa-buraco retranscreve só o buraco (pulava o pódio de novo).
 - Carrossel: vai para o Instagram/TikTok arckhe.tech (marca FTD, lives3); legenda sem link; gancho encolhe até caber;
-  lista do fecho com reticências; QR code legível no README é descartado; cartão Arckhé quando falta imagem;
+  lista do fecho com reticências; QR code legível no README é descartado; cartão ARCKHÉ quando falta imagem;
   filtro de tema da área (`claude -p`) tira projeto que só usa a etiqueta.
-- Revisores: defeito pequeno que não atrapalha entender vira sugestão e a peça segue (Arckhé: "pouca coisa, deixa rodar").
+- Revisores: defeito pequeno que não atrapalha entender vira sugestão e a peça segue (ARCKHÉ: "pouca coisa, deixa rodar").
 
 ## 1.2.0 — 04/11/2026
 - Dois carrosséis diários (`carrossel/`, `auto/carrossel.sh`): Top 10 do GitHub às 14h e Top da área às 18h (uma área por dia da

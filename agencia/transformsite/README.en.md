@@ -37,7 +37,7 @@ legacy forms ──convert──► services/*.yaml ──► slot machine ─�
 ## Quick install (5 minutes)
 
 ```bash
-pipx install git+https://github.com/inematds/transformsite      # or: pip install .
+pipx install git+https://github.com/linnoff88-dev/transformsite      # or: pip install .
 ollama pull qwen3.6:35b-a3b && ollama pull bge-m3                # any instruct model works (e.g. qwen2.5:7b)
 
 transformsite init meubot --org "Minha Empresa" --url https://www.minhaempresa.com.br --contact atendimento@minhaempresa.com.br
@@ -111,7 +111,7 @@ Human handoff: `handoff.targets` (`panel`, `email:...`, `telegram:<chat_id>`). I
 ## Deploy on a VPS
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/inematds/transformsite/main/deploy/vps/install.sh | sudo bash -s -- \
+curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/transformsite/main/deploy/vps/install.sh | sudo bash -s -- \
   --domain bot.suaempresa.com.br --site https://www.suaempresa.com.br --org "Sua Empresa" --contact atendimento@suaempresa.com.br --whatsapp
 ```
 
@@ -121,7 +121,7 @@ Comes up with Docker Compose: **app + Ollama + Evolution API (WhatsApp) + Caddy 
 ## Pilot: ARCKHÉ.AI
 
 The [`pilot/`](pilot/) folder is the real project used to validate the framework with the site
-[linnoff88-dev.github.io/arckhe-ai](https://www.linnoff88-dev.github.io/arckhe-ai): 386 pages → 1,512 chunks; with 73 test questions and a local LLM,
+[https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai): 386 pages → 1,512 chunks; with 73 test questions and a local LLM,
 **92.6%** of answers with a valid source, **100%** "I don't know" out of scope, **100%** injection
 blocked, p95 of 2.6 s; **13/13** conversation scripts. Details in [`pilot/RESULTADOS.md`](pilot/RESULTADOS.md) (in Portuguese).
 
@@ -132,4 +132,4 @@ uv venv && uv pip install -e '.[dev]'
 pytest -q                       # no network, deterministic fake LLM
 ```
 
-MIT License · made by [Arckhé](https://www.linnoff88-dev.github.io/arckhe-ai) — open and free content.
+MIT License · made by [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai) — open and free content.

@@ -24,13 +24,13 @@ R = json.loads((E / "roteiro.json").read_text())
 T = {t["id"]: t for t in json.loads((E / ("avatar/tempos.json" if AVATAR else "tempos.json")).read_text())}
 ORDEM = [f["id"] for f in R["falas"]]
 
-# respiros (Arckhé, 14/10/2026): 1 s de pausa com cartão de virada antes de cada assunto ("assunto" na fala) e antes da
+# respiros (ARCKHÉ, 14/10/2026): 1 s de pausa com cartão de virada antes de cada assunto ("assunto" na fala) e antes da
 # pergunta (penúltima fala). A cena é deslocada aqui; o áudio/vídeo ganha o mesmo buraco no motor/respiros.py.
-VIRA = 1.7  # folha virando: 0,6 s a tela sai, 0,5 s o cartão, 0,6 s o cartão vira (Arckhé, 14/10/2026)
+VIRA = 1.7  # folha virando: 0,6 s a tela sai, 0,5 s o cartão, 0,6 s o cartão vira (ARCKHÉ, 14/10/2026)
 ASS = [i for i, f in enumerate(R["falas"]) if f.get("assunto")]
 PERG = len(ORDEM) - 2 if len(ORDEM) >= 4 else None
 RESP = []  # corte na linha ORIGINAL do áudio
-# o corte cai no SILÊNCIO real entre as duas falas (Arckhé, 14/10/2026: no corte pelo tempo da transcrição sobrou
+# o corte cai no SILÊNCIO real entre as duas falas (ARCKHÉ, 14/10/2026: no corte pelo tempo da transcrição sobrou
 # sílaba do "resto" depois da virada, e no Primo Rico o tempo chutado partiu a frase ao meio); sem silêncio perto,
 # ou com fala de tempo chutado ao lado, essa virada não entra (melhor sem virada que com a voz partida)
 AUDIO = E / ("avatar/avatar.wav" if AVATAR else "narracao.wav")
@@ -95,17 +95,17 @@ cena = {"duracao": DUR, "marca": R["marca"], "selo": R["selo"], "fundos": [], "h
         "graficos": [], "carimbos": [], "caixas": [], "fontes": [], "legenda": []}
 if R.get("avatar"):
     # com o HeyGen, a foto de prévia não entra: aparecia ampliada nos instantes em que o vídeo ainda não cobre a caixa
-    # (meio rosto na pergunta da cidade, Arckhé 14/10/2026); a foto fica só na versão sem avatar
+    # (meio rosto na pergunta da cidade, ARCKHÉ 14/10/2026); a foto fica só na versão sem avatar
     cena["avatar"] = {**R["avatar"], "img": "" if AVATAR else str(E / R["avatar"]["img"]), "ini": -1, "fim": DUR + 1}
 NUMW = {"zero", "um", "uma", "dois", "duas", "tres", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze", "treze",
         "quatorze", "catorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove", "vinte", "trinta", "quarenta", "cinquenta",
         "sessenta", "setenta", "oitenta", "noventa", "cem", "cento", "duzentos", "duzentas", "trezentos", "trezentas", "quatrocentos",
         "quinhentos", "seiscentos", "setecentos", "oitocentos", "novecentos", "mil", "milhao", "milhoes", "bilhao", "bilhoes", "trilhao", "trilhoes", "virgula", "porcento"}
-TELA = {r"\bésse ú ésse\b": "SUS", r"\barckhé ponto club\b": "linnoff88-dev.github.io/arckhe-ai", r"\barckhé club\b": "linnoff88-dev.github.io/arckhe-ai"}
+TELA = {r"\bésse ú ésse\b": "SUS", r"\bARCKHÉ ponto club\b": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", r"\bARCKHÉ club\b": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai"}
 
 
 def chamada(hero):
-    """quadro 0 diz com todas as letras que é o RESUMO do que os influenciadores falaram (Arckhé, 11/10/2026):
+    """quadro 0 diz com todas as letras que é o RESUMO do que os influenciadores falaram (ARCKHÉ, 11/10/2026):
     faixa vermelha no lugar da etiqueta de data (a data vai junto) e sem o t4, que repetia isso em letra miúda."""
     modo = E.name.split("-")[3] if E.name.count("-") >= 3 else ""
     area = "SAÚDE" if "SAÚDE" in R.get("marca", "").upper() else "FINANÇAS"
@@ -135,7 +135,7 @@ for i, f in enumerate(R["falas"]):
     a, b = ini(fid), fim(fid)
     # fim do bloco = início da próxima fala que troca aquele visual (evita piscar entre falas)
     prox = lambda chave: next((ini(g["id"]) for g in R["falas"][i + 1:] if g.get(chave) or g.get("limpa")), DUR + 1)
-    # na pergunta ("e na sua cidade?") a imagem do assunto sai: não tem nada a ver (Arckhé, 14/10/2026)
+    # na pergunta ("e na sua cidade?") a imagem do assunto sai: não tem nada a ver (ARCKHÉ, 14/10/2026)
     if i == PERG:
         if cena["fundos"]:
             cena["fundos"][-1]["fim"] = a - .05
@@ -241,7 +241,7 @@ for i, f in enumerate(R["falas"]):
         fimb = blocos[k + 1][0]["t"] if k + 1 < len(blocos) else b
         cena["legenda"].append({"ini": bloco[0]["t"], "fim": fimb, "palavras": ws})
 
-# cartão de virada (tela cheia), manchete no topo quando não há ficha/número, índice no lugar da caixa vazia (Arckhé, 14/10/2026)
+# cartão de virada (tela cheia), manchete no topo quando não há ficha/número, índice no lugar da caixa vazia (ARCKHÉ, 14/10/2026)
 NASS = len(ASS)
 cena["viradas"], acum = [], 0.0
 for r in RESP:
@@ -280,7 +280,7 @@ for i, f in enumerate(R["falas"]):
         if imgs and ts:
             cena["radar"] = {"ini": ini(fid) - .05, "fim": ini(ORDEM[i + 1]) - .05, "imgs": imgs[:len(ts)], "t": sorted(ts)}
         break
-# pergunta da cidade: avatar grande no centro até o CTA (Arckhé, 14/10/2026)
+# pergunta da cidade: avatar grande no centro até o CTA (ARCKHÉ, 14/10/2026)
 if PERG and PERG + 1 < len(ORDEM):
     cena["avgrande"] = {"ini": ini(ORDEM[PERG]) - .05, "fim": ini(ORDEM[PERG + 1]) - .05}
 if ASS:

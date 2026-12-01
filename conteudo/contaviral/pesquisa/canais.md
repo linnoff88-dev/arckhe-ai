@@ -1,7 +1,7 @@
 # contaviral — pesquisa de canais de contabilidade e tributos no YouTube (27/10/2026)
 
 Método: yt-dlp (sem API), últimos 15 vídeos de cada canal; views = mediana; datas aproximadas (o YouTube dá "há X semanas").
-Ponto de partida: a lista de 10 nomes que a Arckhé colou (vinda de uma IA, conferida um a um). Quem da lista tem canal
+Ponto de partida: a lista de 10 nomes que a ARCKHÉ colou (vinda de uma IA, conferida um a um). Quem da lista tem canal
 ativo entrou; o resto foi completado pelos maiores canais ativos de contabilidade, tributos e MEI (busca de canais e de
 vídeos do mês por "contabilidade", "reforma tributária", "imposto de renda", "simples nacional", "MEI", "contador",
 "IBS CBS", "lucro presumido", "receita federal", "split payment" e outras).
@@ -20,13 +20,13 @@ emergente; fora quem vende curso/serviço como conteúdo principal ou "pague men
 | 6 | Econet Editora | 279 mil | 2,2 mil | 23/10/2026 | legislação fiscal e trabalhista, IBS/CBS |
 | 7 | Receita Federal | 164 mil | 2,1 mil | 26/09/2026 (15º em 24/08) | fonte oficial (Reforma, CNPJ alfanumérico, Simples) |
 | 8 | Contabilidade Facilitada | 536 mil | 1,5 mil | 26/10/2026 | contabilidade, MEI, carreira do contador |
-| 9 | Professor Fellipe Guerra (lista da Arckhé) | 76,4 mil | 1,1 mil | 26/10/2026 | Reforma Tributária, Simples, CGSN |
-| 10 | Paulo Henrique Pêgas — IPECRJ TV (lista da Arckhé) | 10,2 mil | 642 | 25/10/2026 | "3MIN com Pêgas": contabilidade tributária |
+| 9 | Professor Fellipe Guerra (lista da ARCKHÉ) | 76,4 mil | 1,1 mil | 26/10/2026 | Reforma Tributária, Simples, CGSN |
+| 10 | Paulo Henrique Pêgas — IPECRJ TV (lista da ARCKHÉ) | 10,2 mil | 642 | 25/10/2026 | "3MIN com Pêgas": contabilidade tributária |
 
-- Fellipe Guerra e Pêgas entram por serem da lista da Arckhé e estarem ativos, não pela mediana. Pêgas não tem canal
+- Fellipe Guerra e Pêgas entram por serem da lista da ARCKHÉ e estarem ativos, não pela mediana. Pêgas não tem canal
   próprio: a série semanal "3MIN com Pêgas" sai no canal do instituto IPECRJ TV.
-- Receita Federal é fonte oficial, não influenciador. Entra porque novas regras e portarias são assunto-alvo da Arckhé;
-  o roteiro atribui o que ela diz ("segundo a Receita Federal"). Se a Arckhé preferir só influenciadores, troque pelo
+- Receita Federal é fonte oficial, não influenciador. Entra porque novas regras e portarias são assunto-alvo da ARCKHÉ;
+  o roteiro atribui o que ela diz ("segundo a Receita Federal"). Se a ARCKHÉ preferir só influenciadores, troque pelo
   1º reserva.
 - Quatro canais são de MEI (1, 2, 4, 5): é onde está a audiência do tema no YouTube hoje.
 
@@ -36,7 +36,7 @@ Descomplicando o Simples (1,5 mil, 69,9 mil insc.), Meu Contador (1,5 mil, 123 m
 Quintanilha (1,3 mil, tributário), Diego Braga – Comunidade Contábil (1,7 mil; vende comunidade), Monetizando
 Negócios (2,2 mil; ver abaixo).
 
-## Da lista da Arckhé, quem ficou de fora (e por quê)
+## Da lista da ARCKHÉ, quem ficou de fora (e por quê)
 
 | Nome | O que achei |
 |---|---|

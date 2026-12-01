@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bombando no GitHub — GitHub's Top 10 as a reel, every day</title>
-<meta name="description" content="gitbombando: an automatic vertical reel every day at 11 AM and two carousels at 2 PM and 6 PM, featuring the GitHub projects that gained the most stars, explained in Portuguese, with charts and Arckhé's avatar.">
+<meta name="description" content="gitbombando: an automatic vertical reel every day at 11 AM and two carousels at 2 PM and 6 PM, featuring the GitHub projects that gained the most stars, explained in Portuguese, with charts and ARCKHÉ's avatar.">
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/gitbombando/guia/">
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/gitbombando/guia/en/">
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/gitbombando/guia/es/">
@@ -13,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -107,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">🔥</span> Bombando no GitHub</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -120,7 +121,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/gitbombando" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/gitbombando" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -130,26 +131,26 @@
     <div>
       <span class="chip">daily reel · GitHub Top 10</span>
       <h1>What's <span class="amb">trending</span> on GitHub, in 2 minutes</h1>
-      <p class="lead">Every day at 11 AM a reel goes out on its own with the 10 projects that gained the most stars, from #10 to #1, with a chart, a simple explanation and the avatar of host Arckhé Maldaner (Arckhé). On Sundays there's the weekly one; on the 1st, the monthly one. Two carousels go live on Instagram and TikTok at 2 PM and 6 PM.</p>
+      <p class="lead">Every day at 11 AM a reel goes out on its own with the 10 projects that gained the most stars, from #10 to #1, with a chart, a simple explanation and the avatar of host ARCKHÉ Maldaner (ARCKHÉ). On Sundays there's the weekly one; on the 1st, the monthly one. Two carousels go live on Instagram and TikTok at 2 PM and 6 PM.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/gitbombando" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/gitbombando" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Bombando no GitHub banner: GitHub's Top 10 in a daily reel"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Bombando no GitHub banner: GitHub's Top 10 in a daily reel"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
-  <p>gitbombando is an automatic production line for short videos. Every morning it checks GitHub's trending projects page, picks the 10 that gained the most stars and builds a vertical reel explaining each one in plain Portuguese, with a card, a counter and a chart; the video is generated at 6:30 AM and published at 11 AM. At 2 PM and 6 PM, two image carousels go live (GitHub's Top 10 and the top of one category). It's for anyone who wants to know what's hot in tech and AI without reading English or code. The video goes out on its own to YouTube (the Arckhé Tec channel, called lives4 in the system), to Instagram and TikTok @arckhe.tds, ta Arckhé Maldaner's Telegram bot (the "v3 bot", which reports when a run finished or failed) and to a fixed topic in the ARCKHÉ.TOOLS Telegram group; the carousels go to Instagram and TikTok @arckhe.tds and to a pinned topic in the ARCKHÉ.DEV group. To run it, you need the Arckhé machine with Python, Node, Codex, Claude Code and the HeyGen subscription.</p>
+  <p>gitbombando is an automatic production line for short videos. Every morning it checks GitHub's trending projects page, picks the 10 that gained the most stars and builds a vertical reel explaining each one in plain Portuguese, with a card, a counter and a chart; the video is generated at 6:30 AM and published at 11 AM. At 2 PM and 6 PM, two image carousels go live (GitHub's Top 10 and the top of one category). It's for anyone who wants to know what's hot in tech and AI without reading English or code. The video goes out on its own to YouTube (the ARCKHÉ Tec channel, called lives4 in the system), to Instagram and TikTok @arckhe.tds, ta ARCKHÉ Maldaner's Telegram bot (the "v3 bot", which reports when a run finished or failed) and to a fixed topic in the ARCKHÉ.TOOLS Telegram group; the carousels go to Instagram and TikTok @arckhe.tds and to a pinned topic in the ARCKHÉ.DEV group. To run it, you need the ARCKHÉ machine with Python, Node, Codex, Claude Code and the HeyGen subscription.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">What it is</span>
   <h2>A daily GitHub newscast, made by a machine</h2>
   <p class="sub">It combines the r7ex newscast engine (which came from eventosextremospub) with its own GitHub Trending collector.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="The stages of Bombando no GitHub: collection, script, countdown, chart, avatar and publishing" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="The stages of Bombando no GitHub: collection, script, countdown, chart, avatar and publishing" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔥 A hook that stops the scroll</h3><p>The opening leads with the day's strongest fact (the #1's number, a big tech company, a controversial project) as a headline drawn on the cover. Opening with a list ("the 10 projects…") is not allowed.</p></div>
     <div class="card"><h3>📊 A chart for every project</h3><p>A card with the rank, the owner's photo, what it does in plain words and its stars; below it, the counter reaches the number as it's spoken, and the chart shows the star curve or the "before × now".</p></div>
@@ -160,7 +161,7 @@
 <section id="fluxo"><div class="wrap">
   <span class="chip">How it works</span>
   <h2>From Trending to Telegram, on its own</h2>
-  <p class="sub">Each stage saves a file in the edition's folder (<code>edicoes/AAAA-MM-DD-top10-dia/</code>); if one fails, Arckhé gets a "Falhou" (failed) message on the bot with the reason.</p>
+  <p class="sub">Each stage saves a file in the edition's folder (<code>edicoes/AAAA-MM-DD-top10-dia/</code>); if one fails, ARCKHÉ gets a "Falhou" (failed) message on the bot with the reason.</p>
   <div class="flow">
     <span>Star snapshot (every hour)</span><span class="arr">→</span>
     <span>Trending collection (6:30 AM)</span><span class="arr">→</span>
@@ -175,7 +176,7 @@
     <div class="card"><h3>📅 Day, week and month</h3><p>The timer runs <code>auto/rodar.sh</code> at 6:30 AM, when the HeyGen studio is free, and the day's Top 10 comes out at 11 AM. On Sundays, after that, it makes the weekly one; on the 1st, the monthly one. Those come out as soon as they're ready, usually in the early afternoon.</p></div>
     <div class="card"><h3>⭐ Ranked by stars</h3><p>The Top 10 is ranked by stars gained in the period, among the projects on Trending (the page's own order mixes in other signals).</p></div>
     <div class="card"><h3>📖 Terms</h3><p><b>Trending</b>: GitHub's page with the hottest projects. <b>Snapshot</b>: an hourly record of each project's stars. <b>Gate</b>: an automatic check that blocks a script that doesn't follow the standard. <b>claude -p</b>: Claude running on its own, with no chat. <b>display :99</b>: a virtual screen where HeyGen's browser opens without showing up. <b>Metricool</b>: a post scheduler that publishes to Instagram and TikTok.</p></div>
-    <div class="card"><h3>🧾 Reviewer before publishing</h3><p>A <code>claude -p</code> reads 18 frames of the video. A visible defect (wrong title, empty frame, swapped number) stops everything; suggestions are passed along ta Arckhé.</p></div>
+    <div class="card"><h3>🧾 Reviewer before publishing</h3><p>A <code>claude -p</code> reads 18 frames of the video. A visible defect (wrong title, empty frame, swapped number) stops everything; suggestions are passed along ta ARCKHÉ.</p></div>
   </div>
 </div></section>
 
@@ -186,7 +187,7 @@
   <div class="grid g3">
     <div class="card"><h3>🏆 GitHub Top 10 · 2 PM</h3><p>The same 10 projects as the day's video, one slide for each, starting at #1. It starts at 12:45 PM and publishes at 2 PM.</p></div>
     <div class="card"><h3>🗂️ Category top list · 6 PM</h3><p>The 8 new projects growing fastest in a category: Monday, AI agents; Tuesday, Claude Code and MCP; Wednesday, AI for video and images; Thursday, security; Friday, automation; Saturday, web development and apps; Sunday, AI on your PC. Doesn't repeat a project that appeared in that area in the last 8 weeks.</p></div>
-    <div class="card"><h3>🧾 Review before publishing</h3><p>A <code>claude -p</code> checks the text and design of each slide. If anything is wrong (a text mix-up, adult content), the carousel isn't published, and Arckhé gets a notification through the v3 bot.</p></div>
+    <div class="card"><h3>🧾 Review before publishing</h3><p>A <code>claude -p</code> checks the text and design of each slide. If anything is wrong (a text mix-up, adult content), the carousel isn't published, and ARCKHÉ gets a notification through the v3 bot.</p></div>
   </div>
   <p class="sub" style="margin:26px 0 14px">Each slide shows the rank, name, a two-line hook, a README screenshot with the stars gained, “what it is,” two benefits, “how to use it” in three steps, and the repository link. The cover opens with a mosaic of screenshots and the total stars gained.</p>
   <div class="ex">
@@ -198,9 +199,9 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Prerequisites</span>
   <h2>What needs to be on the machine</h2>
-  <p class="sub">It's the Arckhé machine, the same one that already runs the other video systems (r7ex and eventosextremospub). On another machine, every item below has to exist.</p>
+  <p class="sub">It's the ARCKHÉ machine, the same one that already runs the other video systems (r7ex and eventosextremospub). On another machine, every item below has to exist.</p>
   <div class="grid g3">
-    <div class="card"><h3>The project in the right place</h3><p>The timers look for the project in <code>~/projetos/gitbombando</code>.</p><pre><span class="k">git clone https://github.com/inematds/gitbombando ~/projetos/gitbombando</span></pre></div>
+    <div class="card"><h3>The project in the right place</h3><p>The timers look for the project in <code>~/projetos/gitbombando</code>.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/gitbombando ~/projetos/gitbombando</span></pre></div>
     <div class="card"><h3>Python libraries</h3><p>Reading the script, cards and image cropping.</p><pre><span class="k">pip install pyyaml pillow numpy</span></pre></div>
     <div class="card"><h3>GitHub CLI</h3><p>The collector uses the GitHub API through <code>gh</code>, already logged in.</p><pre><span class="c"># check</span>
 <span class="k">gh auth status</span></pre></div>
@@ -211,11 +212,11 @@
 <span class="k">npx playwright install chromium</span></pre></div>
     <div class="card"><h3>HeyGen studio</h3><p>Logged-in profile in <code>~/.cache/arckheccbot/perfil-heygen</code>, display <code>:99</code> (stack99). The avatar is generated by the studio (subscription); only the status check and the download read the API, with the <code>HEYGEN_API_KEY</code> from <code>~/projetos/openpcbotv2/.env</code>.</p><pre><span class="c"># display :99 must be running</span>
 <span class="k">systemctl --user status stack99</span></pre></div>
-    <div class="card"><h3>yt-pubx</h3><p>Publishes to the lives4 channel (Arckhé Tec) with title, description and tags.</p><pre><span class="k">~/projetos/yt-pubx/yt-pubx canais | grep lives4</span></pre></div>
-    <div class="card"><h3>Arckhéghbor projects</h3><p><code>~/projetos/arckhevoz</code> (Whisper, timing of each word) and <code>~/projetos/openpcbotv3</code> (sending to the v3 bot).</p><pre><span class="k">ls ~/projetos/arckhevoz ~/projetos/openpcbotv3/dist</span></pre></div>
-    <div class="card"><h3>Telegram</h3><p><code>telegramtopicosindex</code> session (Arckhé's account) to post in the fixed ARCKHÉ.TOOLS topic (video) and ARCKHÉ.DEV topic (carousels).</p><pre><span class="k">ls ~/projetos/telegramtopicosindex/telegram_session.session</span></pre></div>
-    <div class="card"><h3>Metricool (Instagram + TikTok)</h3><p>The <code>metricool-inematds</code> MCP connector logged into Claude Code: <code>claude -p</code> uses it to schedule the video and carousels on @arckhe.tds.</p><pre><span class="c"># should appear as connected</span>
-<span class="k">claude mcp list | grep metricool-inematds</span></pre></div>
+    <div class="card"><h3>yt-pubx</h3><p>Publishes to the lives4 channel (ARCKHÉ Tec) with title, description and tags.</p><pre><span class="k">~/projetos/yt-pubx/yt-pubx canais | grep lives4</span></pre></div>
+    <div class="card"><h3>ARCKHÉghbor projects</h3><p><code>~/projetos/arckhevoz</code> (Whisper, timing of each word) and <code>~/projetos/openpcbotv3</code> (sending to the v3 bot).</p><pre><span class="k">ls ~/projetos/arckhevoz ~/projetos/openpcbotv3/dist</span></pre></div>
+    <div class="card"><h3>Telegram</h3><p><code>telegramtopicosindex</code> session (ARCKHÉ's account) to post in the fixed ARCKHÉ.TOOLS topic (video) and ARCKHÉ.DEV topic (carousels).</p><pre><span class="k">ls ~/projetos/telegramtopicosindex/telegram_session.session</span></pre></div>
+    <div class="card"><h3>Metricool (Instagram + TikTok)</h3><p>The <code>metricool-linnoff88-dev</code> MCP connector logged into Claude Code: <code>claude -p</code> uses it to schedule the video and carousels on @arckhe.tds.</p><pre><span class="c"># should appear as connected</span>
+<span class="k">claude mcp list | grep metricool-linnoff88-dev</span></pre></div>
   </div>
 </div></section>
 
@@ -310,8 +311,8 @@
   <div class="wrap">
     <div class="pill">Python + Node (Playwright)</div><div class="pill">Claude Code + Codex</div><div class="pill">HeyGen studio + yt-pubx</div>
     <p style="margin-top:18px">Bombando no GitHub · open and free guide, version 1.2.0, 11/04/2026 ·
-      <a href="https://github.com/inematds/gitbombando">inematds/gitbombando</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai">ARCKHÉ.AI</a></p>
+      <a href="https://github.com/linnoff88-dev/gitbombando">linnoff88-dev/gitbombando</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai">ARCKHÉ.AI</a></p>
   </div>
 </footer>
 

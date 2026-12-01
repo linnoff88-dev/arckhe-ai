@@ -3,7 +3,7 @@
 
   python3 coleta/trending.py <pasta> [dia|semana|mes]
 
-Fontes (só GitHub; API do GitHub liberada pela Arckhé em 05/10/2026):
+Fontes (só GitHub; API do GitHub liberada pela ARCKHÉ em 05/10/2026):
 - github.com/trending?since=daily|weekly|monthly (página pública; não existe API de trending): os projetos em alta e
   "N stars today/this week/this month". O Top 10 é ordenado pelas estrelas ganhas no período (pos_trending guarda a ordem
   original da página);
@@ -19,7 +19,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 SINCE = {"dia": "daily", "semana": "weekly", "mes": "monthly"}
 PERIODO = {"dia": "today", "semana": "this week", "mes": "this month"}
-UA = "Mozilla/5.0 (X11; Linux x86_64) gitbombando/1.0 (+https://github.com/inematds/gitbombando)"
+UA = "Mozilla/5.0 (X11; Linux x86_64) gitbombando/1.0 (+https://github.com/linnoff88-dev/gitbombando)"
 
 
 def log(*a):
@@ -32,7 +32,7 @@ _COOKIE = None
 
 def cookie_github():
     """Cookie de login do GitHub lido na hora do Firefox do servidor (nunca copiado nem impresso).
-    08/11/2026: github.com sem login devolvia 504 em trending/repo; com login da Arckhé (ArckhéMaldaner) abria. Liberado pela Arckhé."""
+    08/11/2026: github.com sem login devolvia 504 em trending/repo; com login da ARCKHÉ (ARCKHÉMaldaner) abria. Liberado pela ARCKHÉ."""
     global _COOKIE
     if _COOKIE is not None:
         return _COOKIE
@@ -213,7 +213,7 @@ def main(a):
         time.sleep(1200)
         lista = trending(modo)
         log(f"trending {modo}: {len(lista)} projetos na página")
-    # Arckhé 09/11/2026: "se não tiver 10, pode ser acima de 5" → Top N com N de 5 a 10
+    # ARCKHÉ 09/11/2026: "se não tiver 10, pode ser acima de 5" → Top N com N de 5 a 10
     if len(lista) < 5:
         raise SystemExit(f"o Trending trouxe só {len(lista)} projetos (mínimo 5; página fora do ar ou mudou)")
     if len(lista) < 10:

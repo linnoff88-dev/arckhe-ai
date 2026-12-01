@@ -21,7 +21,7 @@ Saída: `~/projetos/output/radar-pautas/<data>/pautas.md`, `pautas.json`, `radar
 - Variedade: no máximo 2 pautas da mesma empresa e 2 vindas só do mesmo site.
 
 ## Depois do radar
-- Mostre aa Arckhé as 6 pautas (manchete PT, por que importa, link) e pergunte quais viram vídeo. **Nada é produzido sem ele escolher.**
+- Mostre aa ARCKHÉ as 6 pautas (manchete PT, por que importa, link) e pergunte quais viram vídeo. **Nada é produzido sem ele escolher.**
 - Pauta escolhida → r7ex / explicavideo / carrossel-arckhe, com o link do radar como fonte de fatos (abrir e ler a fonte antes de escrever qualquer número).
 
 ## Regras

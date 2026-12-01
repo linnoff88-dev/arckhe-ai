@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Carrosséis diários do Bombando no GitHub (Instagram/TikTok arckhe.tech, marca FTD do lives3 + tópico no ARCKHÉ.DEV; Arckhé 09/11/2026: "carrossel no lives3, os outros no lives4").
+"""Carrosséis diários do Bombando no GitHub (Instagram/TikTok arckhe.tech, marca FTD do lives3 + tópico no ARCKHÉ.DEV; ARCKHÉ 09/11/2026: "carrossel no lives3, os outros no lives4").
 
-Dois tipos (Arckhé, 04/11/2026: "2 carrosséis e 1 vídeo diário"):
+Dois tipos (ARCKHÉ, 04/11/2026: "2 carrosséis e 1 vídeo diário"):
   top10  — os 10 do GitHub Trending do dia (reusa a coleta do vídeo da manhã), sai às 14h
   area   — o Top 8 de uma área por dia da semana (carrossel/area.py), sai às 18h
 
@@ -38,7 +38,7 @@ AGENDA = "Todo dia no <b>@arckhe.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h
 ICONES = {"zap", "video", "image", "mic", "code", "terminal", "bot", "brain", "shield", "lock", "search", "globe", "layers",
           "clock", "cpu", "database", "wand", "chart", "folder", "link", "chat", "download"}
 PROIBIDO = re.compile(r"revolucion|incrível|inacreditável|insano|mude sua vida|!!|\bmort[eoa]s?\b|\btu\b|\bteu\b", re.I)
-TRAVA = Path.home() / "projetos/metricool-inematds/intervalo.py"
+TRAVA = Path.home() / "projetos/metricool-linnoff88-dev/intervalo.py"
 SEM_CHAVE = {k: v for k, v in os.environ.items() if k != "ANTHROPIC_API_KEY"}   # claude -p sempre pela assinatura
 
 
@@ -220,7 +220,7 @@ def cmd_montar(cd):
     # portão do desenho
     rel = json.loads((cd / "relatorio.json").read_text())
     erros = []
-    leves = []   # defeito pequeno: não barra; o revisor olha a imagem e decide (Arckhé, 09/11/2026: "pouca coisa, deixa rodar")
+    leves = []   # defeito pequeno: não barra; o revisor olha a imagem e decide (ARCKHÉ, 09/11/2026: "pouca coisa, deixa rodar")
     for p in rel["paginas"]:
         for c in p["caixas"]:
             if c["estourou"]:
@@ -291,11 +291,11 @@ def cmd_fazer(cd, tipo, dia=None):
 
 # ------------------------------------------------------------------ publicar
 def textos_pub(cd, d, S, t):
-    """legenda do Instagram/TikTok (Metricool): só os nomes, SEM link (regra da Arckhé 05/11/2026; os links ficam no Telegram)"""
+    """legenda do Instagram/TikTok (Metricool): só os nomes, SEM link (regra da ARCKHÉ 05/11/2026; os links ficam no Telegram)"""
     links = "\n".join(f"{s['pos']}. {s['nome']}" for s in S["slides"])
     titulo = (f"Top {len(S['slides'])} do GitHub · {S['data_br']}" if d["tipo"] == "top10"
               else f"Top {len(S['slides'])} do GitHub · {d['area']['curto']} · {S['data_br']}")
-    leg = (f"{titulo}\n\n{t['legenda_abertura'].strip()}\n\n{links}\n\nCursos grátis de IA em linnoff88-dev.github.io/arckhe-ai\n"
+    leg = (f"{titulo}\n\n{t['legenda_abertura'].strip()}\n\n{links}\n\nCursos grátis de IA em https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai\n"
            f"#github #opensource #ia #programacao #arckheclub")
     return titulo, leg[:2150]
 
@@ -338,13 +338,13 @@ def telegram(cd, d, S, t, titulo):
 
 
 def metritds(cd, d, S, leg, titulo):
-    """carrossel no Instagram + TikTok (modo foto) arckhe.tech (marca FTD) pelo Metricool da conta inematds (claude -p, assinatura)"""
+    """carrossel no Instagram + TikTok (modo foto) arckhe.tech (marca FTD) pelo Metricool da conta linnoff88-dev (claude -p, assinatura)"""
     marca = cd / "metritds.txt"
     if marca.exists() and not os.environ.get("RASCUNHO") and not os.environ.get("FORCAR"):
         log("metritds: já agendado"); return {"ok": True, "redes": marca.read_text().splitlines()[1:2]}
     rel = "social"
-    if subprocess.run(["gh", "release", "view", rel, "-R", "inematds/gitbombando"], capture_output=True).returncode:
-        subprocess.run(["gh", "release", "create", rel, "-R", "inematds/gitbombando", "--title", "Vídeos para redes sociais",
+    if subprocess.run(["gh", "release", "view", rel, "-R", "linnoff88-dev/gitbombando"], capture_output=True).returncode:
+        subprocess.run(["gh", "release", "create", rel, "-R", "linnoff88-dev/gitbombando", "--title", "Vídeos para redes sociais",
                         "--notes", "Cópias das peças do Bombando no GitHub usadas pelo Metricool (Instagram/TikTok arckhe.tds)."],
                        capture_output=True)
     urls = []
@@ -354,15 +354,15 @@ def metritds(cd, d, S, leg, titulo):
             j = Path(tmp) / f"gitbombando-{cd.name}-{k:02d}.jpg"
             Image.open(p).convert("RGB").save(j, quality=92)
             arqs.append(j)
-            urls.append(f"https://github.com/inematds/gitbombando/releases/download/{rel}/{j.name}")
-        r = subprocess.run(["gh", "release", "upload", rel, *map(str, arqs), "-R", "inematds/gitbombando", "--clobber"],
+            urls.append(f"https://github.com/linnoff88-dev/gitbombando/releases/download/{rel}/{j.name}")
+        r = subprocess.run(["gh", "release", "upload", rel, *map(str, arqs), "-R", "linnoff88-dev/gitbombando", "--clobber"],
                            capture_output=True, text=True, timeout=900)
         if r.returncode:
             return {"ok": False, "erro": "upload na release: " + r.stderr[:200]}
     (cd / "metritds-texto.txt").write_text(leg)
     alvo = time.time() + 600
-    if not os.environ.get("RASCUNHO"):   # trava de 1 h entre posts da marca (Arckhé, 12/11/2026); INTERVALO_LIVRE=1 libera
-        t = subprocess.run(["python3", str(TRAVA), "--conector", "metricool-inematds", "--marca", "FTD", "--alvo", str(int(alvo))],
+    if not os.environ.get("RASCUNHO"):   # trava de 1 h entre posts da marca (ARCKHÉ, 12/11/2026); INTERVALO_LIVRE=1 libera
+        t = subprocess.run(["python3", str(TRAVA), "--conector", "metricool-linnoff88-dev", "--marca", "FTD", "--alvo", str(int(alvo))],
                            capture_output=True, text=True)
         log("metritds:", t.stderr.strip()[-200:])
         if t.returncode:
@@ -370,7 +370,7 @@ def metritds(cd, d, S, leg, titulo):
         alvo = int(t.stdout.split()[-1])
     quando = time.strftime("%Y-%m-%dT%H:%M:00", time.gmtime(alvo))   # UTC (lição do metricool-pub2)
     rascunho = "true" if os.environ.get("RASCUNHO") else "false"
-    pedido = f"""Use só as ferramentas do servidor MCP metricool-inematds.
+    pedido = f"""Use só as ferramentas do servidor MCP metricool-linnoff88-dev.
 1) getBrandSettings: use a marca FTD (blogId 7908265, Instagram + TikTok arckhe.tech) e veja em networksData se instagram e tiktok estão conectados.
 2) createScheduledPost UMA vez com as redes conectadas (das duas) em providers. É um CARROSSEL DE IMAGENS (não vídeo):
    date = {quando}Z ; publicationDate = {{dateTime: "{quando}", timezone: "UTC"}}
@@ -382,7 +382,7 @@ def metritds(cd, d, S, leg, titulo):
    Se der erro por causa do TikTok (fotos), tente de novo SÓ com instagram e diga isso no campo erro.
 3) Responda APENAS uma linha JSON, sem crase: {{"ok":true|false,"redes":[...],"faltam":[...],"planner":[...],"erro":"texto ou vazio"}}"""
     r = subprocess.run(["claude", "-p", "--allowedTools",
-                        "mcp__metricool-inematds__getBrandSettings mcp__metricool-inematds__createScheduledPost Read"],
+                        "mcp__metricool-linnoff88-dev__getBrandSettings mcp__metricool-linnoff88-dev__createScheduledPost Read"],
                        input=pedido, cwd=cd, capture_output=True, text=True, timeout=900, env=SEM_CHAVE)
     (cd / "metritds.log").write_text(r.stdout + r.stderr)
     m = re.findall(r'\{[^{}]*"ok"[^{}]*\}', r.stdout)
@@ -421,7 +421,7 @@ def cmd_publicar(cd):
     (cd / "v3.txt").write_text(msg + "\n")
     log(msg)
     deu_certo = ok_tg is not False and res.get("ok") is not False
-    if not os.environ.get("SEM_BOT") and not deu_certo:  # Arckhé, 06/11/2026: v3 só quando ele pedir ou der erro
+    if not os.environ.get("SEM_BOT") and not deu_certo:  # ARCKHÉ, 06/11/2026: v3 só quando ele pedir ou der erro
         capa = cd / "v3-capa.jpg"
         Image.open(cd / "slides/01-capa.png").convert("RGB").resize((540, 675)).save(capa, quality=88)
         Path(str(capa) + ".envio-v3.json").unlink(missing_ok=True)

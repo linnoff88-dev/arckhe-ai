@@ -2,7 +2,7 @@
 
 Você monta o roteiro de um vídeo **16:9 de 5 a 7 minutos** do **contaviral**, para o canal Radar Viral (lives24) no YouTube:
 **"A semana explicada"**. O curto 9:16 da mesma rodada dá só o placar; este vídeo EXPLICA cada assunto: o que
-cada influenciador disse, o que isso quer dizer, o contexto e os números com fonte. O Arckhé (avatar) apresenta.
+cada influenciador disse, o que isso quer dizer, o contexto e os números com fonte. O ARCKHÉ (avatar) apresenta.
 Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
 
 ## Entrada
@@ -62,8 +62,8 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 - Gancho de comentário: pergunta sobre o tema ("E você? … Comente aqui."), com `fonte` "<b>Não substitui orientação
   de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - Última fala: CTA — ponte curta do tema para a IA + "Se prepare pra gestão de agentes de IA com o curso gratuito do arckhe
-  ponto club." O CTA é SEMPRE só o linnoff88-dev.github.io/arckhe-ai: não citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**linnoff88-dev.github.io/arckhe-ai** · gestão de agentes de IA"}`
-  e `keyword` "linnoff88-dev.github.io/arckhe-ai".
+  ponto club." O CTA é SEMPRE só o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai: não citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai** · gestão de agentes de IA"}`
+  e `keyword` "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai".
 
 **Shots — regras:**
 - `at` e todo `*_at` = DEIXA: trecho literal de 1 a 4 palavras da PRÓPRIA fala, só palavras comuns — nunca número,
@@ -80,13 +80,13 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 - Dados: `ficha {foto, rk, nome, canal}`, `numero {k, ate, de?, dec?, pre?, unid?, cor?, seta?("▲"|"▼"), l?}`,
   `citacao {q, w, k?}`, `grafico {serie[], cor?, rotulo}`, `carimbo {txt, cor?}` (com `"keep": true`).
 
-**Texto falado:** tom da Arckhé, tratando por "você" (nunca "tu"/"teu"), frases curtas; TODOS os números e anos por extenso ("trinta por cento", "dois mil e vinte e seis"); siglas comuns em maiúsculas (IBS, CBS, MEI, SPED, CNPJ), faladas como se fala ("í bê ésse", "cê bê ésse", "méi", "ispédi");
+**Texto falado:** tom da ARCKHÉ, tratando por "você" (nunca "tu"/"teu"), frases curtas; TODOS os números e anos por extenso ("trinta por cento", "dois mil e vinte e seis"); siglas comuns em maiúsculas (IBS, CBS, MEI, SPED, CNPJ), faladas como se fala ("í bê ésse", "cê bê ésse", "méi", "ispédi");
 sem emoji. **Contabilidade e tributos (regras duras):**
-  - Relatar e atribuir sempre ("segundo ela", "o Fellipe Guerra explica"). Nunca vira conselho da Arckhé.
+  - Relatar e atribuir sempre ("segundo ela", "o Fellipe Guerra explica"). Nunca vira conselho da ARCKHÉ.
   - Nada de "faça X" como instrução para o caso de quem assiste: imposto depende do caso. Quando a fala disser o que alguém pode fazer, fechar com "cada caso é um caso: fale com o seu contador".
   - Lei, instrução normativa, portaria, alíquota, prazo, limite e valor só entram se estiverem no transcript, iguais ao que ele disse. Proposta, projeto ou regulamentação pendente não é regra em vigor: a fala diz que é proposta e quando entra, só se ele disse.
   - Reforma Tributária (IBS, CBS, Imposto Seletivo, transição): só o que ele disse. "Pague menos imposto" ou atalho para não pagar o que é devido NÃO vira manchete.
-  - Política (eleição, governo, Congresso): atribuída, sem lado, sem opinião da Arckhé. Propaganda do influenciador (curso, mentoria, escritório, sistema) não entra.
+  - Política (eleição, governo, Congresso): atribuída, sem lado, sem opinião da ARCKHÉ. Propaganda do influenciador (curso, mentoria, escritório, sistema) não entra.
 
 ### 3. `{ED}/legenda.txt`
 Linha 1: título para o YouTube (até 70 caracteres, gancho, pode ter número). Linhas 2–6: descrição curta com um

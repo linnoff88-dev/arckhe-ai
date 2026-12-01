@@ -1,6 +1,6 @@
 {
-  "_como_editar": "Para incluir ou tirar alguém, edite esta lista (ou peça ao Claude). 'ativo': false pausa sem apagar. Quem entra por sugestão do sistema precisa ser nome consolidado e confiável (ranking Anbima ou equivalente, anos de canal), nunca emergente; a sugestão vem no bot e só entra com o ok da Arckhé.",
-  "_ranking": "Anbima FInfluence, 10ª edição (2º semestre de 2025), ranking geral de pessoas físicas, Top 10 (relatório p. 41). Lista ampliada de 5 para 10 a pedido da Arckhé em 13/10/2026.",
+  "_como_editar": "Para incluir ou tirar alguém, edite esta lista (ou peça ao Claude). 'ativo': false pausa sem apagar. Quem entra por sugestão do sistema precisa ser nome consolidado e confiável (ranking Anbima ou equivalente, anos de canal), nunca emergente; a sugestão vem no bot e só entra com o ok da ARCKHÉ.",
+  "_ranking": "Anbima FInfluence, 10ª edição (2º semestre de 2025), ranking geral de pessoas físicas, Top 10 (relatório p. 41). Lista ampliada de 5 para 10 a pedido da ARCKHÉ em 13/10/2026.",
   "canais": [
     {"handle": "@BrunoPerini", "nome": "Bruno Perini", "rk": "Nº 1 · ANBIMA", "ativo": true},
     {"handle": "@EconomistaSincero", "nome": "Economista Sincero", "rk": "Nº 2 · ANBIMA", "ativo": true},

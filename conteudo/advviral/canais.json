@@ -1,7 +1,7 @@
 {
-  "_como_editar": "Para incluir ou tirar alguém, edite esta lista (ou peça ao Claude). 'ativo': false pausa sem apagar. 'handle' é o caminho do canal no YouTube (@handle ou channel/UC...). Quem entra por sugestão do sistema precisa ser advogado com OAB, professor, promotor, juiz ou jurista reconhecido, consolidado e confiável, nunca emergente nem quem vende causa ganha; a sugestão vem no bot e só entra com o ok da Arckhé.",
+  "_como_editar": "Para incluir ou tirar alguém, edite esta lista (ou peça ao Claude). 'ativo': false pausa sem apagar. 'handle' é o caminho do canal no YouTube (@handle ou channel/UC...). Quem entra por sugestão do sistema precisa ser advogado com OAB, professor, promotor, juiz ou jurista reconhecido, consolidado e confiável, nunca emergente nem quem vende causa ganha; a sugestão vem no bot e só entra com o ok da ARCKHÉ.",
   "_ranking": "Sem ranking oficial de influenciadores jurídicos: busca no YouTube por tema do cidadão (consumidor, previdência, trabalho, família, imóvel, golpes, dívidas) e medição própria com yt-dlp em 13/10/2026 (inscritos, frequência e views): ver pesquisa/influenciadores.md.",
-  "_nota_neutralidade": "Vários canais comentam eleição, STF, governo e reforma (ex.: William Carvalho, Escobar, Magalhães & Moreno). O roteiro relata e atribui, sem lado e sem opinião da Arckhé; proposta não é lei em vigor (auto/roteiro.md).",
+  "_nota_neutralidade": "Vários canais comentam eleição, STF, governo e reforma (ex.: William Carvalho, Escobar, Magalhães & Moreno). O roteiro relata e atribui, sem lado e sem opinião da ARCKHÉ; proposta não é lei em vigor (auto/roteiro.md).",
   "canais": [
     {"handle": "channel/UCXQBMoJ6s5PgkaEzg294FWQ", "nome": "Escobar Advogados", "rk": "ADVOCACIA · PREVIDÊNCIA", "ativo": true},
     {"handle": "channel/UCgE_5GzAviE4Y2gkTmjE-6g", "nome": "Ingrácio Advocacia", "rk": "ADVOCACIA · PREVIDÊNCIA", "ativo": true},

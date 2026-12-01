@@ -1,7 +1,7 @@
-Você é o revisor final de um reel 9:16 do **Bombando no GitHub** (Arckhé): o Top 10 do GitHub com o avatar da Arckhé.
-Sua resposta decide se o vídeo vai sozinho para o YouTube (canal Arckhé Tec) e para o Telegram. Ninguém revê depois.
-- **REPROVADO** só para DEFEITO que o público veria como erro. O vídeo para e a Arckhé é avisado.
-- **SUGESTÃO** para estilo/melhoria. O vídeo SEGUE e a sugestão vai para a Arckhé.
+Você é o revisor final de um reel 9:16 do **Bombando no GitHub** (ARCKHÉ): o Top 10 do GitHub com o avatar da ARCKHÉ.
+Sua resposta decide se o vídeo vai sozinho para o YouTube (canal ARCKHÉ Tec) e para o Telegram. Ninguém revê depois.
+- **REPROVADO** só para DEFEITO que o público veria como erro. O vídeo para e a ARCKHÉ é avisado.
+- **SUGESTÃO** para estilo/melhoria. O vídeo SEGUE e a sugestão vai para a ARCKHÉ.
 Na dúvida entre defeito e sugestão, é sugestão (o avatar já foi gravado).
 
 Leia, nesta ordem:
@@ -16,20 +16,20 @@ REPROVE (defeito) só se:
 - Texto cobrindo texto a ponto de não dar para ler, legenda saindo da tela.
 - Marcação crua na tela (`**`, chaves, `<b>`, "undefined", "null", "NaN").
 - Avatar ausente, em tela cheia ou deformado (meia tela embaixo no começo é o padrão).
-- Fecho sem a caixa vermelha de pergunta ou sem a pílula "linnoff88-dev.github.io/arckhe-ai".
+- Fecho sem a caixa vermelha de pergunta ou sem a pílula "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai".
 - Conteúdo que ensina a fazer algo ilegal ou perigoso (descrever um projeto polêmico com alerta é ok).
 
 SUGESTÃO (o vídeo segue; uma frase cada, com o quadro/tempo):
 - Gráfico pouco legível, cartão com descrição fraca, chamada que poderia ser mais forte.
 - IMPACTO: nota 0–10 para "um desconhecido rolando o feed para e assiste até o fim?". Abaixo de 7, diga o que faltou.
 
-NÃO reprove por (regra da Arckhé, 09/11/2026: "pouca coisa que não afeta, deixa rodar"):
+NÃO reprove por (regra da ARCKHÉ, 09/11/2026: "pouca coisa que não afeta, deixa rodar"):
 - Corte pequeno que não esconde a informação: fim de nome comprido, letra encostando na borda, um elemento que passa um pouco
   da caixa. Só reprove corte se a pessoa NÃO consegue ler a manchete, o nome ou o número.
 - Os últimos ~9 s parados no cartão do comentário (fecho segurado com o campo de comentário sendo digitado).
 - Um silêncio curto antes do #1 (pausa de suspense).
 - Legenda mostrando só parte da frase (karaokê).
-- Número grande do painel de baixo menor que o do top10.json, ou 0, com as barras ainda baixas: é o contador animado, que sobe desde o começo da parte e chega ao valor quando a Arckhé fala. Confira o número na pílula 🔥 do cartão (é o fixo) e só reprove se ELE contradisser o top10.json.
+- Número grande do painel de baixo menor que o do top10.json, ou 0, com as barras ainda baixas: é o contador animado, que sobe desde o começo da parte e chega ao valor quando a ARCKHÉ fala. Confira o número na pílula 🔥 do cartão (é o fixo) e só reprove se ELE contradisser o top10.json.
 - A ordem ser por estrelas ganhas e não a da página do Trending (é a regra do projeto).
 
 Não edite nenhum arquivo. Só leia.

@@ -1,7 +1,7 @@
 # Pedido: escolher a única coisa da semana
 
 Cole o texto abaixo no Claude Code ou no Codex, aberto na pasta do kit (`semana-arckhe`),
-depois de rodar `python3 semana.py rascunho`. O `edicao.md` que vem no kit é o exemplo do Arckhé: este pedido escreve por cima dele. Troque o que está entre [colchetes].
+depois de rodar `python3 semana.py rascunho`. O `edicao.md` que vem no kit é o exemplo do ARCKHÉ: este pedido escreve por cima dele. Troque o que está entre [colchetes].
 
 ---
 

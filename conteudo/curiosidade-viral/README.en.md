@@ -28,7 +28,7 @@ And since going viral is the easy part, the kit includes the rest of the model: 
 | `ferramentas/` | `novo.py`, `gancho_check.py` (checker), `storyboard.py`, `voz.py` (local voice aligned to the word), `montar.py`, `mezcla.py`, `preparar.py` |
 | `motor/` | render base (HyperFrames + Three.js), local fonts |
 | `agentes/` | `curio.md` + `curio_triagem.py`, `clic.md` + `clic_regras.py`, `link.py`, examples |
-| `exemplos/geladeira/` | the demo reel, from script to the reel page (MP4 in [Releases](https://github.com/inematds/curiosidade-viral/releases/tag/video-v1.0.0)) |
+| `exemplos/geladeira/` | the demo reel, from script to the reel page (MP4 in [Releases](https://github.com/linnoff88-dev/curiosidade-viral/releases/tag/video-v1.0.0)) |
 | `docs/caso-e-metodo.md` | the real case (one week, an account from scratch) and what it teaches |
 | `testes/` | `python3 -m unittest discover -s testes` |
 
@@ -59,14 +59,14 @@ And since going viral is the easy part, the kit includes the rest of the model: 
 ## Install
 
 ```bash
-git clone https://github.com/inematds/curiosidade-viral.git
+git clone https://github.com/linnoff88-dev/curiosidade-viral.git
 cd curiosidade-viral
 bash instalar.sh
 ```
 
 Requires Node.js 22+, ffmpeg, and Python 3 with numpy (Ubuntu/Debian: `sudo apt install python3-numpy`; Mac: `python3 -m pip install numpy`).
 
-**Local voice (optional, requires an NVIDIA GPU):** `voz.py` uses Chatterbox (clones your voice from 10–20 seconds of audio) and Whisper (word-level timing). Point these to their locations: `CHATTERBOX_PYTHON` (Python interpreter in the Chatterbox environment), `ArckhéVOX_DIR` (folder containing the Whisper venv), and `VC_VOZ=/path/to/your-voice.wav`. Without a GPU, skip the voice: `montar.py --sem-voz` creates the reel with captions and music.
+**Local voice (optional, requires an NVIDIA GPU):** `voz.py` uses Chatterbox (clones your voice from 10–20 seconds of audio) and Whisper (word-level timing). Point these to their locations: `CHATTERBOX_PYTHON` (Python interpreter in the Chatterbox environment), `ARCKHÉVOX_DIR` (folder containing the Whisper venv), and `VC_VOZ=/path/to/your-voice.wav`. Without a GPU, skip the voice: `montar.py --sem-voz` creates the reel with captions and music.
 
 Nothing here calls a paid API.
 
@@ -81,4 +81,4 @@ Nothing here calls a paid API.
 
 The case numbers are from one week and are not a promise of results.
 
-MIT License · Arckhé · https://linnoff88-dev.github.io/arckhe-ai
+MIT License · ARCKHÉ · https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai

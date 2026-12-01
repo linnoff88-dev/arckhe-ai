@@ -5,7 +5,7 @@ Abra e olhe a imagem {CD}/folha.jpg (todos os slides lado a lado, na ordem) e, s
 Leia também {CD}/slides.json (os textos e números que entraram).
 Se existir {CD}/avisos.txt (o medidor achou texto apertado ou print baixo), abra esses slides em tamanho cheio e decida pelo que vê.
 
-Regra da Arckhé (09/11/2026): defeito pequeno que não atrapalha entender o slide NÃO reprova — aprove e escreva na "sugestao".
+Regra da ARCKHÉ (09/11/2026): defeito pequeno que não atrapalha entender o slide NÃO reprova — aprove e escreva na "sugestao".
 Pergunte: "quem rola o feed entende o slide e a informação está certa?" Se sim, aprovado.
 
 Reprove só se houver algo que envergonharia publicar:

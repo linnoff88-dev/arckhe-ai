@@ -6,7 +6,7 @@
 
 ## Qué es
 
-advviral es un sistema que crea, de forma automática, vídeos cortos (9:16) sobre lo que dijeron en sus vídeos los abogados más importantes de YouTube en Brasil acerca de los derechos de las personas: consumidores, pensiones, trabajo, deudas y bancos, vivienda, familia y estafas. Revisa los vídeos de YouTube mediante transcripciones, separa los hechos, las cifras y las polémicas, y monta un vídeo con cifras grandes animadas, la fuente de cada dato en pantalla y Arckhé comentando (avatar). Todo se relata y se atribuye; nada se convierte en consejo para tu caso, y las propuestas de ley se identifican como propuestas. No sustituye la orientación de un abogado. Se ejecuta en un ordenador con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [saudeviral](https://github.com/inematds/saudeviral) y [finviral](https://github.com/inematds/finviral) (el mismo motor, otro tema).
+advviral es un sistema que crea, de forma automática, vídeos cortos (9:16) sobre lo que dijeron en sus vídeos los abogados más importantes de YouTube en Brasil acerca de los derechos de las personas: consumidores, pensiones, trabajo, deudas y bancos, vivienda, familia y estafas. Revisa los vídeos de YouTube mediante transcripciones, separa los hechos, las cifras y las polémicas, y monta un vídeo con cifras grandes animadas, la fuente de cada dato en pantalla y ARCKHÉ comentando (avatar). Todo se relata y se atribuye; nada se convierte en consejo para tu caso, y las propuestas de ley se identifican como propuestas. No sustituye la orientación de un abogado. Se ejecuta en un ordenador con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [saudeviral](https://github.com/linnoff88-dev/saudeviral) y [finviral](https://github.com/linnoff88-dev/finviral) (el mismo motor, otro tema).
 
 ## 📖 Guía de uso
 
@@ -20,7 +20,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
    - `roteiro.json`: diálogos y elementos visuales;
    - `legenda.txt`: el texto para aprobar.
 3. **Verificación (`auto/checar.py`):** comprueba que cada fragmento de `base.md` aparezca realmente en la transcripción. También comprueba que las cifras del diálogo estén escritas con palabras, que las imágenes existan, que el CTA esté presente y que aparezca «No sustituye la orientación de un abogado». Si no aprueba, el guion vuelve una vez para corregirse. Si vuelve a fallar, no se produce el vídeo.
-4. **Avatar:** HeyGen genera el avatar de Arckhé desde el estudio (suscripción, sin API de generación). Si falla, se crea la versión con la foto y la voz de Arckhé (Chatterbox).
+4. **Avatar:** HeyGen genera el avatar de ARCKHÉ desde el estudio (suscripción, sin API de generación). Si falla, se crea la versión con la foto y la voz de ARCKHÉ (Chatterbox).
 5. **Vídeo:** `motor/palco.html` se renderiza cuadro a cuadro con Playwright, con contadores, sello, subtítulos palabra por palabra y la fuente en cada escena. El avatar aparece en una esquina.
 6. **Publicación:** el vídeo se publica en YouTube **Radar Viral (lives24)** mediante `yt-pubx` (`auto/publicar.sh`) y siempre se envía al bot v3 de Telegram con el enlace. Si falla el avatar, la versión con foto solo se envía al bot.
 7. **Sábado y domingo — el vídeo largo 16:9:** después del corto, se publica «La semana explicada» (de 5 a 7 min, un capítulo por influenciador), con las escenas animadas de explicavideo v2 (`motor/longo.html`, `auto/roteiro-longo.md`, `auto/checar.py --longo`, `auto/longo.sh`).
@@ -53,7 +53,7 @@ echo "2026-10-17 diario" >> auto/pular.txt     # omitir una ronda
 
 La lista está en `canais.json`, con `"ativo": false` para pausarlos. No existe una clasificación oficial de influenciadores jurídicos: la base es la búsqueda por tema y la medición del 13/10/2026 (`pesquisa/influenciadores.md`). Actualmente son 10: Escobar Advogados e Ingrácio Advocacia (pensiones), Seus Direitos (consumidores), Advogado Ricardo Reis y Dr. Rafaél Batista (deudas y bancos), Advogado William Carvalho y Magalhães & Moreno (trabajo), Seu Direito Online (vivienda e impuestos), Marcello Benevides (familia, vivienda y empresas) y Dr. José Milagre (derecho digital y estafas). Se excluyeron los canales de clases para oposiciones y abogados; los juristas académicos (Tartuce, Lenza, Streck) tienen poca actividad o están inactivos en YouTube.
 
-Si otro abogado o jurista consolidado y confiable aparece destacado, el sistema sugiere incluirlo en el mensaje del bot. Nunca se añade a figuras emergentes, y la inclusión solo ocurre con la aprobación de Arckhé.
+Si otro abogado o jurista consolidado y confiable aparece destacado, el sistema sugiere incluirlo en el mensaje del bot. Nunca se añade a figuras emergentes, y la inclusión solo ocurre con la aprobación de ARCKHÉ.
 
 ## Reglas de cada vídeo
 
@@ -63,7 +63,7 @@ Si otro abogado o jurista consolidado y confiable aparece destacado, el sistema 
 - Leyes, plazos, importes y decisiones del STF, solo tal como se dijeron; las propuestas de ley se identifican como propuestas.
 - Política y casos penales: atribuidos, sin tomar partido; nadie es culpable antes de una condena. Se excluye la publicidad del bufete.
 - «No sustituye la orientación de un abogado» en todos los vídeos.
-- Diálogo con el tono de Arckhé («tú»), con cifras y años escritos con palabras. Cierre: gancho para comentarios y CTA sobre gestión de agentes de IA en linnoff88-dev.github.io/arckhe-ai.
+- Diálogo con el tono de ARCKHÉ («tú»), con cifras y años escritos con palabras. Cierre: gancho para comentarios y CTA sobre gestión de agentes de IA en https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 
 ## Requisitos
 

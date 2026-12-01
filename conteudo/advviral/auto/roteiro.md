@@ -1,13 +1,13 @@
 # Tarefa: roteiro do advviral ({MODO}, {DATA})
 
-Você monta o roteiro de um vídeo 9:16 do **advviral**: o que os maiores advogados e juristas do Brasil no YouTube (consumidor, previdência, trabalho, família, imóvel, penal) disseram e que serve para a vida das pessoas, com números grandes, fonte na tela, a Arckhé comentando e CTA do linnoff88-dev.github.io/arckhe-ai no fim. Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
+Você monta o roteiro de um vídeo 9:16 do **advviral**: o que os maiores advogados e juristas do Brasil no YouTube (consumidor, previdência, trabalho, família, imóvel, penal) disseram e que serve para a vida das pessoas, com números grandes, fonte na tela, a ARCKHÉ comentando e CTA do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai no fim. Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
 
 ## Entrada
 - Pasta da edição: `{ED}`. Escreva nela apenas os arquivos pedidos.
 - Vídeos do período: `{ED}/videos.tsv`, com as colunas handle, data, id, duração em segundos, views, canal e título.
 - Transcrições: `{TX}/<id>/transcript.txt`. Só existem as dos ids listados em `{ED}/transcritos.txt`.
 - Canais e ranking: `{RAIZ}/canais.json`.
-- Edição de referência (do finviral, projeto irmão, aprovada pela Arckhé). Copie SÓ o formato dela; o assunto é outro:
+- Edição de referência (do finviral, projeto irmão, aprovada pela ARCKHÉ). Copie SÓ o formato dela; o assunto é outro:
   - `{RAIZ}/edicoes/referencia/roteiro.json`
   - `{RAIZ}/edicoes/referencia/base.md`
 - Esquema do roteiro: docstring de `{RAIZ}/motor/gerar_cena.py`.
@@ -27,9 +27,9 @@ Uma tabela com as colunas `| Número usado | Quem disse | Vídeo | Data | Trecho
 
 ### 2. `{ED}/roteiro.json`
 Mesmo formato da edição de referência:
-- `marca`: "Arckhé · RADAR DIREITO".
+- `marca`: "ARCKHÉ · RADAR DIREITO".
 - `selo`: período, por exemplo "YOUTUBE · 09/10" ou "YOUTUBE · 03 A 08/10".
-- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> · Arckhé"}`.
+- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> · ARCKHÉ"}`.
 - `hero` é o quadro 0. Leva:
   - a data `{DATA_BR}` com o dia da semana;
   - o tema;
@@ -40,9 +40,9 @@ Mesmo formato da edição de referência:
 
 Regras das `falas`:
 - **Abertura (f1):** a frase-choque com o número mais forte. O número já está no `hero`: f1 NÃO leva `numero`, `ficha`, `caixa` nem `carimbo`. Nunca abrir com "Neste vídeo", "Imagine" ou "Olá".
-- **Resumo dos dez, com pelo menos CINCO assuntos (Arckhé, 13/10/2026; vale para todo modo do curto).** O vídeo é o resumo do que os dez influenciadores do `canais.json` publicaram no período: no mínimo cinco assuntos (o mínimo exato vem no Modo), de influenciadores diferentes sempre que der, o mais forte primeiro. Logo depois de f1, uma fala-sumário com `caixa` de `itens` (k "Hoje no radar", ou "Na semana") listando os assuntos que vêm, um item curto por assunto, cada item com `em` numa palavra da fala. Cada assunto tem pelo menos uma linha no base.md com o id do vídeo dele: a conferência conta os vídeos distintos do base.md. Cada assunto continua contado inteiro, em duas ou três falas seguidas (contexto, o que ele disse, o que muda pra quem assiste): cinco assuntos não podem virar cinco fragmentos.
-- **Viradas e manchete (Arckhé, 14/10/2026).** A 1ª fala de cada assunto leva `"assunto": "<NOME CURTO>"` (até 24 letras, ex.: "CELULAR FURTADO", "GARANTIA"): o vídeo abre 1 s de cartão de virada ("ASSUNTO 2 DE 5") antes dela, e outro antes da pergunta. A fala-sumário leva `"manchete": "HOJE NO RADAR"` (ou "NA SEMANA"). Cada assunto marcado precisa de pelo menos duas falas. A conferência conta as marcas de `assunto`.
-- **Explicar, não listar (a Arckhé reprovou o semanal de 10/10/2026: seis assuntos em fragmentos, "assunto muito mal explicado").** Cada assunto contado inteiro, em três passos e em falas seguidas:
+- **Resumo dos dez, com pelo menos CINCO assuntos (ARCKHÉ, 13/10/2026; vale para todo modo do curto).** O vídeo é o resumo do que os dez influenciadores do `canais.json` publicaram no período: no mínimo cinco assuntos (o mínimo exato vem no Modo), de influenciadores diferentes sempre que der, o mais forte primeiro. Logo depois de f1, uma fala-sumário com `caixa` de `itens` (k "Hoje no radar", ou "Na semana") listando os assuntos que vêm, um item curto por assunto, cada item com `em` numa palavra da fala. Cada assunto tem pelo menos uma linha no base.md com o id do vídeo dele: a conferência conta os vídeos distintos do base.md. Cada assunto continua contado inteiro, em duas ou três falas seguidas (contexto, o que ele disse, o que muda pra quem assiste): cinco assuntos não podem virar cinco fragmentos.
+- **Viradas e manchete (ARCKHÉ, 14/10/2026).** A 1ª fala de cada assunto leva `"assunto": "<NOME CURTO>"` (até 24 letras, ex.: "CELULAR FURTADO", "GARANTIA"): o vídeo abre 1 s de cartão de virada ("ASSUNTO 2 DE 5") antes dela, e outro antes da pergunta. A fala-sumário leva `"manchete": "HOJE NO RADAR"` (ou "NA SEMANA"). Cada assunto marcado precisa de pelo menos duas falas. A conferência conta as marcas de `assunto`.
+- **Explicar, não listar (a ARCKHÉ reprovou o semanal de 10/10/2026: seis assuntos em fragmentos, "assunto muito mal explicado").** Cada assunto contado inteiro, em três passos e em falas seguidas:
   1. **contexto**: o que é a coisa e por que alguém se importa (ex.: "o BPC é o benefício de um salário mínimo pago pelo INSS a idoso ou pessoa com deficiência de baixa renda, mesmo sem ter contribuído");
   2. **o que ELE disse**: o número ou o argumento, atribuído;
   3. **o que isso muda pra quem assiste**: a consequência, em linguagem de gente ("ou seja: se o banco negar, você pode reclamar").
@@ -54,27 +54,27 @@ Regras das `falas`:
   - Usar `numero` (contador grande), `grafico` (só se houver série real dita no vídeo), `caixa` com citação literal ou itens, e `carimbo` ("POLÊMICA", "ALERTA", "MUDOU A LEI", "DECISÃO DO STF", "DEPENDE DO CASO") quando couber.
   - Todo número mostrado está no base.md.
 - **`fonte`:** "<b>Fonte:</b> Canal, YouTube, dd/mm/aaaa · “título curto”".
-- **Texto falado (`fala`), no tom da Arckhé:**
-  - Tratar por "você" (nunca "tu", "teu", "te prepara"; a Arckhé pediu em 10/10/2026), frases curtas.
+- **Texto falado (`fala`), no tom da ARCKHÉ:**
+  - Tratar por "você" (nunca "tu", "teu", "te prepara"; a ARCKHÉ pediu em 10/10/2026), frases curtas.
   - Escrever TODOS os números e anos por extenso, sem algarismo: "sete vírgula sete por cento", "dois mil e vinte e oito".
-  - Siglas lidas como se fala ("ésse tê éfe" para STF, "í ene ésse ésse" para INSS, "ó á bê" para OAB). Endereço do governo se fala sem "ponto": "consumidor gov bê érre", "gov bê érre" (nunca "consumidor ponto gov ponto bê erre"; a Arckhé reprovou em 13/10/2026). Na tela (`caixa`, `fonte`) continua "consumidor.gov.br". O CTA "arckhé ponto club" não muda. Sem emoji.
+  - Siglas lidas como se fala ("ésse tê éfe" para STF, "í ene ésse ésse" para INSS, "ó á bê" para OAB). Endereço do governo se fala sem "ponto": "consumidor gov bê érre", "gov bê érre" (nunca "consumidor ponto gov ponto bê erre"; a ARCKHÉ reprovou em 13/10/2026). Na tela (`caixa`, `fonte`) continua "consumidor.gov.br". O CTA "ARCKHÉ ponto club" não muda. Sem emoji.
 - **`em` (âncora):** uma palavra comum que está na fala, nunca um número.
-- **Penúltima fala:** gancho de comentário. É uma pergunta que chama a pessoa a contar onde ela está e como é aí (Arckhé, 13/10/2026): "De onde você está assistindo? O que você acha desse caso? Como é a situação aí na sua cidade? Comente aqui" (adapte ao tema: o caso, o preço, o atendimento, o golpe que mais aparece na região), com `"limpa": true`. A `fonte` dela é "<b>Não substitui orientação de um advogado.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
+- **Penúltima fala:** gancho de comentário. É uma pergunta que chama a pessoa a contar onde ela está e como é aí (ARCKHÉ, 13/10/2026): "De onde você está assistindo? O que você acha desse caso? Como é a situação aí na sua cidade? Comente aqui" (adapte ao tema: o caso, o preço, o atendimento, o golpe que mais aparece na região), com `"limpa": true`. A `fonte` dela é "<b>Não substitui orientação de um advogado.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - **Última fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
-  - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no arckhé ponto club, com cursos gratuitos." (Arckhé, 13/10/2026: o CTA diz que dá pra APRENDER no linnoff88-dev.github.io/arckhe-ai)
-  - O CTA é SEMPRE só o linnoff88-dev.github.io/arckhe-ai: não citar canal do YouTube, Arckhé TIA, "vídeo longo", "se inscreva" nem outro destino.
+  - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no ARCKHÉ ponto club, com cursos gratuitos." (ARCKHÉ, 13/10/2026: o CTA diz que dá pra APRENDER no https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai)
+  - O CTA é SEMPRE só o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai: não citar canal do YouTube, ARCKHÉ TIA, "vídeo longo", "se inscreva" nem outro destino.
   - `hero` igual ao da referência (GESTÃO DE / AGENTES DE IA / img/cta.jpg).
   - `caixa` tipo cta com "ARCKHÉ.AI".
 - **Direito (regras duras):**
-  - Relatar e atribuir sempre ("segundo ele", "ela explica"). Nunca vira conselho da Arckhé.
+  - Relatar e atribuir sempre ("segundo ele", "ela explica"). Nunca vira conselho da ARCKHÉ.
   - Nada de "faça X" como instrução jurídica para o caso de quem assiste: direito depende do caso. Quando a fala disser o que alguém pode fazer, fechar com "cada caso é um caso: procure um advogado ou a defensoria pública".
   - Lei, artigo, prazo, valor e número de decisão (tema do STF, súmula) só entram se estiverem no transcript, iguais ao que ele disse; nunca completar de memória. Proposta, projeto de lei ou "pode mudar" não é lei em vigor: a fala diz que é proposta.
   - Promessa de causa ganha, "dinheiro esquecido" sem fonte ou atalho para não pagar o que é devido NÃO vira manchete. Na dúvida, fica de fora.
-  - Política (eleição, governo, STF, ministros): atribuída, sem lado, sem opinião da Arckhé. Caso criminal com pessoa real: só o que é público e atribuído, sem chamar ninguém de culpado antes de condenação.
+  - Política (eleição, governo, STF, ministros): atribuída, sem lado, sem opinião da ARCKHÉ. Caso criminal com pessoa real: só o que é público e atribuído, sem chamar ninguém de culpado antes de condenação.
   - Propaganda do escritório dele (contrate, chame no WhatsApp) não entra.
 
 ### 3. `{ED}/legenda.txt`
-Até 6 linhas para a Arckhé aprovar no Telegram:
+Até 6 linhas para a ARCKHÉ aprovar no Telegram:
 - linha 1: título sugerido para o YouTube, até 70 caracteres, com gancho;
 - linhas 2 a 4: os números principais com quem disse;
 - linha 5: "Não substitui orientação de um advogado."

@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>finviral — the finance influencer radar in 1 minute</title>
-<meta name="description" content="finviral: a system that transcribes the videos of Brazil's 5 biggest finance influencers and builds, on its own, a 9:16 video with the numbers, the source on screen and Arckhé commenting. Not investment advice.">
+<meta name="description" content="finviral: a system that transcribes the videos of Brazil's 5 biggest finance influencers and builds, on its own, a 9:16 video with the numbers, the source on screen and ARCKHÉ commenting. Not investment advice.">
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/finviral/guia/">
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/finviral/guia/en/">
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/finviral/guia/es/">
@@ -13,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -107,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">📈</span> finviral</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -120,7 +121,7 @@
     <a class="sec" href="#exemplos">Example</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/finviral" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/finviral" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -130,29 +131,29 @@
     <div>
       <span class="chip">9:16 video · Finance · automatic</span>
       <h1>The market in <span class="amb">1 minute</span>, straight from those who talk about it most</h1>
-      <p class="lead">Brazil's 5 biggest finance influencers, transcribed, checked and summarized in a video with big numbers, the source on screen and Arckhé commenting.</p>
+      <p class="lead">Brazil's 5 biggest finance influencers, transcribed, checked and summarized in a video with big numbers, the source on screen and ARCKHÉ commenting.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/finviral" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/finviral" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="FINANCIAL RADAR banner: what the biggest finance influencers said, in 1 minute"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="FINANCIAL RADAR banner: what the biggest finance influencers said, in 1 minute"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
-  <p>finviral is a system that, on its own, makes short (9:16) videos about what Brazil's biggest finance influencers said in their videos. It "watches" the YouTube videos through transcripts, separates the numbers, the facts and the controversies, and builds a video with big animated numbers, the source of each data point on screen and Arckhé commenting (avatar). It is for anyone who wants to follow the market in one minute, with no investment advice. It runs on a computer with a GPU, using a Claude Code and HeyGen subscription. On Saturdays and Sundays it also makes the long 16:9 video "The week explained" (5 to 7 minutes), with one chapter per influencer. Everything is published automatically on the Arckhé TIA YouTube channel and sent to Telegram.</p>
+  <p>finviral is a system that, on its own, makes short (9:16) videos about what Brazil's biggest finance influencers said in their videos. It "watches" the YouTube videos through transcripts, separates the numbers, the facts and the controversies, and builds a video with big animated numbers, the source of each data point on screen and ARCKHÉ commenting (avatar). It is for anyone who wants to follow the market in one minute, with no investment advice. It runs on a computer with a GPU, using a Claude Code and HeyGen subscription. On Saturdays and Sundays it also makes the long 16:9 video "The week explained" (5 to 7 minutes), with one chapter per influencer. Everything is published automatically on the ARCKHÉ TIA YouTube channel and sent to Telegram.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">What it is</span>
   <h2>A financial radar that builds itself</h2>
-  <p class="sub">Every night finviral reads what the channels published, checks each number against the transcript and delivers a finished video for Arckhé to approve. Not investment advice: the video reports what each person said, always with the source.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="finviral flow: collection, transcription, script, checking, avatar and bot v3" loading="lazy" style="width:100%;display:block"></figure>
+  <p class="sub">Every night finviral reads what the channels published, checks each number against the transcript and delivers a finished video for ARCKHÉ to approve. Not investment advice: the video reports what each person said, always with the source.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="finviral flow: collection, transcription, script, checking, avatar and bot v3" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔎 Only numbers with a source</h3><p>Every number must be in the transcript, with the literal excerpt. Channel, date and title appear on screen in every scene. The video states that it is not investment advice.</p></div>
-    <div class="card"><h3>🎬 Finished video, no editor</h3><p>Counters, chart, controversy stamp, word-by-word captions and Arckhé's avatar in the corner, rendered frame by frame.</p></div>
+    <div class="card"><h3>🎬 Finished video, no editor</h3><p>Counters, chart, controversy stamp, word-by-word captions and ARCKHÉ's avatar in the corner, rendered frame by frame.</p></div>
     <div class="card"><h3>🔒 Everything via subscription</h3><p>Script with <code>claude -p</code> (subscription, no API), local transcription with Whisper and avatar through the HeyGen studio. HeyGen's plan-upgrade offer is always declined.</p></div>
   </div>
 </div></section>
@@ -174,9 +175,9 @@
     <div class="card"><div class="num">1</div><h3>Collection and transcription</h3><p>Lists the videos from the channels in <code>canais.json</code> (metadata only, yt-dlp), downloads the audio and transcribes locally (arckhevoz, Whisper large-v3).</p></div>
     <div class="card"><div class="num">2</div><h3>Script</h3><p><code>claude -p</code> reads the transcripts and writes <code>base.md</code> (each number, who said it, the video and the literal excerpt), <code>roteiro.json</code> (lines and visuals) and <code>legenda.txt</code> (text for approval).</p></div>
     <div class="card"><div class="num">3</div><h3>Check</h3><p><code>auto/checar.py</code> checks that each excerpt is in the transcript, that the numbers in the speech are spelled out, that the images exist, and that there is a CTA and the "not investment advice" notice. Failed: it goes back once for correction.</p></div>
-    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>HeyGen generates Arckhé's avatar through the studio (subscription, no generation API). <code>motor/retempo.py</code> aligns the artwork to the speech. If HeyGen fails, the version with Arckhé's photo and voice (Chatterbox) comes out.</p></div>
+    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>HeyGen generates ARCKHÉ's avatar through the studio (subscription, no generation API). <code>motor/retempo.py</code> aligns the artwork to the speech. If HeyGen fails, the version with ARCKHÉ's photo and voice (Chatterbox) comes out.</p></div>
     <div class="card"><div class="num">5</div><h3>Video</h3><p><code>motor/palco.html</code> is rendered frame by frame by Playwright, with the source in every scene. The avatar sits in the corner, with a soundtrack.</p></div>
-    <div class="card"><div class="num">6</div><h3>Publishing</h3><p><code>auto/publicar.sh</code> publishes on YouTube Arckhé TIA (lives2) through <code>yt-pubx</code> and always sends it to bot v3, with the link. If the avatar failed, the photo version only goes to the bot.</p></div>
+    <div class="card"><div class="num">6</div><h3>Publishing</h3><p><code>auto/publicar.sh</code> publishes on YouTube ARCKHÉ TIA (lives2) through <code>yt-pubx</code> and always sends it to bot v3, with the link. If the avatar failed, the photo version only goes to the bot.</p></div>
   </div>
 </div></section>
 
@@ -192,10 +193,10 @@
 <section id="longo"><div class="wrap">
   <span class="chip">Saturday and Sunday</span>
   <h2>The long video: the week explained</h2>
-  <p class="sub">The short gives the scoreboard; the long 16:9 explains it. 5 to 7 minutes, one chapter per influencer: what they said (literal quote), what it means, the context and the numbers with sources. The short says at the end that the full explanation is on Arckhé TIA.</p>
+  <p class="sub">The short gives the scoreboard; the long 16:9 explains it. 5 to 7 minutes, one chapter per influencer: what they said (literal quote), what it means, the context and the numbers with sources. The short says at the end that the full explanation is on ARCKHÉ TIA.</p>
   <div class="grid g2">
     <figure style="margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="../assets/longo-0.jpg" alt="Long video cover: date, THE WEEK EXPLAINED, Ibovespa 206,900 and the five faces" loading="lazy" style="width:100%;display:block"></figure>
-    <figure style="margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="../assets/longo-205.jpg" alt="Scene from Ricardo Amorim's chapter with Arckhé's avatar in the corner" loading="lazy" style="width:100%;display:block"></figure>
+    <figure style="margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="../assets/longo-205.jpg" alt="Scene from Ricardo Amorim's chapter with ARCKHÉ's avatar in the corner" loading="lazy" style="width:100%;display:block"></figure>
   </div>
   <div class="grid g3" style="margin-top:22px">
     <div class="card"><h3>🎞️ Explicavideo scenes</h3><p>Comparison, timeline, struck-and-corrected statement, lists and counters from explicavideo v2, plus finance pieces: profile card, giant number, literal quote, chart and stamp.</p></div>
@@ -226,7 +227,7 @@
     <h3>Choose the influencers</h3>
     <p>The list lives in <code>canais.json</code>. Today it is the top 10 of the Anbima FInfluence ranking (10th edition): Bruno Perini, Economista Sincero, Ricardo Amorim, O Primo Rico, Hermann Greb, Café com Ferri, Pablo Spyer, Primo Pobre, Nathalia Arcuri (Me Poupe!) and Tiago Reis. To pause someone without deleting, use <code>"ativo": false</code>.</p>
 <pre>{<span class="s">"handle"</span>: <span class="s">"@BrunoPerini"</span>, <span class="s">"nome"</span>: <span class="s">"Bruno Perini"</span>, <span class="s">"rk"</span>: <span class="s">"Nº 1 · ANBIMA"</span>, <span class="s">"ativo"</span>: true}</pre>
-    <p>If another established, trustworthy name shows up in the spotlight, the system suggests adding it in the bot message. An emerging name never gets in, and adding only happens with Arckhé's okay.</p>
+    <p>If another established, trustworthy name shows up in the spotlight, the system suggests adding it in the bot message. An emerging name never gets in, and adding only happens with ARCKHÉ's okay.</p>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -252,15 +253,15 @@
 
   <div class="step"><div class="b">5</div><div>
     <h3>Build a hand-made edition</h3>
-    <p>For an edition such as <code>edicoes/2026-10-09-semana</code>: first the version with Arckhé's voice and photo, then the version with the avatar.</p>
+    <p>For an edition such as <code>edicoes/2026-10-09-semana</code>: first the version with ARCKHÉ's voice and photo, then the version with the avatar.</p>
 <pre><span class="k">E</span>=edicoes/&lt;date&gt;-&lt;slug&gt;
-<span class="k">python3</span> motor/narrar.py $E 1.12 &amp;&amp; <span class="k">python3</span> motor/gerar_cena.py $E &amp;&amp; <span class="k">motor/montar.sh</span> $E $E/video.mp4   <span class="c"># Arckhé's voice + photo</span>
+<span class="k">python3</span> motor/narrar.py $E 1.12 &amp;&amp; <span class="k">python3</span> motor/gerar_cena.py $E &amp;&amp; <span class="k">motor/montar.sh</span> $E $E/video.mp4   <span class="c"># ARCKHÉ's voice + photo</span>
 <span class="k">motor/avatar_heygen.sh</span> $E FINVIRAL-&lt;title&gt; &amp;&amp; <span class="k">python3</span> motor/gerar_cena.py $E --avatar &amp;&amp; <span class="k">motor/compor_avatar.sh</span> $E $E/video.mp4   <span class="c"># avatar</span></pre>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
     <h3>Approve on Telegram</h3>
-    <p>The video arrives in bot v3 with the text for approval. Arckhé approves and publishes; nothing goes live on its own.</p>
+    <p>The video arrives in bot v3 with the text for approval. ARCKHÉ approves and publishes; nothing goes live on its own.</p>
   </div></div>
 </div></section>
 
@@ -272,8 +273,8 @@
     <div class="card"><h3>📅 Full frame 0</h3><p>Date dd/mm/yyyy and the strongest number right in the first frame.</p></div>
     <div class="card"><h3>📌 Source on screen</h3><p>Only numbers that are in the transcript make it in, with channel, date and title on screen. Not investment advice.</p></div>
     <div class="card"><h3>⚖️ No taking sides</h3><p>Elections and politics: the video reports what each person said, always attributed.</p></div>
-    <div class="card"><h3>🗣️ Arckhé's tone</h3><p>Spoken in Arckhé's tone (informal "you", Portuguese "tu"), with numbers and years spelled out.</p></div>
-    <div class="card"><h3>📣 Ends with a CTA</h3><p>Comment hook and a CTA for AI agent management at linnoff88-dev.github.io/arckhe-ai.</p></div>
+    <div class="card"><h3>🗣️ ARCKHÉ's tone</h3><p>Spoken in ARCKHÉ's tone (informal "you", Portuguese "tu"), with numbers and years spelled out.</p></div>
+    <div class="card"><h3>📣 Ends with a CTA</h3><p>Comment hook and a CTA for AI agent management at https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.</p></div>
     <div class="card"><h3>🎭 HeyGen via subscription</h3><p>Only through the subscription studio. The plan-upgrade offer is always declined.</p></div>
   </div>
 </div></section>
@@ -281,10 +282,10 @@
 <section id="exemplos"><div class="wrap">
   <span class="chip">Example</span>
   <h2>Edition of 09/10/2026: the week</h2>
-  <p class="sub">Two frames from the video of the <code>edicoes/2026-10-09-semana</code> edition, with Arckhé's avatar in the corner.</p>
+  <p class="sub">Two frames from the video of the <code>edicoes/2026-10-09-semana</code> edition, with ARCKHÉ's avatar in the corner.</p>
   <div class="ex" style="max-width:760px;margin:0 auto">
-    <figure><img src="../assets/q_0.jpg" alt="Opening frame: date 09/10/2026, Ibovespa 206,900, +7.7% in one day, thumbnails of the 5 channels and Arckhé's avatar" loading="lazy"><figcaption>Frame 0: date, the strongest number and the video thumbnails, with the source (Anbima ranking and YouTube videos) in the footer (video in Portuguese).</figcaption></figure>
-    <figure><img src="../assets/q_108.jpg" alt="Final frame with a CTA for the free AI agent management course at ARCKHÉ.AI and Arckhé's avatar" loading="lazy"><figcaption>End: AI agent management CTA at linnoff88-dev.github.io/arckhe-ai, with Arckhé commenting.</figcaption></figure>
+    <figure><img src="../assets/q_0.jpg" alt="Opening frame: date 09/10/2026, Ibovespa 206,900, +7.7% in one day, thumbnails of the 5 channels and ARCKHÉ's avatar" loading="lazy"><figcaption>Frame 0: date, the strongest number and the video thumbnails, with the source (Anbima ranking and YouTube videos) in the footer (video in Portuguese).</figcaption></figure>
+    <figure><img src="../assets/q_108.jpg" alt="Final frame with a CTA for the free AI agent management course at ARCKHÉ.AI and ARCKHÉ's avatar" loading="lazy"><figcaption>End: AI agent management CTA at https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai, with ARCKHÉ commenting.</figcaption></figure>
   </div>
 </div></section>
 
@@ -292,8 +293,8 @@
   <div class="wrap">
     <div class="pill">yt-dlp + Whisper</div><div class="pill">Claude Code</div><div class="pill">Playwright + ffmpeg</div><div class="pill">HeyGen (studio)</div>
     <p style="margin-top:18px">finviral · not investment advice · quoted content belongs to the source channels · MIT license ·
-      <a href="https://github.com/inematds/finviral">inematds/finviral</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai">ARCKHÉ.AI</a></p>
+      <a href="https://github.com/linnoff88-dev/finviral">linnoff88-dev/finviral</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai">ARCKHÉ.AI</a></p>
   </div>
 </footer>
 

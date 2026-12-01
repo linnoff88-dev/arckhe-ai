@@ -3,7 +3,7 @@
 uso: motor/respiros.py <pasta-da-edicao> <entrada> <saida>
 Lê <ed>/respiros.json (gravado pelo gerar_cena.py: [{"t": corte na linha ORIGINAL, "dur": s}]).
 Sem respiros, copia a entrada. Vídeo: o buraco é preto (o cartão do palco cobre a tela e o avatar fica desligado nele).
-Pedido da Arckhé em 14/10/2026: virada de página entre assuntos e um tempo antes da pergunta."""
+Pedido da ARCKHÉ em 14/10/2026: virada de página entre assuntos e um tempo antes da pergunta."""
 import json, shutil, subprocess, sys
 from pathlib import Path
 

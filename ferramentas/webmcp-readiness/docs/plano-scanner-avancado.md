@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Complementar o scan rápido do `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` com um worker em VPS capaz de
+Complementar o scan rápido do `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` com um worker em VPS capaz de
 auditar páginas renderizadas, bundles JavaScript externos e, quando o navegador
 permitir, ferramentas WebMCP imperativas em tempo de execução.
 
@@ -100,7 +100,7 @@ df -h / /dev/shm
 node --version
 docker --version
 google-chrome --version || chromium --version || chromium-browser --version
-curl -I https://www.linnoff88-dev.github.io/arckhe-ai/
+curl -I https://linnoff88-dev.github.io/arckhe-ai/
 ```
 
 Interpretação:
@@ -117,7 +117,7 @@ No projeto que contém `playwright-core`, execute:
 
 ```bash
 CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" \
-node scripts/validar-webmcp-browser.mjs https://www.linnoff88-dev.github.io/arckhe-ai/
+node scripts/validar-webmcp-browser.mjs https://linnoff88-dev.github.io/arckhe-ai/
 ```
 
 O script faz duas passagens:
@@ -156,7 +156,7 @@ em origin trial no Chrome 149 e também pode ser habilitado localmente em
 - Modo normal: ferramenta declarativa `buscar_cursos` detectada;
   `document.modelContext` ausente.
 - Modo experimental com `--enable-features=WebMCP`:
-  `document.modelContext` e `getTools()` disponíveis; oito ferramentas do Arckhé
+  `document.modelContext` e `getTools()` disponíveis; oito ferramentas do ARCKHÉ
   retornadas.
 - O binário `@sparticuz/chromium` 149 presente no projeto é `x86-64` e não pode
   ser executado neste host ARM64. Na VPS ARM64, o worker deve usar o Chromium
@@ -203,7 +203,7 @@ automaticamente o binário serverless x86-64 da Vercel.
 
 ## Referências oficiais
 
-- [WebMCP no Chrome](https://developer.chrome.com/docs/ai/webmcp)
+- [WebMCP no Chrome](https://developer.chrome.com/docs/arckhe-ai/webmcp)
 - [Status de implementação por navegador](https://github.com/webmachinelearning/webmcp/blob/main/implementation-status.md)
 - [Especificação WebMCP](https://webmachinelearning.github.io/webmcp/)
 
@@ -219,6 +219,6 @@ Além da existência e descoberta de ferramentas, o modo futuro de execução co
 - Separar ensaio determinístico de callbacks, automação de controles e avaliação por modelo de IA. Só registrar tokens/custo quando medidos no provedor.
 - Comparar a mesma tarefa e o mesmo estado inicial; não declarar ganho de desempenho apenas por contar ferramentas.
 
-O laboratório da formação em `https://https://github.com/inematds/webmcp-2-builder/labs/jornada-estudos.html` oferece uma jornada fictícia e reversível. Seu roteiro local não é um agente nem prova suporte nativo.
+O laboratório da formação em `https://https://github.com/linnoff88-dev/webmcp-2-builder/labs/jornada-estudos.html` oferece uma jornada fictícia e reversível. Seu roteiro local não é um agente nem prova suporte nativo.
 
 O scanner passivo permanece sem executar ferramentas. O extrator estático preserva os quatro hints do draft de 17/09/2026 (`readOnlyHint`, `untrustedContentHint`, `consequentialHint`, `debugging`), como indícios heurísticos, não como garantia de comportamento ou autorização. A execução futura não pode confiar somente em `readOnlyHint` para autorizar chamadas.

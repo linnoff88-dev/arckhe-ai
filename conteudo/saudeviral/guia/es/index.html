@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>saudeviral — el radar de los influencers de salud en 1 minuto</title>
-<meta name="description" content="saudeviral: sistema que transcribe los videos de los mayores influencers de salud de Brasil y arma, solo, un video 9:16 con los hechos, la fuente en pantalla y Arckhé comentando. No sustituye una consulta médica.">
+<meta name="description" content="saudeviral: sistema que transcribe los videos de los mayores influencers de salud de Brasil y arma, solo, un video 9:16 con los hechos, la fuente en pantalla y ARCKHÉ comentando. No sustituye una consulta médica.">
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/saudeviral/guia/">
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/saudeviral/guia/en/">
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/saudeviral/guia/es/">
@@ -13,13 +14,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -107,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">🩺</span> saudeviral</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -120,7 +121,7 @@
     <a class="sec" href="#exemplos">Ejemplo</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/saudeviral" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/saudeviral" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -130,26 +131,26 @@
     <div>
       <span class="chip">Video 9:16 · Salud · automático</span>
       <h1>La salud en <span class="amb">1 minuto</span>, en boca de quienes más hablan de ella</h1>
-      <p class="lead">Los mayores influencers de salud de Brasil (médicos, nutricionistas y psicólogos), transcritos, verificados y resumidos en un video con la fuente en pantalla y Arckhé comentando.</p>
+      <p class="lead">Los mayores influencers de salud de Brasil (médicos, nutricionistas y psicólogos), transcritos, verificados y resumidos en un video con la fuente en pantalla y ARCKHÉ comentando.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/inematds/saudeviral" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/saudeviral" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner RADAR SALUD: lo que dijeron los mayores influencers de salud de Brasil, en 1 minuto"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner RADAR SALUD: lo que dijeron los mayores influencers de salud de Brasil, en 1 minuto"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
-  <p>saudeviral es un sistema que hace, solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de salud de Brasil: los médicos, nutricionistas y psicólogos con mayor audiencia. Mira los videos de YouTube mediante transcripción, separa los hechos, los números y las polémicas, y arma un video con la fuente de cada dato en pantalla y Arckhé comentando (avatar). Todo se relata y se atribuye, y lo que no tiene consenso en la medicina sale con el sello "SIN CONSENSO". No sustituye una consulta médica. Los sábados y domingos sale también el video largo 16:9 "La semana explicada". Todo se publica solo en el canal Arckhé TIA de YouTube y se envía a Telegram. Es el hermano de finviral: el mismo motor, otro tema.</p>
+  <p>saudeviral es un sistema que hace, solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de salud de Brasil: los médicos, nutricionistas y psicólogos con mayor audiencia. Mira los videos de YouTube mediante transcripción, separa los hechos, los números y las polémicas, y arma un video con la fuente de cada dato en pantalla y ARCKHÉ comentando (avatar). Todo se relata y se atribuye, y lo que no tiene consenso en la medicina sale con el sello "SIN CONSENSO". No sustituye una consulta médica. Los sábados y domingos sale también el video largo 16:9 "La semana explicada". Todo se publica solo en el canal ARCKHÉ TIA de YouTube y se envía a Telegram. Es el hermano de finviral: el mismo motor, otro tema.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">Qué es</span>
   <h2>Un radar de salud que se arma solo</h2>
   <p class="sub">Cada madrugada saudeviral lee lo que publicaron los canales, verifica cada hecho contra la transcripción y publica un video listo. No sustituye una consulta médica: el video relata lo que dijo cada uno, siempre con la fuente.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Flujo de saudeviral: recolección, transcripción, guion, verificación, avatar y bot v3" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Flujo de saudeviral: recolección, transcripción, guion, verificación, avatar y bot v3" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔎 Solo hechos con fuente</h3><p>Cada hecho o número tiene que estar en la transcripción, con el fragmento literal. Canal, fecha y título aparecen en pantalla en cada escena.</p></div>
     <div class="card"><h3>⚕️ Sin consejo médico</h3><p>Todo se atribuye ("según él"). Nada de dosis, medicamento o dieta como instrucción. Un tratamiento sin consenso lleva el sello "SIN CONSENSO" o queda fuera.</p></div>
@@ -174,9 +175,9 @@
     <div class="card"><div class="num">1</div><h3>Recolección y transcripción</h3><p>Lista los videos de los canales de <code>canais.json</code> (solo metadatos, yt-dlp), descarga el audio y lo transcribe localmente (arckhevoz, Whisper large-v3).</p></div>
     <div class="card"><div class="num">2</div><h3>Guion</h3><p><code>claude -p</code> lee las transcripciones y graba <code>base.md</code> (cada hecho, quién lo dijo, el video y el fragmento literal), <code>roteiro.json</code> (falas y visuales) y <code>legenda.txt</code>.</p></div>
     <div class="card"><div class="num">3</div><h3>Verificación</h3><p><code>auto/checar.py</code> verifica que cada fragmento esté en la transcripción, que los números hablados estén escritos con letras, que las imágenes existan, que haya CTA y el aviso "Não substitui consulta médica" (no sustituye una consulta médica). Si reprueba, vuelve una vez para corrección.</p></div>
-    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>HeyGen genera el avatar de Arckhé por el estudio (suscripción). <code>motor/retempo.py</code> alinea el arte con el habla. Si HeyGen falla, sale la versión con la foto y la voz de Arckhé (Chatterbox).</p></div>
+    <div class="card"><div class="num">4</div><h3>Avatar</h3><p>HeyGen genera el avatar de ARCKHÉ por el estudio (suscripción). <code>motor/retempo.py</code> alinea el arte con el habla. Si HeyGen falla, sale la versión con la foto y la voz de ARCKHÉ (Chatterbox).</p></div>
     <div class="card"><div class="num">5</div><h3>Video</h3><p><code>motor/palco.html</code> se renderiza cuadro a cuadro con Playwright, con contadores, sellos y la fuente en cada escena. El avatar queda en la esquina.</p></div>
-    <div class="card"><div class="num">6</div><h3>Publicación</h3><p><code>auto/publicar.sh</code> publica en el canal Arckhé TIA de YouTube (lives2) con <code>yt-pubx</code> y siempre lo manda al bot v3 con el enlace. Si el avatar falló, la versión con foto solo va al bot.</p></div>
+    <div class="card"><div class="num">6</div><h3>Publicación</h3><p><code>auto/publicar.sh</code> publica en el canal ARCKHÉ TIA de YouTube (lives2) con <code>yt-pubx</code> y siempre lo manda al bot v3 con el enlace. Si el avatar falló, la versión con foto solo va al bot.</p></div>
   </div>
 </div></section>
 
@@ -219,7 +220,7 @@
     <h3>Elegir los influencers</h3>
     <p>La lista está en <code>canais.json</code>. Para pausar a alguien sin borrarlo, usa <code>"ativo": false</code>. El <code>handle</code> es la ruta del canal en YouTube.</p>
     <pre>{<span class="s">"handle"</span>: <span class="s">"channel/UC9zqTTVeClpqMQ5CLuJdWtw"</span>, <span class="s">"nome"</span>: <span class="s">"Drauzio Varella"</span>, <span class="s">"rk"</span>: <span class="s">"MÉDICO · ONCOLOGISTA"</span>, <span class="s">"ativo"</span>: true}</pre>
-    <p>Si se destaca otro profesional de salud consolidado, con registro y confiable, el sistema sugiere incluirlo en el mensaje del bot. Solo entra con el ok de Arckhé.</p>
+    <p>Si se destaca otro profesional de salud consolidado, con registro y confiable, el sistema sugiere incluirlo en el mensaje del bot. Solo entra con el ok de ARCKHÉ.</p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
     <h3>Encender la agenda</h3>
@@ -241,7 +242,7 @@
   </div></div>
   <div class="step"><div class="b">5</div><div>
     <h3>Seguir en Telegram y YouTube</h3>
-    <p>Cada ronda publica en Arckhé TIA (lives2) y manda el video al bot v3 con el enlace. Si no hay tema o algo falla, el bot recibe el aviso.</p>
+    <p>Cada ronda publica en ARCKHÉ TIA (lives2) y manda el video al bot v3 con el enlace. Si no hay tema o algo falla, el bot recibe el aviso.</p>
   </div></div>
 </div></section>
 
@@ -254,8 +255,8 @@
     <div class="card"><h3>📌 Fuente en pantalla</h3><p>Solo entra lo que está en la transcripción, con canal, fecha y título en pantalla.</p></div>
     <div class="card"><h3>⚕️ No sustituye la consulta</h3><p>"No sustituye una consulta médica" en todo video; dosis, medicamento o dieta nunca se vuelven instrucción.</p></div>
     <div class="card"><h3>⚖️ Sin tomar partido</h3><p>La polémica es lo que ELLOS dijeron; la política siempre atribuida.</p></div>
-    <div class="card"><h3>🗣️ Tono de Arckhé</h3><p>Habla en el tono de Arckhé ("você", "usted"), con números y años escritos con letras.</p></div>
-    <div class="card"><h3>📣 Cierre con CTA</h3><p>Gancho de comentario y CTA de gestión de agentes de IA en linnoff88-dev.github.io/arckhe-ai.</p></div>
+    <div class="card"><h3>🗣️ Tono de ARCKHÉ</h3><p>Habla en el tono de ARCKHÉ ("você", "usted"), con números y años escritos con letras.</p></div>
+    <div class="card"><h3>📣 Cierre con CTA</h3><p>Gancho de comentario y CTA de gestión de agentes de IA en https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.</p></div>
   </div>
 </div></section>
 
@@ -273,8 +274,8 @@
   <div class="wrap">
     <div class="pill">yt-dlp + Whisper</div><div class="pill">Claude Code</div><div class="pill">Playwright + ffmpeg</div><div class="pill">HeyGen (estudio)</div>
     <p style="margin-top:18px">saudeviral · no sustituye una consulta médica · el contenido citado pertenece a los canales de origen · licencia MIT ·
-      <a href="https://github.com/inematds/saudeviral">inematds/saudeviral</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai">ARCKHÉ.AI</a></p>
+      <a href="https://github.com/linnoff88-dev/saudeviral">linnoff88-dev/saudeviral</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai">ARCKHÉ.AI</a></p>
   </div>
 </footer>
 

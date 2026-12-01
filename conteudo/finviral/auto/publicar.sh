@@ -25,7 +25,7 @@ TIT=$(head -1 "$E/legenda.txt" | cut -c1-90)
 [ "$W" -lt 1000 ] && TIT="$TIT #Shorts"
 URL=""
 if [ "${SEM_YT:-}" != 1 ]; then
-  CTX="finviral (Radar Viral): resumo do que os maiores influenciadores de finanças do Brasil (ranking Anbima FInfluence) disseram, com a fonte de cada número na tela e a Arckhé Maldaner comentando. Não é recomendação de investimento. Curso gratuito de gestão de agentes de IA em https://linnoff88-dev.github.io/arckhe-ai. Não cite outros canais na descrição além dos influenciadores do vídeo."
+  CTX="finviral (Radar Viral): resumo do que os maiores influenciadores de finanças do Brasil (ranking Anbima FInfluence) disseram, com a fonte de cada número na tela e a Arckhé Maldaner comentando. Não é recomendação de investimento. Curso gratuito de gestão de agentes de IA em https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai. Não cite outros canais na descrição além dos influenciadores do vídeo."
   timeout 2400 "$HOME/projetos/yt-pubx/yt-pubx" publicar "$V" --canal lives2 --title "$TIT" --contexto "$CTX" \
       --contexto-arquivo "$E/legenda.txt" > "$PL" 2>&1
   URL=$(grep -o 'https://www.youtube.com/watch?v=[A-Za-z0-9_-]*\|https://youtu.be/[A-Za-z0-9_-]*' "$PL" | tail -1)
@@ -51,7 +51,7 @@ echo "$ST"
 # já publicado no YouTube. Horário: finviral 07:00, saudeviral 05:00, advviral 08:00 (ou assim que pronto).
 # Pedidos da Arckhé em 22 e 24/10/2026. Falha aqui não derruba a rodada (o script avisa no bot).
 MP="$HOME/projetos/metricool-pub2/publicar_reel.sh"
-# Desligado em 10/11/2026: o Radar Viral agenda na marca Radar do metritds (IG+TikTok linnoff88-dev.github.io/arckhe-ai24). METRICOOL_PUB2=1 religa o @arckhefuturos.
+# Desligado em 10/11/2026: o Radar Viral agenda na marca Radar do metritds (IG+TikTok https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai24). METRICOOL_PUB2=1 religa o @arckhefuturos.
 if [ -n "$URL" ] && [ -n "${METRICOOL_PUB2:-}" ] && [ "$W" -lt "$(ffprobe -v error -select_streams v:0 -show_entries stream=height -of csv=p=0 "$V")" ] && [ -x "$MP" ]; then
   SEM_BOT="${SEM_BOT:-}" timeout 900 bash "$MP" finviral "$V" "$E" "$URL" || echo "metricool: não agendou (ver ~/projetos/metricool-pub2/estado/finviral/)"
 fi

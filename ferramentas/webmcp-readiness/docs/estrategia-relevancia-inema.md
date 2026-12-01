@@ -77,7 +77,7 @@ Guia para aprender agentes de IA em português
 
 ## Prioridade 3 — conteúdo exclusivo
 
-Publicar informação que somente o Arckhé pode produzir:
+Publicar informação que somente o ARCKHÉ pode produzir:
 
 - casos reais de implementação;
 - erros e decisões técnicas;
@@ -103,7 +103,7 @@ Implementamos WebMCP no ARCKHÉ.club: arquitetura, falhas e resultados.
 ## Prioridade 4 — identidade consistente
 
 - escolher a denominação principal da marca;
-- confirmar o LinkedIn oficial de Arckhé Maldaner;
+- confirmar o LinkedIn oficial de ARCKHÉ Maldaner;
 - remover textos públicos marcados como pendentes;
 - manter uma descrição institucional única;
 - explicar claramente ARCKHÉ.club, ARCKHÉ.pro e ARCKHÉ.AI;

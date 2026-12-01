@@ -15,7 +15,7 @@ Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-ai
 ## Use
 
 ```bash
-git clone https://github.com/inematds/radar-pautas ~/projetos/radar-pautas
+git clone https://github.com/linnoff88-dev/radar-pautas ~/projetos/radar-pautas
 cd ~/projetos/radar-pautas
 python3 radar.py --dry          # olhar as 6 pautas sem gravar
 python3 radar.py --angulos      # gravar + manchete/gancho/formato em PT (Claude Code)
@@ -33,7 +33,7 @@ Open `~/projetos/output/radar-pautas/<data>/radar.html` in your browser.
 
 ## The process, from start to finish
 
-🧠 session with Arckhé · ⚙️ script/timer · 🤖 `claude -p` (subscription)
+🧠 session with ARCKHÉ · ⚙️ script/timer · 🤖 `claude -p` (subscription)
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Open `~/projetos/output/radar-pautas/<data>/radar.html` in your browser.
 | 2 | Groups and scores | the same story across multiple sites becomes one topic; score based on sources, recency, and official source | ⚙️ |
 | 3 | Checks | opens each topic link (only 200 responses are included) and searches for similar content in `PRODUCOES-VIDEO.md` | ⚙️ |
 | 4 | Angle | `--angulos`: headline in Portuguese, hook, format (r7ex/explicavideo/carrossel), and keyword | 🤖 |
-| 5 | Selection | Arckhé chooses which topics become videos or carousels | 🧠 |
+| 5 | Selection | ARCKHÉ chooses which topics become videos or carousels | 🧠 |
 | 6 | Daily run (optional) | `systemd/radar-pautas.timer` at 07:30 — **disabled by default**; enable only with approval | ⚙️ |
 
 ## Sources

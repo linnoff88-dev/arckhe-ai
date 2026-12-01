@@ -36,7 +36,7 @@ Local de trabalho:
 Repositório:
 
 ```text
-git@github.com:inematds/webmcp-readiness.git
+git@github.com:linnoff88-dev/webmcp-readiness.git
 ```
 
 Produção:

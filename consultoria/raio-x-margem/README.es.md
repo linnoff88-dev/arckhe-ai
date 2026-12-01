@@ -86,4 +86,4 @@ Nada sale del navegador. Los números del cliente quedan en el borrador local y 
 
 ---
 
-Proyecto abierto de [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai) · licencia [MIT](LICENSE) · versión 0.8.1
+Proyecto abierto de [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai) · licencia [MIT](LICENSE) · versión 0.8.1

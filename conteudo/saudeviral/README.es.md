@@ -6,7 +6,7 @@
 
 ## Qué es
 
-saudeviral es un sistema que hace, solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de salud de Brasil: los médicos, nutricionistas y psicólogos con mayor audiencia. Mira los videos de YouTube mediante transcripción, separa los hechos, los números y las polémicas, y arma un video con números grandes animados, la fuente de cada dato en pantalla y Arckhé comentando (avatar). Todo se relata y se atribuye, y lo que no tiene consenso en la medicina sale con el sello "SIN CONSENSO". No sustituye una consulta médica. Corre en una computadora con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [finviral](https://github.com/inematds/finviral) (el mismo motor, otro tema).
+saudeviral es un sistema que hace, solo, videos cortos (9:16) sobre lo que dijeron en sus videos los mayores influencers de salud de Brasil: los médicos, nutricionistas y psicólogos con mayor audiencia. Mira los videos de YouTube mediante transcripción, separa los hechos, los números y las polémicas, y arma un video con números grandes animados, la fuente de cada dato en pantalla y ARCKHÉ comentando (avatar). Todo se relata y se atribuye, y lo que no tiene consenso en la medicina sale con el sello "SIN CONSENSO". No sustituye una consulta médica. Corre en una computadora con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [finviral](https://github.com/linnoff88-dev/finviral) (el mismo motor, otro tema).
 
 ## 📖 Guía de uso
 
@@ -20,7 +20,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
    - `roteiro.json`: falas y visuales;
    - `legenda.txt`: el texto para aprobación.
 3. **Verificación (`auto/checar.py`):** verifica que cada fragmento de `base.md` esté realmente en la transcripción, que los números hablados estén escritos con letras, que las imágenes existan, que haya CTA y que aparezca "Não substitui consulta médica" (no sustituye una consulta médica). Si reprueba, el guion vuelve una vez para corrección. Si reprueba de nuevo, el video no se hace.
-4. **Avatar:** HeyGen genera el avatar de Arckhé por el estudio (suscripción, sin API de generación). Si falla, sale la versión con la foto y la voz de Arckhé (Chatterbox).
+4. **Avatar:** HeyGen genera el avatar de ARCKHÉ por el estudio (suscripción, sin API de generación). Si falla, sale la versión con la foto y la voz de ARCKHÉ (Chatterbox).
 5. **Video:** `motor/palco.html` se renderiza cuadro a cuadro con Playwright, con contadores, sellos, subtítulos palabra por palabra y la fuente en cada escena. El avatar queda en la esquina.
 6. **Publicación:** el video se publica en el canal **Radar Viral (lives24)** de YouTube con `yt-pubx` (`auto/publicar.sh`) y siempre va al bot v3 en Telegram con el enlace. Si el avatar falló, la versión con foto solo va al bot.
 7. **Sábado y domingo — el largo 16:9:** después del corto sale "La semana explicada" (5 a 7 min, un capítulo por influencer), con las escenas animadas de explicavideo v2 (`motor/longo.html`, `auto/roteiro-longo.md`, `auto/checar.py --longo`, `auto/longo.sh`).
@@ -53,7 +53,7 @@ echo "2026-10-17 diario" >> auto/pular.txt     # saltar una ronda
 
 La lista está en `canais.json`, con `"ativo": false` para pausar. La base es la investigación del 10/10/2026 (`pesquisa/influenciadores.md`): Drauzio Varella, Dayan Siebra, Fernando Lemos, Ana Beatriz Barbosa (PodPeople), Patricia Leite, Paulo Muzy, Rossandro Klinjey, Marcio Atalla, Ana Escobar, Lair Ribeiro, Instituto Dr. Barakat, Christian Aguiar y Victor Sorrentino; el 13/10/2026 entraron Juliano Teles, Moacir Rosa, Leiliane Rocha, Daniel Cady y Thiago Castro. La recolección lee solo YouTube; quienes son fuertes solo en Instagram están en la investigación.
 
-Si se destaca otro profesional de salud consolidado, con registro y confiable, el sistema sugiere incluirlo en el mensaje del bot. Un nombre emergente nunca entra, y la inclusión solo ocurre con el ok de Arckhé.
+Si se destaca otro profesional de salud consolidado, con registro y confiable, el sistema sugiere incluirlo en el mensaje del bot. Un nombre emergente nunca entra, y la inclusión solo ocurre con el ok de ARCKHÉ.
 
 ## Reglas de cada video
 
@@ -63,7 +63,7 @@ Si se destaca otro profesional de salud consolidado, con registro y confiable, e
 - Un tratamiento sin consenso científico lleva el sello "SIN CONSENSO" o queda fuera.
 - Política: atribuida, sin tomar partido.
 - "No sustituye una consulta médica" en todo video.
-- Habla en el tono de Arckhé ("você", "usted"), con números y años escritos con letras. Cierre: gancho de comentario y CTA de gestión de agentes de IA en linnoff88-dev.github.io/arckhe-ai.
+- Habla en el tono de ARCKHÉ ("você", "usted"), con números y años escritos con letras. Cierre: gancho de comentario y CTA de gestión de agentes de IA en https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 
 ## Requisitos
 

@@ -2,7 +2,7 @@
 """Link etiquetado: cada reel, a bio e cada resposta ganham um link próprio, para saber de onde veio a pessoa.
 
 Uso:  python3 agentes/link.py <url> --conta <nome> --onde reel|bio|dm|anuncio [--reel <slug>]
-Ex.:  python3 agentes/link.py https://linnoff88-dev.github.io/arckhe-ai --conta curiosidade --onde reel --reel geladeira
+Ex.:  python3 agentes/link.py https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai --conta curiosidade --onde reel --reel geladeira
       → https://linnoff88-dev.github.io/arckhe-ai/?utm_source=instagram&utm_medium=reel&utm_campaign=curiosidade&utm_content=geladeira
 """
 import argparse

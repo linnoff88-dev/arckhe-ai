@@ -54,20 +54,20 @@ Os números são dele, de uma semana, e não são promessa de renda.
 
 **Fase 1 — kit/skill (local, sem custo)**
 - Skill nossa: idea → `fatos.md` (fonte por dado) → 4 ganchos → `gancho-check.py` (os 5 testes automatizáveis:
-  começa com data/lugar/"segundo", tom de notícia, "eu/meu canal") → storyboard HTML → voz local da Arckhé → cenas
+  começa com data/lugar/"segundo", tom de notícia, "eu/meu canal") → storyboard HTML → voz local da ARCKHÉ → cenas
   (motor do reel-ciencia-3d) → revisão por quadros → entrega com legenda do post.
 - PT de origem; guia PT/EN/ES em `guia/` (projetos-landing-guia); README com "O processo, do início ao fim".
 - 3 demos de objeto de casa (ex.: geladeira, chuveiro, celular) → lives3 + metritds.
 
-**Fase 2 — experimento de conta (decisão da Arckhé)**
+**Fase 2 — experimento de conta (decisão da ARCKHÉ)**
 - Uma conta nova (IG + TikTok) só de curiosidades, ou usar uma marca já existente no metritds.
 - Planilha de medição diária: views, seguidores, salvamentos, envios; comparar post manual × agendado.
 
 **Fase 3 — os dois agentes (kit `conta-viral-agentes`)**
-- **Curio:** responde "como faz?" levando ao guia/linnoff88-dev.github.io/arckhe-ai, resumo 4×/dia no v3, repassa queixas.
+- **Curio:** responde "como faz?" levando ao guia/https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai, resumo 4×/dia no v3, repassa queixas.
 - **Clic:** só lê métricas e **propõe** (cortar, subir, trocar), com as 4 regras escritas no código
-  (sem OK não gasta, teto diário, só sobe com ROAS ≥ 1,5, corta rápido). Sem API de anúncios até a Arckhé autorizar.
-- Funil Arckhé: o conteúdo é grátis → o "produto" é a entrada no linnoff88-dev.github.io/arckhe-ai / Telegram (link etiquetado por reel,
+  (sem OK não gasta, teto diário, só sobe com ROAS ≥ 1,5, corta rápido). Sem API de anúncios até a ARCKHÉ autorizar.
+- Funil ARCKHÉ: o conteúdo é grátis → o "produto" é a entrada no https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai / Telegram (link etiquetado por reel,
   para saber qual vídeo trouxe a pessoa).
 
 **Fase 4 — conteúdo sobre o caso**

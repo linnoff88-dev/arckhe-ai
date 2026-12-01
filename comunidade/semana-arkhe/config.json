@@ -1,7 +1,7 @@
 {
   "_leia": "Vem configurado para o ARCKHÉ. Para a sua comunidade, troque comunidade, link, plantao e o caminho das fontes.",
   "comunidade": "ARCKHÉ.AI",
-  "link": "https://linnoff88-dev.github.io/arckhe-ai",
+  "link": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai",
   "titulo_post": "A SEMANA SEM SOBRECARGA",
   "titulo_pagina": "A semana sem sobrecarga",
   "janela_dias": 7,
@@ -14,13 +14,13 @@
   "saida": "saida",
   "plantao": {
     "texto": "Poste a dúvida no grupo do assunto no Telegram (VIP/PRO) com 3 coisas: o print do erro, o comando que você rodou e o que esperava ver. Quem já passou por isso responde.",
-    "link": "https://linnoff88-dev.github.io/arckhe-ai"
+    "link": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai"
   },
   "ajudantes_vazio": "Ranking desta semana ainda vazio: o moderador anota em ajudantes.md quem respondeu dúvidas no grupo.",
   "fontes": [
     {
       "tipo": "tabela_md",
-      "nome": "Produções de vídeo do Arckhé",
+      "nome": "Produções de vídeo do ARCKHÉ",
       "caminho": "~/projetos/wifi/PRODUCOES-VIDEO.md",
       "coluna_titulo": "Tema",
       "coluna_data": "Dono",
@@ -34,7 +34,7 @@
       "ativo": false,
       "repos": ["~/projetos/semana-arckhe"],
       "ignorar_prefixos": ["handoff:", "wip", "merge"],
-      "link_repo": {"semana-arckhe": "https://github.com/inematds/semana-arckhe"}
+      "link_repo": {"semana-arckhe": "https://github.com/linnoff88-dev/semana-arckhe"}
     },
     {
       "tipo": "feed",

@@ -1,12 +1,12 @@
 A SEMANA SEM SOBRECARGA · ARCKHÉ.AI
 De 01/11 a 08/11/2026
-Saíram 26 publicações no Arckhé nesta semana. Você não precisa de todas. Precisa de uma.
+Saíram 26 publicações no ARCKHÉ nesta semana. Você não precisa de todas. Precisa de uma.
 
 1) A ÚNICA COISA DESTA SEMANA
 Responda as 6 perguntas da Escada do Negócio com IA e escolha UM negócio para começar
 Por quê: Entre 13 negócios com IA, quem tenta todos não termina nenhum; o teste aponta o degrau que combina com o que você já sabe fazer.
 Pronto quando: Você termina com um negócio escolhido e a oferta pronta dele na tela: a frase para vender, o primeiro cliente para procurar e o próximo degrau.
-Comece aqui: https://https://github.com/inematds/negocios-com-ia/guia/escada/
+Comece aqui: https://https://github.com/linnoff88-dev/negocios-com-ia/guia/escada/
 
 2) SEU CASO → SEU CAMINHO
 • Usa ChatGPT no dia a dia → Todas as ferramentas do ChatGPT https://www.youtube.com/watch?v=jJfbTchWmT4
@@ -16,13 +16,13 @@ Comece aqui: https://https://github.com/inematds/negocios-com-ia/guia/escada/
 • Tem um produto pronto para divulgar → Lance sua Startup em 50+ sites https://www.youtube.com/watch?v=Zk3NfXRPrgM
 
 3) VITÓRIAS DA COMUNIDADE
-• Arckhé (exemplo) — publicou o atende-leads rodando de verdade: lead do WhatsApp passado ao colaborador livre pelo Telegram https://www.youtube.com/watch?v=bMwjDNLEeEA
-• Arckhé (exemplo) — publicou o kit Lance sua Startup: um agente preenche os formulários de 50+ sites de lançamento https://www.youtube.com/watch?v=Zk3NfXRPrgM
-• Arckhé (exemplo) — publicou a Escada do Negócio com IA: 13 negócios com nota e o teste para achar o seu degrau https://https://github.com/inematds/negocios-com-ia/guia/escada/
+• ARCKHÉ (exemplo) — publicou o atende-leads rodando de verdade: lead do WhatsApp passado ao colaborador livre pelo Telegram https://www.youtube.com/watch?v=bMwjDNLEeEA
+• ARCKHÉ (exemplo) — publicou o kit Lance sua Startup: um agente preenche os formulários de 50+ sites de lançamento https://www.youtube.com/watch?v=Zk3NfXRPrgM
+• ARCKHÉ (exemplo) — publicou a Escada do Negócio com IA: 13 negócios com nota e o teste para achar o seu degrau https://https://github.com/linnoff88-dev/negocios-com-ia/guia/escada/
 
 4) O QUE CHEGOU (26 na semana)
 • 07/11 Árvore genealógica com IA https://www.youtube.com/watch?v=v5cNF_fnABk
-• 07/11 claude-diretor — mascote Arckhé animado https://www.youtube.com/watch?v=dc1A1sZbREc
+• 07/11 claude-diretor — mascote ARCKHÉ animado https://www.youtube.com/watch?v=dc1A1sZbREc
 • 07/11 claude-diretor — explicativo estilo quadro-negro https://www.youtube.com/watch?v=BZmecf8VxWI
 • 07/11 claude-diretor — aula com b-roll automático https://www.youtube.com/watch?v=_jJ_7P8EBVk
 • 07/11 OpenAI Astra abre a caixa-preta da IA https://www.youtube.com/watch?v=l4FsxNn-lxA
@@ -42,9 +42,9 @@ Comece aqui: https://https://github.com/inematds/negocios-com-ia/guia/escada/
 
 6) TRAVOU?
 Poste a dúvida no grupo do assunto no Telegram (VIP/PRO) com 3 coisas: o print do erro, o comando que você rodou e o que esperava ver. Quem já passou por isso responde.
-https://linnoff88-dev.github.io/arckhe-ai
+https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai
 
 7) QUEM MAIS AJUDOU
 Ranking desta semana ainda vazio: o moderador anota em ajudantes.md quem respondeu dúvidas no grupo.
 
-ARCKHÉ.AI · https://linnoff88-dev.github.io/arckhe-ai
+ARCKHÉ.AI · https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai

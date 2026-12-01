@@ -1,8 +1,8 @@
 # Auditoria externa — WebMCP Readiness, prompt de correção e relevância do ARCKHÉ.club
 
 > Auditoria independente feita em 2 de setembro de 2026 sobre os nove documentos
-> de `docs/`, o código do scanner, o site publicado em `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` e o
-> portal `www.linnoff88-dev.github.io/arckhe-ai`.
+> de `docs/`, o código do scanner, o site publicado em `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` e o
+> portal `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`.
 > Cada achado está marcado como **reproduzido** (executei e vi o resultado),
 > **observado** (vi em uma resposta HTTP, página ou busca) ou **inferido**
 > (conclusão a partir do código, sem execução).
@@ -12,7 +12,7 @@
 Três conclusões mandam em tudo o que segue.
 
 1. **O scanner emite alertas falsos por causa do ambiente, não do site.**
-   O mesmo `www.linnoff88-dev.github.io/arckhe-ai` recebe achados diferentes conforme o Chromium usado.
+   O mesmo `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai` recebe achados diferentes conforme o Chromium usado.
    Localmente, com `document.modelContext` ativo, o `getTools()` devolve o
    `inputSchema` como string JSON e o scanner conclui "0 de 8 ferramentas com
    schema de objeto". O relatório não registra versão do scanner, do navegador
@@ -21,9 +21,9 @@ Três conclusões mandam em tudo o que segue.
    (máximo 96), adicionar `FAQPage` sobe a nota AEO apesar da regra "não pontue
    schema", e um site sem WebMCP fica preso perto de 83 na nota geral mesmo com
    SEO, GEO e AEO perfeitos.
-3. **A autoridade do Arckhé está dividida e a substância mora fora do portal.**
-   A busca "curso WebMCP em português" devolve `https://github.com/inematds`, não
-   `linnoff88-dev.github.io/arckhe-ai`. As páginas de curso do portal têm 165 a 245 palavras, FAQ
+3. **A autoridade do ARCKHÉ está dividida e a substância mora fora do portal.**
+   A busca "curso WebMCP em português" devolve `https://github.com/linnoff88-dev`, não
+   `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`. As páginas de curso do portal têm 165 a 245 palavras, FAQ
    gerada por template e o texto "Nível catalogado: Não informado na fonte".
 
 Há também um problema operacional imediato: em 2 de setembro, um único `POST`
@@ -39,7 +39,7 @@ O incidente descrito em `diagnostico-estabilidade-vercel.md` continua ativo.
 | Testes automatizados | 17 testes, todos passando (`npm test`) |
 | Chromium local | 151.0.7922.108 (snap), `document.modelContext` disponível sem flag |
 | Chromium em produção | `@sparticuz/chromium` 149 sem flag; caminho estático |
-| URLs escaneadas localmente | home, `/cursos/`, `/conhecimento/o-que-e-webmcp/`, curso 246 e `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` |
+| URLs escaneadas localmente | home, `/cursos/`, `/conhecimento/o-que-e-webmcp/`, curso 246 e `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` |
 | Produção | um `POST /api/readiness` com a home do ARCKHÉ.club |
 | Buscas externas | quatro consultas web para presença de marca, categoria e concorrentes |
 
@@ -50,11 +50,11 @@ evidência.
 
 | URL | Geral | WebMCP | SEO | GEO | AEO | Palavras | Tools |
 |---|---|---|---|---|---|---|---|
-| `www.linnoff88-dev.github.io/arckhe-ai/` | 91 | 89 | 100 | 96 | 77 | 925 | 9 |
-| `www.linnoff88-dev.github.io/arckhe-ai/cursos/` | 86 | 89 | 94 | 80 | 77 | 10.805 | 8 |
+| `https://linnoff88-dev.github.io/arckhe-ai/` | 91 | 89 | 100 | 96 | 77 | 925 | 9 |
+| `https://linnoff88-dev.github.io/arckhe-ai/cursos/` | 86 | 89 | 94 | 80 | 77 | 10.805 | 8 |
 | `/conhecimento/o-que-e-webmcp/` | 89 | 89 | 94 | 88 | 82 | 234 | 8 |
 | `/cursos/246-formacao-webmcp-…/` | 84 | 89 | 94 | 80 | 63 | 165 | 8 |
-| `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/` | 73 | 73 | 71 | 72 | 77 | 272 | 1 |
+| `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/` | 73 | 73 | 71 | 72 | 77 | 272 | 1 |
 
 ---
 
@@ -102,7 +102,7 @@ O código em `lib/site-files.mjs:60` também não segue `<sitemapindex>`.
 
 | Regra | Regex | Efeito observado |
 |---|---|---|
-| `hasVisibleAuthor` | inclui `\bpor\b` | "Relatório gerado por robôs" conta como autoria. O próprio `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` recebeu "Autoria: identificada" sem ter autor. |
+| `hasVisibleAuthor` | inclui `\bpor\b` | "Relatório gerado por robôs" conta como autoria. O próprio `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` recebeu "Autoria: identificada" sem ter autor. |
 | `hasFallbackLanguage` | inclui `fallback` | A home do portal passou em "fallback visível" porque a palavra aparece em um texto explicativo, não em um caminho manual. |
 | `definitions` | `\b(é\|…)\b` sem flag `u` | `\b` não funciona ao redor de `é`. "WebMCP é uma proposta" devolve `false`. A página de conhecimento reportou 0 definições. |
 | `hasDate` | `atualizado\|publicado` no corpo | Qualquer menção à palavra vale como data. |
@@ -191,7 +191,7 @@ já propõe:
 
 ## 1.3 O scanner reprovado por si mesmo (reproduzido)
 
-`linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` pontua 73 no próprio scanner. Faltam canonical, `robots.txt`,
+`https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` pontua 73 no próprio scanner. Faltam canonical, `robots.txt`,
 `sitemap.xml`, JSON-LD, Open Graph completo, `Origin-Agent-Cluster` e
 `Permissions-Policy: tools=(self)`. Os cabeçalhos observados em produção são
 apenas `camera=(), microphone=(), geolocation=()`. É a primeira coisa que um
@@ -211,7 +211,7 @@ visitante cético vai testar. Correção de uma hora em `vercel.json` e `index.h
 Contexto de plataforma: o origin trial do WebMCP vai do Chrome 149 ao 156 e a
 API migrou de `navigator` para `document`, com deprecação de
 `navigator.modelContext` no Chrome 150. Fontes:
-https://developer.chrome.com/docs/ai/webmcp e
+https://developer.chrome.com/docs/arckhe-ai/webmcp e
 https://ppc.land/chrome-149-origin-trial-puts-webmcp-in-developers-hands-at-last/.
 
 O diferencial defensável do WebMCP Readiness não é a nota, que todos têm. É a
@@ -251,7 +251,7 @@ proibição de inventar token de origin trial e a regra "a meta não é a nota".
 | Sem ordem por lacuna medida | As 12 etapas são executadas sempre, na mesma ordem | Sites com SEO pronto gastam o mesmo esforço que sites sem nada |
 | Sem critério de verificação por achado | "Compare as pontuações antes e depois" | O agente não sabe qual evidência precisa aparecer para cada correção |
 | Conflito com regra do usuário | "Aguarde o deploy aparecer no domínio" e "Confirme que a versão publicada contém as alterações" | Contradiz a regra global de nunca consultar ou esperar o Vercel |
-| Autor fixo | `inematds <inematds@gmail.com>` | A regra correta é: autor segue a conta de destino, com `inematds` como padrão |
+| Autor fixo | `linnoff88-dev <linnoff88-dev@gmail.com>` | A regra correta é: autor segue a conta de destino, com `linnoff88-dev` como padrão |
 | Sem versão | Os dois arquivos não têm número nem changelog | PT e EN já divergem (o EN tem 13 etapas e "Local scanner") |
 | Falta o ponto cego de JS | Nenhuma etapa manda comparar HTML bruto com renderizado | O agente pode "corrigir" algo invisível para crawlers de IA |
 
@@ -320,20 +320,20 @@ O que está bom, observado em 2 de setembro de 2026:
   `BreadcrumbList` e `FAQPage`, com `sameAs` e fundador.
 - Oito tools WebMCP somente leitura, com schemas fechados, ligadas a APIs
   públicas reais (`/api/courses/`, `/api/knowledge/`, `/api/updates/`).
-- A busca de marca ("ARCKHÉ.club cursos inteligência artificial Arckhé Maldaner")
+- A busca de marca ("ARCKHÉ.club cursos inteligência artificial ARCKHÉ Maldaner")
   devolve o portal, o LinkedIn, o Sisnema e vídeos do YouTube.
 
 O que está limitando:
 
 | Achado | Evidência (observado) | Por que pesa |
 |---|---|---|
-| A substância mora no github.io | "curso WebMCP em português" devolveu `https://github.com/inematds/webmcp-1-formacao/`, não `linnoff88-dev.github.io/arckhe-ai` | O domínio que acumula autoridade e citações não é o do portal |
+| A substância mora no github.io | "curso WebMCP em português" devolveu `https://github.com/linnoff88-dev/webmcp-1-formacao/`, não `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai` | O domínio que acumula autoridade e citações não é o do portal |
 | Páginas de curso rasas | Curso 246: 165 palavras no scan, "Nível catalogado: Não informado na fonte", "carga horária, pré-requisitos e módulos devem ser confirmados na aplicação oficial" | Padrão observado em uma página e inferido para as outras 251 do sitemap de cursos, por ser template |
 | FAQ por template | "O que é o curso X?" respondido com a própria meta description, na página observada | Google restringiu rich results de FAQ em 2023 (conhecimento geral, não verificado aqui); repetir a descrição sinaliza conteúdo automatizado |
-| Home com H1 fraco | `ARCKHÉ.AI Portal Arckhé`, três H2 | A página mais forte do domínio não declara o que é |
+| Home com H1 fraco | `ARCKHÉ.AI Portal ARCKHÉ`, três H2 | A página mais forte do domínio não declara o que é |
 | Sitemap principal sem `lastmod` | 64 URLs, zero `lastmod`; o de cursos tem 211 | Crawlers de IA priorizam frescor declarado |
-| Marca dividida | `linnoff88-dev.github.io/arckhe-ai`, `linnoff88-dev.github.io/arckhe-ai`, `linnoff88-dev.github.io/arckhe-ai/#comunidade`, `linnoff88-dev.github.io/arckhe-ai/#eventos`, `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness`, `https://github.com/inematds` | Cada superfície dilui entidade e links |
-| Colisão de entidade | "Arckhé" é também o órgão ambiental da Bahia | A IA precisa de co-ocorrência forte com "ARCKHÉ.club" e "Arckhé Maldaner" |
+| Marca dividida | `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`, `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`, `https://linnoff88-dev.github.io/arckhe-ai/#comunidade`, `https://linnoff88-dev.github.io/arckhe-ai/#eventos`, `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness`, `https://github.com/linnoff88-dev` | Cada superfície dilui entidade e links |
+| Colisão de entidade | "ARCKHÉ" é também o órgão ambiental da Bahia | A IA precisa de co-ocorrência forte com "ARCKHÉ.club" e "ARCKHÉ Maldaner" |
 
 ## 3.2 Plano por ordem de impacto
 
@@ -347,7 +347,7 @@ O que está limitando:
   a aplicação no GitHub Pages aponta de volta com `rel="canonical"` ou, no
   mínimo, com link textual na primeira dobra.
 - Publicar as aplicações de curso em um subdomínio próprio, por exemplo
-  `cursos.linnoff88-dev.github.io/arckhe-ai`, usando domínio personalizado do GitHub Pages. Mantém o
+  `cursos.https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`, usando domínio personalizado do GitHub Pages. Mantém o
   fluxo de deploy atual e consolida a autoridade sob a marca.
 
 ### Prioridade 2 — limpar o que sinaliza automação
@@ -367,13 +367,13 @@ O que está limitando:
   Bing (conhecimento geral, não verificado nesta auditoria). Sem isso, a
   otimização para OAI-SearchBot fica pela metade.
 - Google Search Console com o relatório de recursos generativos.
-- Descrições de vídeos no YouTube e READMEs dos repositórios `inematds/*`
+- Descrições de vídeos no YouTube e READMEs dos repositórios `linnoff88-dev/*`
   apontando para a URL canônica do portal, com uma frase descritiva, não só
   o link.
 - Transcrições dos vídeos publicadas como texto no portal.
 - Resumos públicos do que acontece na comunidade Skool, que hoje é invisível.
 
-### Prioridade 4 — conteúdo que só o Arckhé pode publicar
+### Prioridade 4 — conteúdo que só o ARCKHÉ pode publicar
 
 - O estudo "Analisamos N sites brasileiros: quantos estão prontos para
   agentes?" já tem matéria-prima na tabela `scan_results`. Precisa do
@@ -393,12 +393,12 @@ como linha de base informal:
 
 | Prompt | Resultado observado em 2026-09-02 |
 |---|---|
-| Marca: "ARCKHÉ.club cursos inteligência artificial Arckhé Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
-| Categoria: "curso WebMCP em português formação" | Presente via `https://github.com/inematds` e `linnoff88-dev.github.io/arckhe-ai/#eventos`; `linnoff88-dev.github.io/arckhe-ai` ausente |
-| Produto: "WebMCP Readiness scanner" | `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` presente, entre seis concorrentes |
-| Tecnologia: "WebMCP Chrome origin trial" | Nenhuma superfície Arckhé; só Chrome, ppc.land, blogs internacionais |
+| Marca: "ARCKHÉ.club cursos inteligência artificial ARCKHÉ Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
+| Categoria: "curso WebMCP em português formação" | Presente via `https://github.com/linnoff88-dev` e `https://linnoff88-dev.github.io/arckhe-ai/#eventos`; `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai` ausente |
+| Produto: "WebMCP Readiness scanner" | `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` presente, entre seis concorrentes |
+| Tecnologia: "WebMCP Chrome origin trial" | Nenhuma superfície ARCKHÉ; só Chrome, ppc.land, blogs internacionais |
 
-O objetivo de seis meses é a categoria e a tecnologia devolverem `linnoff88-dev.github.io/arckhe-ai`.
+O objetivo de seis meses é a categoria e a tecnologia devolverem `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`.
 
 ## 3.3 Papel do WebMCP nessa estratégia
 
@@ -417,7 +417,7 @@ setembro, virar a prova de que a formação entrega o que ensina.
 | P0 | Devolver 503 em saturação, retry único e limite de concorrência (D8) | 1 | horas |
 | P0 | Corrigir `inputSchema` string e feature detection (D1, D2) | 1 | 1 hora |
 | P0 | Registrar versão do scanner, do navegador e caminho de descoberta (D7) | 1 | 1 hora |
-| P0 | `linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` passar no próprio scanner (1.3) | 1 | 1 hora |
+| P0 | `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` passar no próprio scanner (1.3) | 1 | 1 hora |
 | P1 | Ler todos os sitemaps e índices; alertar `lastmod` baixo (D3) | 1 | horas |
 | P1 | Corrigir regex Unicode, `por`, `fallback`; deduplicar tools (D4, D5) | 1 | horas |
 | P1 | Fechar IPv4 mapeado em IPv6 e CGNAT (D6) | 1 | 1 hora |
@@ -427,7 +427,7 @@ setembro, virar a prova de que a formação entrega o que ensina.
 | P1 | Páginas de curso completas e FAQ por template removida (3.2 P1, P2) | 3 | semanas |
 | P2 | HTML bruto vs renderizado como achado (1.2) | 1 | dias |
 | P2 | `findings` em JSONB com versão (1.5) | 1 | horas |
-| P2 | `cursos.linnoff88-dev.github.io/arckhe-ai` para o GitHub Pages; Bing e IndexNow (3.2 P1, P3) | 3 | dias |
+| P2 | `cursos.https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai` para o GitHub Pages; Bing e IndexNow (3.2 P1, P3) | 3 | dias |
 | P2 | Fase 2A de monitoramento com 20 prompts (3.2 P5) | 3 | semanas |
 | P3 | Estudo com dados agregados e relato técnico do WebMCP no portal (3.2 P4) | 3 | semanas |
 

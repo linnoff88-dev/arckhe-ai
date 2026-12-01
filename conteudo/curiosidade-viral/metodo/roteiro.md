@@ -29,8 +29,8 @@ Curiosidade: ~30 s. Produto ou serviço: 20–35 s. Não estique para caber no t
 
 ## Fecho
 
-O fecho é sempre o mesmo da conta (fica em `preferencias.md`). No Arckhé:
-"Manda para quem sempre te pergunta isso." ou "Tem mais no linnoff88-dev.github.io/arckhe-ai."
+O fecho é sempre o mesmo da conta (fica em `preferencias.md`). No ARCKHÉ:
+"Manda para quem sempre te pergunta isso." ou "Tem mais no https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai."
 
 ## roteiro.json
 

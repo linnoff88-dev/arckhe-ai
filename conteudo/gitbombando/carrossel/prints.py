@@ -178,18 +178,18 @@ def main(a):
         res[it["nome"]] = print_de(it, pasta)
     (cd / "prints.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     faltam = [n for n, r in res.items() if r.get("fonte") is None]
-    for it in dados["itens"]:  # 1 repo sem imagem não trava o carrossel: cartão Arckhé no lugar (08/11/2026)
+    for it in dados["itens"]:  # 1 repo sem imagem não trava o carrossel: cartão ARCKHÉ no lugar (08/11/2026)
         if it["nome"] in faltam:
             cartao(it["nome"], pasta / f"{it['pos']}.png")
             res[it["nome"]] = {"fonte": "cartao-arckhe"}
-            print(f"[prints] {it['nome']}: sem imagem, cartão Arckhé", flush=True)
+            print(f"[prints] {it['nome']}: sem imagem, cartão ARCKHÉ", flush=True)
     (cd / "prints.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
 
 
 def cartao(nome, saida):
-    """Cartão 1200x630 preto #0c0c10 com o nome do repo em amarelo #FACC15 (padrão Arckhé)."""
+    """Cartão 1200x630 preto #0a0a14 com o nome do repo em amarelo #FACC15 (padrão ARCKHÉ)."""
     from PIL import ImageDraw, ImageFont
-    im = Image.new("RGB", (1200, 630), "#0c0c10"); d = ImageDraw.Draw(im)
+    im = Image.new("RGB", (1200, 630), "#0a0a14"); d = ImageDraw.Draw(im)
     def fonte(t):
         for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "DejaVuSans-Bold.ttf"):
             try:

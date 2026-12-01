@@ -4,7 +4,7 @@
 
 [![Margin X-Ray](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/guia/en/)
 
-📖 **Guide:** [linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/guia/en/](https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/guia/en/)
+📖 **Guide:** [https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/guia/en/](https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/guia/en/)
 
 **Open kit to find where a small business is losing money, show it in dollars, fix it and prove what came back.**
 Sectors: restaurants, hotels, clinics, salons and any appointment-based service — with a global market pack in English (USD, US worked example).
@@ -89,4 +89,4 @@ Nothing leaves the browser. The client's numbers stay in the local draft and in 
 
 ---
 
-An open project by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai) · [MIT](LICENSE) license · version 0.8.1
+An open project by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai) · [MIT](LICENSE) license · version 0.8.1

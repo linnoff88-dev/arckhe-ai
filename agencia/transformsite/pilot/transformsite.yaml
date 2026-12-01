@@ -4,9 +4,9 @@ org: "ARCKHÉ.AI"
 language: pt-BR
 welcome: >-
   Olá! Sou o assistente do ARCKHÉ.AI 🤖 Respondo dúvidas sobre cursos, guias, eventos e a comunidade
-  com base no site linnoff88-dev.github.io/arckhe-ai (sempre com o link da fonte), e posso agendar uma conversa com a equipe.
+  com base no site https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai (sempre com o link da fonte), e posso agendar uma conversa com a equipe.
   Guardamos as conversas por 90 dias para melhorar o atendimento.
-fallback_contact: "inematds@gmail.com"
+fallback_contact: "linnoff88-dev@gmail.com"
 
 llm:
   # ollama (local, padrão) | openai_compat (vLLM/LM Studio) | claude_cli | codex_cli | fake
@@ -16,8 +16,8 @@ llm:
   embed_model: bge-m3
 
 kb:
-  urls: [https://www.linnoff88-dev.github.io/arckhe-ai/]
-  sitemaps: [https://www.linnoff88-dev.github.io/arckhe-ai/sitemap.xml, https://www.linnoff88-dev.github.io/arckhe-ai/courses-sitemap.xml]
+  urls: [https://linnoff88-dev.github.io/arckhe-ai/]
+  sitemaps: [https://linnoff88-dev.github.io/arckhe-ai/sitemap.xml, https://linnoff88-dev.github.io/arckhe-ai/courses-sitemap.xml]
   include: []           # regex de URLs a incluir
   exclude: ['/en/', '/es/', '\?']
   files: ['docs/**/*.md', 'docs/**/*.pdf']   # base de conhecimento local (opcional)
@@ -31,7 +31,7 @@ agenda:
 
 handoff:
   # para onde vão os pedidos de atendimento humano: panel | email:<endereço> | telegram:<chat_id>
-  targets: [panel, "email:inematds@gmail.com"]
+  targets: [panel, "email:linnoff88-dev@gmail.com"]
   hours: "seg–sex, 9h–18h"
 
 retention:
@@ -40,7 +40,7 @@ retention:
 
 privacy:
   controller: "ARCKHÉ.AI"
-  dpo_contact: "inematds@gmail.com"
+  dpo_contact: "linnoff88-dev@gmail.com"
 
 email:
   smtp_host: ""         # vazio = e-mails vão para data/outbox/*.eml (modo seguro)

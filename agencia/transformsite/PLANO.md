@@ -363,7 +363,7 @@ Estimativas relativas: **P** (dias) · **M** (1–2 semanas) · **G** (3+ semana
 | | |
 |---|---|
 | **Objetivo** | Terceiro consegue subir o seu em menos de 15 min |
-| **Entregáveis** | CLI completa `transformsite init/inventory/ingest/convert/validate/serve/eval/report/privacy`; `pipx install transformsite`; `docker-compose.yml` (app + Ollama + Postgres opcional); 3 templates (`empresa-servicos`, `escola`, `prefeitura`); docs + guia (`guia/index.html`, padrão Arckhé, PT/EN/ES); vLLM como opção para throughput; testes de carga básicos |
+| **Entregáveis** | CLI completa `transformsite init/inventory/ingest/convert/validate/serve/eval/report/privacy`; `pipx install transformsite`; `docker-compose.yml` (app + Ollama + Postgres opcional); 3 templates (`empresa-servicos`, `escola`, `prefeitura`); docs + guia (`guia/index.html`, padrão ARCKHÉ, PT/EN/ES); vLLM como opção para throughput; testes de carga básicos |
 | **Critério de pronto** | Máquina limpa: `pipx install transformsite && transformsite init demo && cd demo && transformsite ingest --url … && transformsite serve` funcionando seguindo só a doc, cronometrado ≤ 15 min; `pytest` verde; 50 conversas simultâneas no simulador sem erro |
 | **Riscos** | Dependência de GPU para LLM local (documentar fallback: modelo pequeno em CPU ou API com autorização) |
 | **Estimativa** | M |
@@ -445,7 +445,7 @@ Tudo sai de `transformsite report --since 7d` (CSV) e do painel (F5).
 - **Retenção e base legal:** 90 dias de transcrição e 12 meses de auditoria estão ok? Quem é o encarregado (LGPD) a citar no aviso?
 - **Autenticação nível 2/3:** OTP por e-mail basta, ou há sistema legado com login que precisa ser integrado já na Fase 2?
 - **Sistema legado:** há algum endpoint/API real para `legado.*`, ou o conversor deve começar só com `http.post_form` (POST no formulário antigo)?
-- **Repositório:** criar `inematds/transformsite` (default) ou outra conta? Licença aberta (MIT/Apache-2)?
+- **Repositório:** criar `linnoff88-dev/transformsite` (default) ou outra conta? Licença aberta (MIT/Apache-2)?
 
 ---
 
@@ -454,6 +454,6 @@ Tudo sai de `transformsite report --since 7d` (CSV) e do painel (F5).
 - O framework foi implementado em Python puro; a premissa de reaproveitar o gateway/fila do `arckheccbot` (TypeScript) foi descartada — fila/estado ficaram em SQLite WAL próprio (`store.py`).
 - Agenda: o padrão virou a **agenda local** (SQLite + horário comercial + convite `.ics`), sem API; Cal.com ficou como adaptador opcional.
 - WhatsApp: **Evolution API self-hosted** como padrão (pedido do usuário) + Cloud API oficial opcional; deploy completo em `deploy/vps`.
-- F4 medida com 13 formulários de exemplo (o linnoff88-dev.github.io/arckhe-ai só tem o formulário de busca).
+- F4 medida com 13 formulários de exemplo (o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai só tem o formulário de busca).
 - v2 (imagem Docker "assada" com a base e os serviços) está no [ROADMAP](ROADMAP.md).
 - Resultados do piloto: [pilot/RESULTADOS.md](pilot/RESULTADOS.md).

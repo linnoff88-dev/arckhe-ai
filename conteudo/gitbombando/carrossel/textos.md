@@ -40,6 +40,6 @@ Regras (um portão automático confere; texto fora da regra volta):
   ("um programa de terminal", "um modelo de IA"). Nomes de produto podem ficar (Claude Code, Python, Docker).
 - Não invente: nada que o README ou a descrição não digam. Se não entender o projeto, descreva só o que está claro.
 - Não escreva números de estrelas nos textos (o slide já mostra os números certos).
-- legenda_abertura e telegram: chamem para o carrossel e para o linnoff88-dev.github.io/arckhe-ai, sem lista de links (a lista entra sozinha).
+- legenda_abertura e telegram: chamem para o carrossel e para o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai, sem lista de links (a lista entra sozinha).
 
 Se não conseguir ler o dados.json, escreva {CD}/ERRO.txt com o motivo. Não mexa em nenhum outro arquivo.

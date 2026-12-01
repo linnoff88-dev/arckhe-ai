@@ -6,7 +6,7 @@
 
 ## What it is
 
-advviral is a system that automatically makes short videos (9:16) about what Brazil’s biggest YouTube lawyers have said in their videos about people’s rights: consumer rights, social security, labor, debt and banks, real estate, family, and scams. It watches YouTube videos through their transcripts, separates the facts, figures, and controversies, and puts together a video with large animated numbers, the source of each data point on screen, and commentary by Arckhé (avatar). Everything is reported and attributed; nothing becomes advice for your specific case, and proposed legislation is called a proposal. It does not replace guidance from a lawyer. It runs on a computer with a GPU, using Claude Code and HeyGen subscriptions. It is a sibling of [saudeviral](https://github.com/inematds/saudeviral) and [finviral](https://github.com/inematds/finviral) (same engine, different topic).
+advviral is a system that automatically makes short videos (9:16) about what Brazil’s biggest YouTube lawyers have said in their videos about people’s rights: consumer rights, social security, labor, debt and banks, real estate, family, and scams. It watches YouTube videos through their transcripts, separates the facts, figures, and controversies, and puts together a video with large animated numbers, the source of each data point on screen, and commentary by ARCKHÉ (avatar). Everything is reported and attributed; nothing becomes advice for your specific case, and proposed legislation is called a proposal. It does not replace guidance from a lawyer. It runs on a computer with a GPU, using Claude Code and HeyGen subscriptions. It is a sibling of [saudeviral](https://github.com/linnoff88-dev/saudeviral) and [finviral](https://github.com/linnoff88-dev/finviral) (same engine, different topic).
 
 ## 📖 User guide
 
@@ -20,7 +20,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
    - `roteiro.json`: dialogue and visuals;
    - `legenda.txt`: the text for approval.
 3. **Verification (`auto/checar.py`):** checks that each excerpt in `base.md` actually appears in the transcript. It also checks that the dialogue spells out numbers, that the images exist, that the CTA is present, and that “Não substitui orientação de um advogado” appears. If it fails, the script goes back for one correction. If it fails again, the video is not made.
-4. **Avatar:** HeyGen generates Arckhé’s avatar through the studio (subscription, no generation API). If it fails, a version with Arckhé’s photo and voice (Chatterbox) is produced.
+4. **Avatar:** HeyGen generates ARCKHÉ’s avatar through the studio (subscription, no generation API). If it fails, a version with ARCKHÉ’s photo and voice (Chatterbox) is produced.
 5. **Video:** `motor/palco.html` is rendered frame by frame with Playwright, including counters, a stamp, word-by-word captions, and a source in every scene. The avatar appears in the corner.
 6. **Publishing:** the video is published on YouTube **Radar Viral (lives24)** using `yt-pubx` (`auto/publicar.sh`) and is always sent to the v3 bot on Telegram, with the link. If the avatar fails, only the photo version is sent to the bot.
 7. **Saturday and Sunday — the long 16:9 video:** after the short video, “A semana explicada” is produced (5 to 7 minutes, one chapter per influencer), with animated scenes from explicavideo v2 (`motor/longo.html`, `auto/roteiro-longo.md`, `auto/checar.py --longo`, `auto/longo.sh`).
@@ -53,7 +53,7 @@ echo "2026-10-17 diario" >> auto/pular.txt     # skip a run
 
 The list is in `canais.json`; set `"ativo": false` to pause a channel. There is no official ranking of legal influencers: the list is based on topic searches and the measurements from 13/10/2026 (`pesquisa/influenciadores.md`). There are 10 today: Escobar Advogados and Ingrácio Advocacia (social security), Seus Direitos (consumer rights), Advogado Ricardo Reis and Dr. Rafaél Batista (debt and banks), Advogado William Carvalho and Magalhães & Moreno (labor), Seu Direito Online (real estate and taxes), Marcello Benevides (family, real estate, and business), and Dr. José Milagre (digital law and scams). Channels with classes for civil service exams and lawyers were left out; legal scholars focused on doctrine (Tartuce, Lenza, Streck) have small or inactive YouTube channels.
 
-If another established and reliable lawyer or legal scholar appears prominently, the system suggests adding them in the bot message. Emerging names are never added, and additions are made only with Arckhé’s approval.
+If another established and reliable lawyer or legal scholar appears prominently, the system suggests adding them in the bot message. Emerging names are never added, and additions are made only with ARCKHÉ’s approval.
 
 ## Rules for each video
 
@@ -63,7 +63,7 @@ If another established and reliable lawyer or legal scholar appears prominently,
 - Laws, deadlines, amounts, and STF decisions are presented only as stated; proposed legislation is called a proposal.
 - Politics and criminal cases are attributed, without taking sides; no one is guilty before conviction. Office advertising is left out.
 - “Não substitui orientação de um advogado.” in every video.
-- Dialogue in Arckhé’s tone (“você”), with numbers and years spelled out. Ending: a comment hook and a CTA for AI agent management at linnoff88-dev.github.io/arckhe-ai.
+- Dialogue in ARCKHÉ’s tone (“você”), with numbers and years spelled out. Ending: a comment hook and a CTA for AI agent management at https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 
 ## Requirements
 

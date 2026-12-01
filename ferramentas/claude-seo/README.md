@@ -1,6 +1,6 @@
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [inematds/claude-seo](https://github.com/inematds/claude-seo) (licença MIT preservada). Rebranding Arckhé AI.
+Adaptado do projeto original [linnoff88-dev/claude-seo](https://github.com/linnoff88-dev/claude-seo) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 <!-- Updated: 2026-03-06 -->
 

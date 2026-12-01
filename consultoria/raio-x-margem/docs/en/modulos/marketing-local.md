@@ -10,12 +10,12 @@ Marketplaces sell food. A neighborhood restaurant can offer **a sense of belongi
 
 | Action | What it is | Why it works |
 |---|---|---|
-| **Arckhéghborhood club** | An opt-in SMS or email list for the restaurant, named for the neighborhood (for example, “Maple Street Club”) | Customers join for a benefit and stay for useful, relevant updates |
+| **ARCKHÉghborhood club** | An opt-in SMS or email list for the restaurant, named for the neighborhood (for example, “Maple Street Club”) | Customers join for a benefit and stay for useful, relevant updates |
 | **Vote on the weekly special** | Run a poll through a channel customers have agreed to receive messages on; put the winner on the menu | Involves customers, starts conversations and gives them a reason to check in |
 | **Useful neighborhood news** | A local market, roadworks, a local team’s game or a school event | The channel becomes more than advertising |
 | **Restaurant traditions** | A monthly neighborhood night, the restaurant’s anniversary or a special set menu | Creates a regular occasion |
 | **Recognize customers by name** | A “customer of the week” board or post, with their permission | Makes customers feel recognized |
-| **Arckhéghbor referrals** | Give each customer a referral code; both people receive a benefit | Builds on local trust |
+| **ARCKHÉghbor referrals** | Give each customer a referral code; both people receive a benefit | Builds on local trust |
 
 ## Layer 2 — a network of neighborhood businesses
 
@@ -30,7 +30,7 @@ Cross-promote with **non-competing** businesses that serve the same audience: gy
 
 When an implementer serves **several businesses in the same area**, they can build something no single client can easily build alone:
 
-**“Arckhéghborhood Guide”** — a local webpage and channel, maintained by the implementer, featuring client restaurants’ current menus, partnership benefits and local events. For residents, it is a useful guide; for businesses, it brings shared traffic; for the implementer, it is **an asset of their own** that becomes more valuable with each new client and gives clients a reason to stay.
+**“ARCKHÉghborhood Guide”** — a local webpage and channel, maintained by the implementer, featuring client restaurants’ current menus, partnership benefits and local events. For residents, it is a useful guide; for businesses, it brings shared traffic; for the implementer, it is **an asset of their own** that becomes more valuable with each new client and gives clients a reason to stay.
 
 Use clear disclosure: participating businesses pay to be included, so the guide is not an impartial ranking. Limit each category to one client where businesses compete. Do not charge a commission per order or turn the guide into another marketplace.
 
@@ -38,7 +38,7 @@ Use clear disclosure: participating businesses pay to be included, so the guide 
 
 **A — minimum:** An opt-in SMS or email list + a calendar of 4 updates per week + 2 partnerships. Follow local consent and privacy rules, which differ across the US, UK, EU, Canada and Australia.
 
-**B — complete:** Club webpage (sign-up with consent and benefits), a CRM messaging sequence ([acquisition](aquisicao.md)) and the Arckhéghborhood Guide.
+**B — complete:** Club webpage (sign-up with consent and benefits), a CRM messaging sequence ([acquisition](aquisicao.md)) and the ARCKHÉghborhood Guide.
 
 ## Checklist
 

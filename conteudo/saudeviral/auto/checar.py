@@ -50,7 +50,7 @@ for l in linhas:
         if not all(n(p) in alvo for p in partes):
             erros.append(f"base.md: trecho NÃO está no transcript de {vid}: \"{tr[:80]}\"")
 
-# curto = resumo dos dez com pelo menos 5 assuntos (Arckhé, 13/10/2026): conta os vídeos distintos do base.md.
+# curto = resumo dos dez com pelo menos 5 assuntos (ARCKHÉ, 13/10/2026): conta os vídeos distintos do base.md.
 # MIN_ASSUNTOS vem do rodar.sh (menor só quando o período teve menos vídeos transcritos).
 if not LONGO:
     vids = {v for l in linhas for v in re.findall(r"[\w-]{11}", l) if v in ids}
@@ -73,7 +73,7 @@ try:
 except Exception as ex:
     sys.exit(f"roteiro.json inválido: {ex}")
 F = R.get("falas", [])
-FMIN, FMAX = (25, 70) if LONGO else (4, 22)  # curto: resumo dos dez com 5+ assuntos (Arckhé, 13/10/2026)
+FMIN, FMAX = (25, 70) if LONGO else (4, 22)  # curto: resumo dos dez com 5+ assuntos (ARCKHÉ, 13/10/2026)
 if not FMIN <= len(F) <= FMAX:
     erros.append(f"{len(F)} falas (esperado {FMIN} a {FMAX})")
 if LONGO:
@@ -126,12 +126,12 @@ for f in F:
             erros.append(f"{fid}: imagem ausente {img}")
 for f in F:
     if re.search(r"ponto gov|gov ponto", f.get("fala", ""), re.I):
-        erros.append(f"{f.get('id')}: gov.br se fala 'gov bê érre', sem 'ponto' (Arckhé, 13/10/2026)")
+        erros.append(f"{f.get('id')}: gov.br se fala 'gov bê érre', sem 'ponto' (ARCKHÉ, 13/10/2026)")
     fala = f.get("fala", "")
     if re.search(r"\b(tu|teu|tua|teus|tuas|ti|contigo|te prepara)\b", fala, re.I):
         erros.append(f"{f.get('id')}: trata por 'tu' (usar 'você'): {fala[:80]}")
-    if re.search(r"arckhé pro\b|arckhé tia\b|v[ií]deo longo|inscrev|canal do youtube", fala, re.I):
-        erros.append(f"{f.get('id')}: CTA é só o linnoff88-dev.github.io/arckhe-ai (sem canal do YouTube nem vídeo longo): {fala[:80]}")
+    if re.search(r"ARCKHÉ pro\b|ARCKHÉ tia\b|v[ií]deo longo|inscrev|canal do youtube", fala, re.I):
+        erros.append(f"{f.get('id')}: CTA é só o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai (sem canal do YouTube nem vídeo longo): {fala[:80]}")
 if not LONGO and F and R.get("hero") and any(F[0].get(k) for k in ("numero", "ficha", "caixa", "carimbo")):
     erros.append("f1 com numero/ficha/caixa/carimbo por cima do hero (o número já está no hero)")
 if F and "arckhe" not in F[-1].get("fala", "").lower():

@@ -201,11 +201,11 @@ class Curio(unittest.TestCase):
 
 class Link(unittest.TestCase):
     def test_link(self):
-        u = link.etiquetar("https://linnoff88-dev.github.io/arckhe-ai", "curiosidade", "reel", "geladeira")
+        u = link.etiquetar("https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", "curiosidade", "reel", "geladeira")
         self.assertIn("utm_medium=reel", u)
         self.assertIn("utm_content=geladeira", u)
         with self.assertRaises(ValueError):
-            link.etiquetar("https://linnoff88-dev.github.io/arckhe-ai", "c", "outro")
+            link.etiquetar("https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", "c", "outro")
 
 
 if __name__ == "__main__":

@@ -6,7 +6,7 @@
 
 ## Qué es
 
-futviral hace, solo, videos cortos (9:16) con el resumen de lo que dijeron los 10 mayores canales de fútbol de YouTube: Brasileirão, fútbol europeo, mercado de fichajes, polémicas y negocios del fútbol. Mira los videos a través de la transcripción, separa los números y los hechos con la fuente de cada uno y arma un video con números grandes, sellos (RUMOR, NEGOCIANDO, FECHADO (cerrado), POLÊMICA (polémica)) y Arckhé comentando (avatar). El rumor se trata como rumor, ningún club tiene preferencia y las apuestas no entran. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen. Es hermano de [advviral](https://github.com/inematds/advviral), de [saudeviral](https://github.com/inematds/saudeviral) y de [finviral](https://github.com/inematds/finviral) (mismo motor, otro tema).
+futviral hace, solo, videos cortos (9:16) con el resumen de lo que dijeron los 10 mayores canales de fútbol de YouTube: Brasileirão, fútbol europeo, mercado de fichajes, polémicas y negocios del fútbol. Mira los videos a través de la transcripción, separa los números y los hechos con la fuente de cada uno y arma un video con números grandes, sellos (RUMOR, NEGOCIANDO, FECHADO (cerrado), POLÊMICA (polémica)) y ARCKHÉ comentando (avatar). El rumor se trata como rumor, ningún club tiene preferencia y las apuestas no entran. Funciona en una computadora con GPU, con la suscripción de Claude Code y de HeyGen. Es hermano de [advviral](https://github.com/linnoff88-dev/advviral), de [saudeviral](https://github.com/linnoff88-dev/saudeviral) y de [finviral](https://github.com/linnoff88-dev/finviral) (mismo motor, otro tema).
 
 ## 📖 Guía de uso
 
@@ -27,11 +27,11 @@ Eurão · Jovem Pan Esportes · Jozão · Fabrizio Romano · Chico Garcia · Tod
 | 3 | Toma los subtítulos de YouTube (segundos); si no los hay, descarga el audio y transcribe en local (arckhevoz, Whisper large-v3; inglés para Fabrizio) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ⚙️ script |
 | 4 | Escribe `base.md` (hecho + fragmento literal), `roteiro.json` y `legenda.txt` | `claude -p` con `auto/roteiro.md` | 🤖 `claude -p` |
 | 5 | Verifica fragmentos, números escritos con letras, 5+ temas, aviso de rumor, sin apuestas; 1 corrección | `auto/checar.py` | ⚙️ script |
-| 6 | Avatar de Arckhé en el estudio de HeyGen (suscripción); si falla, foto + voz de Arckhé | `motor/avatar_heygen.sh` / `motor/narrar.py` | ⚙️ script |
+| 6 | Avatar de ARCKHÉ en el estudio de HeyGen (suscripción); si falla, foto + voz de ARCKHÉ | `motor/avatar_heygen.sh` / `motor/narrar.py` | ⚙️ script |
 | 7 | Renderiza el video (palco.html cuadro por cuadro) y compone el avatar | `motor/gerar_cena.py` + `motor/compor_avatar.sh` | ⚙️ script |
 | 8 | Generación a las 9 h: el video va al bot como vista previa. Al mediodía se publica en YouTube **Radar Viral (lives24)** y se manda el enlace al bot (`touch <edición>/SEGURAR` lo retiene) | `auto/publicar.sh` + `auto/publicar-pendente.sh` (yt-pubx) | ⚙️ timer 09:00 / 12:00 |
 | 9 | Sáb/dom: video largo 16:9 "A semana explicada" (La semana explicada) | `auto/roteiro-longo.md` → `auto/longo.sh` | 🤖 + ⚙️ |
-| 10 | Aprobar el formato, agregar/quitar canales, activar la agenda | `canais.json`, `systemd/` | 🧠 sesión con Arckhé |
+| 10 | Aprobar el formato, agregar/quitar canales, activar la agenda | `canais.json`, `systemd/` | 🧠 sesión con ARCKHÉ |
 
 Ronda a mano:
 
@@ -50,7 +50,7 @@ Agenda (`systemd/futviral-*.timer`, activada el 26/10/2026): generación a las 0
 - Sin hinchar por nadie: todo se atribuye a quien lo dijo.
 - Sin apuestas: nada de bets, cuotas ni pronósticos. El portón lo reprueba.
 - Sin jugadas, goles, imágenes de partidos ni escudos de clubes (derechos de transmisión).
-- Habla en el tono de Arckhé, dirigiéndose al espectador con "você", con los números escritos con letras. Al final: una pregunta para comentar y el CTA de linnoff88-dev.github.io/arckhe-ai.
+- Habla en el tono de ARCKHÉ, dirigiéndose al espectador con "você", con los números escritos con letras. Al final: una pregunta para comentar y el CTA de https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 - HeyGen solo por el estudio de la suscripción. La oferta de cambio de plan siempre se rechaza.
 
 ## Licencia

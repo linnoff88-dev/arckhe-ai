@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""gitbombando — "Bombando no GitHub": reel 9:16 com o Top 10 do GitHub (dia, semana ou mês), gráficos e o avatar da Arckhé.
+"""gitbombando — "Bombando no GitHub": reel 9:16 com o Top 10 do GitHub (dia, semana ou mês), gráficos e o avatar da ARCKHÉ.
 Motor de telejornal copiado do r7ex (que veio do eventosextremospub); roda sozinho pelo timer (auto/rodar.sh).
 
   python3 gb.py coletar <pasta> [dia|semana|mes]   Top 10 → pesquisa/top10.json (coleta/trending.py)
   python3 gb.py checar <pasta>            portão do roteiro (ficha.yaml escrita pelo claude -p a partir de auto/roteiro.md)
-  python3 gb.py imagens <pasta>           Codex desenha a capa (manchete); cartões dos 10 projetos + ranking; print do linnoff88-dev.github.io/arckhe-ai
+  python3 gb.py imagens <pasta>           Codex desenha a capa (manchete); cartões dos 10 projetos + ranking; print do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai
   python3 gb.py avatar <pasta>            avatar no estúdio do HeyGen (precisa de avatar/APROVADO_HEYGEN)
   python3 gb.py cena <pasta>              tempos das palavras + ritmo + cena.js
   python3 gb.py render <pasta>            vídeo → <pasta>/video.mp4 (tela :99)
@@ -29,7 +29,7 @@ PERFIL = Path(os.environ.get("R7X_HEYGEN_PERFIL", Path.home() / ".cache/arckhecc
 TEMPLATE_HEYGEN = os.environ.get("R7X_HEYGEN_TEMPLATE", "TEMPLATE-AVATAR16")
 HEYGEN_DIR = R / "heygen"
 TELA = ":99"
-TROCAS_PADRAO = {"arckhé ponto club": "linnoff88-dev.github.io/arckhe-ai", "dois mil e vinte e seis": "2026", "dois mil e vinte e sete": "2027"}
+TROCAS_PADRAO = {"ARCKHÉ ponto club": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", "dois mil e vinte e seis": "2026", "dois mil e vinte e sete": "2027"}
 PERIODO = {"dia": "HOJE", "semana": "NA SEMANA", "mes": "NO MÊS"}
 UNID = {"dia": "⭐ HOJE", "semana": "⭐ NA SEMANA", "mes": "⭐ NO MÊS"}
 ANTES = {"dia": "ONTEM", "semana": "HÁ 7 DIAS", "mes": "HÁ 30 DIAS"}
@@ -39,9 +39,9 @@ def nome(d):   # 09/11/2026: Top N (5 a 10) — o Trending às vezes traz menos 
     return f"Top {len(d['top10'])} {NOME_P[d['modo']]}"
 PROIBIDO = re.compile(r"\b(tu|teu|tua|teus|tuas|contigo|segue o canal|se inscreve|inscreva-se|mort[eoa]s?|morreu|óbitos?)\b", re.I)
 ESTILO = ("Estilo foto carckhetográfica realista de impacto, como pôster de filme: UM único objeto ou assunto principal, grande, "
-          "na metade de CIMA do quadro, numa AÇÃO ou estado dramático; luz dramática de carckhé (foco forte ou contraluz com "
+          "na metade de CIMA do quadro, numa AÇÃO ou estado dramático; luz dramática de cARCKHÉ (foco forte ou contraluz com "
           "recorte), sombras profundas, contraste alto; luz do assunto amarela (#FACC15) ou, se houver perigo, vermelha (#ff2a1f); "
-          "fundo liso e escuro (#0c0c10), a metade de baixo escura e vazia. Sem logotipo de empresa, sem marca d'água, sem pessoas "
+          "fundo liso e escuro (#0a0a14), a metade de baixo escura e vazia. Sem logotipo de empresa, sem marca d'água, sem pessoas "
           "reconhecíveis (rostos de lado, na sombra ou de costas).")
 
 
@@ -130,13 +130,13 @@ def cmd_checar(pasta):
         erros.append("gancho de lista ('10 projetos…'), 'você sabia' ou 'eu fiz' é proibido: abra com o fato mais forte (número do #1, o projeto mais estranho)")
     if not (f.get("abertura") or {}).get("cena"):
         erros.append("abertura.cena")
-    if P and ("arckhé ponto club" not in P[-1]["fala"]):
-        erros.append("parte 13 precisa de 'arckhé ponto club'")
+    if P and ("ARCKHÉ ponto club" not in P[-1]["fala"]):
+        erros.append("parte 13 precisa de 'ARCKHÉ ponto club'")
     for i, x in enumerate(P, 1):
         if re.search(r"\d", x.get("fala", "")):
             erros.append(f"parte {i}: algarismo na fala (o avatar lê errado): escreva por extenso e use 'trocas'")
         if PROIBIDO.search(x.get("fala", "")):
-            erros.append(f"parte {i}: palavra proibida ({PROIBIDO.search(x['fala']).group(0)}): use 'você'; CTA só linnoff88-dev.github.io/arckhe-ai; nunca 'morte'")
+            erros.append(f"parte {i}: palavra proibida ({PROIBIDO.search(x['fala']).group(0)}): use 'você'; CTA só https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai; nunca 'morte'")
         if x.get("fala", "").rstrip(".!?… ").split()[-1:] and re.fullmatch(r"(mil|cem|cento|\w+entos?|dez|vinte|trinta|quarenta|cinquenta|sessenta|setenta|oitenta|noventa|um|dois|três|quatro|cinco|seis|sete|oito|nove)",
                                                                          x["fala"].rstrip(".!?… ").split()[-1], re.I):
             erros.append(f"parte {i}: fala termina num número solto (a trilha corta a última sílaba): ponha a unidade depois")
@@ -157,7 +157,7 @@ def cmd_checar(pasta):
 def ficha_motor(p, f, d):
     """completa a ficha que o motor (nucleo/cena.py) entende: telas, painéis com contador e gráfico, fonte, selo, cta"""
     modo = d["modo"]; rp = repos(d); data_br = dt.date.fromisoformat(d["dia"]).strftime("%d/%m/%Y")
-    M = {"marca": "Arckhé · BOMBANDO NO GITHUB", "selo": f"TOP {len(d['top10'])} {PERIODO[modo]}",
+    M = {"marca": "ARCKHÉ · BOMBANDO NO GITHUB", "selo": f"TOP {len(d['top10'])} {PERIODO[modo]}",
          "fonte": f"<b>github.com/trending</b> · estrelas ganhas {PERIODO[modo].lower()} · {data_br}",
          "gancho": f["gancho"], "abertura": f["abertura"], "trocas": f.get("trocas") or {}, "cores": f.get("cores") or {},
          "cta": {**f["cta"], "de": f["cta"].get("de") or f["partes"][-1]["fala"].split()[0].strip(",.?!:;")}, "club": f.get("club") or "aprenda a usar IA de verdade", "partes": []}
@@ -188,7 +188,7 @@ def ficha_motor(p, f, d):
                     pn["l"] = f"+{str(cr['pct']).replace('.', ',')}% em {'24 h' if modo == 'dia' else '7 dias' if modo == 'semana' else '30 dias'}"
             q["painel"] = pn
         elif x["etapa"] == "comentario":
-            q["print"] = {"url": "https://linnoff88-dev.github.io/arckhe-ai", "selo": "linnoff88-dev.github.io/arckhe-ai"}
+            q["print"] = {"url": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", "selo": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai"}
         M["partes"].append(q)
     if f.get("ritmo"):
         M["ritmo"] = f["ritmo"]
@@ -212,7 +212,7 @@ def cmd_imagens(pasta):
                 tarefas.append(ex.submit(cartao.cartao_repo, it, modo, x["desc"], prints / f"r{it['pos']}.png", x.get("destaque")))
         raw = prints / "raw-p13.png"
         if not raw.exists():
-            tarefas.append(ex.submit(pecas.screenshot, "https://linnoff88-dev.github.io/arckhe-ai", raw))
+            tarefas.append(ex.submit(pecas.screenshot, "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", raw))
         for t in tarefas:
             t.result()
     pecas.print_card(prints / "raw-p13.png", prints / "p13-c.png")
@@ -243,7 +243,7 @@ def cmd_imagens(pasta):
             falha("o Codex não gerou capa/abertura.png (capa/codex.log)")
     pecas.vertical(capa / "abertura.png")
     pecas.abertura(capa / "abertura.png")
-    log(f"imagens OK (capa, ranking, {len(d['top10'])} cartões, print do linnoff88-dev.github.io/arckhe-ai)")
+    log(f"imagens OK (capa, ranking, {len(d['top10'])} cartões, print do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai)")
 
 
 # ------------------------------------------------------------------ avatar (estúdio HeyGen, assinatura)
@@ -304,7 +304,7 @@ def cmd_cena(pasta):
     r = RITMO.aplicar(p, M)
     if r:
         log(f"ritmo: {r['wpm_heygen']:.0f} → {r['wpm']:.0f} palavras/min · {r['duracao']:.1f} s")
-    # o comentário da parte 13 usa o print do linnoff88-dev.github.io/arckhe-ai (prints/p13-c.png), como no r7ex
+    # o comentário da parte 13 usa o print do https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai (prints/p13-c.png), como no r7ex
     dur, nt, npn, nl = CENA.montar(p, M, fl)
     log(f"cena.js ok: {dur} s · {nt} telas · {npn} painéis · {nl} blocos de legenda")
 
@@ -382,9 +382,9 @@ def cmd_publicar(pasta):
     if not os.environ.get("SEM_YT"):
         tit = pub["titulo"][:88] + " #Shorts"
         N = len(d["top10"])
-        ctx = (f"Short '{nome(d)}' do GitHub ({data_br}) do Arckhé com Arckhé Maldaner: os {N} projetos que mais ganharam estrelas "
+        ctx = (f"Short '{nome(d)}' do GitHub ({data_br}) do ARCKHÉ com ARCKHÉ Maldaner: os {N} projetos que mais ganharam estrelas "
                f"{PERIODO[modo].lower()} no GitHub Trending, do #{N} ao #1. {pub.get('contexto', '')} Fonte: github.com/trending. "
-               f"Links dos {N} projetos na descrição. Curso gratuito em https://linnoff88-dev.github.io/arckhe-ai.")
+               f"Links dos {N} projetos na descrição. Curso gratuito em https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.")
         links = "\n".join(f"#{x['pos']} {x['nome']} — https://github.com/{x['nome']}" for x in sorted(d["top10"], key=lambda x: x["pos"]))
         (p / "yt.txt").write_text(pub["titulo"] + "\n\n" + links + "\n")
         with open(p / "publicar.log", "w") as lg:
@@ -400,7 +400,7 @@ def cmd_publicar(pasta):
     sug = rev.get("sugestoes") or []
     leg = (f"Bombando no GitHub · {nome(d)} · {data_br} · {duracao(v):.0f}s\n{st}\n" +
            (("🟥 SUGESTÃO: " + " | ".join(sug)[:500] + "\n") if sug else "") + pub["titulo"])
-    (p / "v3-resumo.txt").write_text(leg + "\n")   # vai dentro da mensagem azul do metritds (Arckhé, 01/11/2026: publicação direta = só a azul no v3)
+    (p / "v3-resumo.txt").write_text(leg + "\n")   # vai dentro da mensagem azul do metritds (ARCKHÉ, 01/11/2026: publicação direta = só a azul no v3)
     if not os.environ.get("SEM_BOT") and os.environ.get("GB_V3_VIDEO"):
         Path(str(v) + ".envio-v3.json").unlink(missing_ok=True)
         subprocess.run(["node", R / "bin/enviar_bot_v3.mjs", v, leg], timeout=900)

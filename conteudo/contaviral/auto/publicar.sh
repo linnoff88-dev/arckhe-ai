@@ -25,7 +25,7 @@ TIT=$(head -1 "$E/legenda.txt" | cut -c1-90)
 [ "$W" -lt 1000 ] && TIT="$TIT #Shorts"
 URL=""
 if [ "${SEM_YT:-}" != 1 ]; then
-  CTX="contaviral (Radar Viral): resumo do que os maiores canais de contabilidade e tributos do YouTube disseram (novas leis e portarias, Reforma Tributária, MEI e Simples Nacional, imposto de renda, obrigações fiscais, IA nos escritórios), com a fonte de cada fato na tela e a Arckhé Maldaner comentando. Proposta não é regra em vigor. Não substitui orientação de um contador. Curso gratuito de gestão de agentes de IA em https://linnoff88-dev.github.io/arckhe-ai. Não cite outros canais na descrição além dos influenciadores do vídeo."
+  CTX="contaviral (Radar Viral): resumo do que os maiores canais de contabilidade e tributos do YouTube disseram (novas leis e portarias, Reforma Tributária, MEI e Simples Nacional, imposto de renda, obrigações fiscais, IA nos escritórios), com a fonte de cada fato na tela e a Arckhé Maldaner comentando. Proposta não é regra em vigor. Não substitui orientação de um contador. Curso gratuito de gestão de agentes de IA em https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai. Não cite outros canais na descrição além dos influenciadores do vídeo."
   timeout 2400 "$HOME/projetos/yt-pubx/yt-pubx" publicar "$V" --canal lives24 --title "$TIT" --contexto "$CTX" \
       --contexto-arquivo "$E/legenda.txt" > "$PL" 2>&1
   URL=$(grep -o 'https://www.youtube.com/watch?v=[A-Za-z0-9_-]*\|https://youtu.be/[A-Za-z0-9_-]*' "$PL" | tail -1)

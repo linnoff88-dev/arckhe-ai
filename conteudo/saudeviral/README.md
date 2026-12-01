@@ -1,21 +1,21 @@
 # saudeviral
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [inematds/saudeviral](https://github.com/inematds/saudeviral) (licença MIT preservada). Rebranding Arckhé AI.
+Adaptado do projeto original [linnoff88-dev/saudeviral](https://github.com/linnoff88-dev/saudeviral) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![saudeviral — Radar Saúde](guia/assets/banner.jpg)](https://inematds.github.io/saudeviral/guia/)
+[![saudeviral — Radar Saúde](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-O saudeviral é um sistema que faz, sozinho, vídeos curtos (9:16) sobre o que os maiores influenciadores de saúde do Brasil disseram nos vídeos deles: médicos, nutricionistas e psicólogos com maior audiência. Ele assiste aos vídeos do YouTube por transcrição, separa os fatos, os números e as polêmicas, e monta um vídeo com números grandes animados, a fonte de cada dado na tela e o Nei comentando (avatar). Tudo é relatado e atribuído, e o que não tem consenso na medicina sai com o carimbo "SEM CONSENSO". Não substitui consulta médica. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. É o irmão do [finviral](https://github.com/inematds/finviral) (mesmo motor, outro tema).
+O saudeviral é um sistema que faz, sozinho, vídeos curtos (9:16) sobre o que os maiores influenciadores de saúde do Brasil disseram nos vídeos deles: médicos, nutricionistas e psicólogos com maior audiência. Ele assiste aos vídeos do YouTube por transcrição, separa os fatos, os números e as polêmicas, e monta um vídeo com números grandes animados, a fonte de cada dado na tela e o Nei comentando (avatar). Tudo é relatado e atribuído, e o que não tem consenso na medicina sai com o carimbo "SEM CONSENSO". Não substitui consulta médica. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. É o irmão do [finviral](https://github.com/linnoff88-dev/finviral) (mesmo motor, outro tema).
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/saudeviral/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
 
 ## Como funciona
 
@@ -68,7 +68,7 @@ Se aparecer em destaque outro profissional de saúde consolidado, com registro e
 - Tratamento sem consenso científico leva o carimbo "SEM CONSENSO" ou fica de fora.
 - Política: atribuída, sem tomar lado.
 - "Não substitui consulta médica." em todo vídeo.
-- Fala no tom do Nei ("você"), com números e anos por extenso. Fim: gancho de comentário e CTA de gestão de agentes de IA no linnoff88-dev.github.io/arckhe-ai.
+- Fala no tom do Nei ("você"), com números e anos por extenso. Fim: gancho de comentário e CTA de gestão de agentes de IA no https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai.
 
 ## Requisitos
 
