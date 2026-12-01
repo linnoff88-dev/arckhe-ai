@@ -73,12 +73,12 @@ const F = ["Fácil","Fácil","Médio","Médio","Médio","Médio","Médio","Difí
 const stars = n => "★".repeat(n) + "☆".repeat(5 - n);
 const cardsEl = document.getElementById("cards");
 N.forEach((n,i) => {
-  cardsEl.innerHTML += `<a href="#n${i}" class="block rounded-xl border border-white/10 bg-dark-800 p-5 hover:border-primary/60 transition group">
+  cardsEl.innerHTML += `<a href="#n${i}" id="n${i}" class="block rounded-xl border border-white/10 bg-dark-800 p-5 hover:border-primary/60 transition group scroll-mt-24">
   <div class="flex items-start justify-between gap-2"><div class="text-lg font-bold text-white group-hover:text-primary">${n.t}</div><div class="text-xs text-slate-500 shrink-0">#${i+1}</div></div>
   <p class="text-sm text-slate-400 mt-1">${n.d}</p>
   <div class="flex gap-4 mt-3 text-xs text-slate-400"><span>Entrada ${stars(n.f)}</span><span>Reccorrente ${stars(n.r)}</span><span>Velocidade 1º R$ ${stars(n.v)}</span></div>
   <div class="text-xs text-primary mt-3">${n.e}</div>
-  <div id="n${i}"></div></a>`;
+  </a>`;
 });
 
 const OFERTAS = [
@@ -123,7 +123,7 @@ function showResult() {
   r.classList.remove("hidden");
   r.innerHTML = `<div class="text-sm font-bold text-primary mb-1">Seu ponto de entrada recomendado</div>
   <div class="text-lg font-extrabold text-white mb-2">${NAMES[top[0]]} <span class="text-slate-500 text-sm">(topo: ${NAMES[top[1]]}, ${NAMES[top[2]]})</span></div>
-  <p class="text-sm text-slate-300">Comece pela <a href="#${Object.keys(NAMES).find(k=>NAMES[k]===NAMES[top[0]])}" class="text-primary">oferta de entrada</a> do topo da sua lista, execute o <a href="plano-90-dias.html" class="text-primary">plano de 90 dias</a> e, ao ter 2 clientes, adicione o segundo modelo. A escada do mapa existe para você subir — não para começar no topo.</p>`;
+  <p class="text-sm text-slate-300">Comece pela <a href="#${String(Object.keys(NAMES).indexOf(top[0])).padStart(2,"0")}" class="text-primary">oferta de entrada</a> do topo da sua lista, execute o <a href="plano-90-dias.html" class="text-primary">plano de 90 dias</a> e, ao ter 2 clientes, adicione o segundo modelo. A escada do mapa existe para você subir — não para começar no topo.</p>`;
 }
 </script>
 </body>
