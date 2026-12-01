@@ -26,7 +26,7 @@ page.waitForTimeout: Target page, context or browser has been closed
 - os três exemplos públicos também responderam com sucesso;
 - após análises próximas ou simultâneas, o Chromium serverless começou a falhar por recursos insuficientes;
 - uma nova chamada direta passou a reproduzir o mesmo erro;
-- localmente, o mesmo código analisou o ARCKHÉ.club em aproximadamente três segundos;
+- localmente, o mesmo código analisou o ARCKHÉ AI em aproximadamente três segundos;
 - os 17 testes automatizados passaram;
 - a gravação no banco está isolada e não impede a entrega do relatório.
 

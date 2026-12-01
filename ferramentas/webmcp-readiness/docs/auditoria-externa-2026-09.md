@@ -1,4 +1,4 @@
-# Auditoria externa — WebMCP Readiness, prompt de correção e relevância do ARCKHÉ.club
+# Auditoria externa — WebMCP Readiness, prompt de correção e relevância do ARCKHÉ AI
 
 > Auditoria independente feita em 2 de setembro de 2026 sobre os nove documentos
 > de `docs/`, o código do scanner, o site publicado em `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` e o
@@ -40,7 +40,7 @@ O incidente descrito em `diagnostico-estabilidade-vercel.md` continua ativo.
 | Chromium local | 151.0.7922.108 (snap), `document.modelContext` disponível sem flag |
 | Chromium em produção | `@sparticuz/chromium` 149 sem flag; caminho estático |
 | URLs escaneadas localmente | home, `/cursos/`, `/conhecimento/o-que-e-webmcp/`, curso 246 e `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` |
-| Produção | um `POST /api/readiness` com a home do ARCKHÉ.club |
+| Produção | um `POST /api/readiness` com a home do ARCKHÉ AI |
 | Buscas externas | quatro consultas web para presença de marca, categoria e concorrentes |
 
 As imagens em `doc/` são artes de divulgação da formação e não foram usadas como
@@ -145,7 +145,7 @@ ambiente muda e ninguém consegue ver isso no relatório.
 
 ### D8. Erro de infraestrutura vira erro do usuário (reproduzido)
 
-`POST https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/api/readiness` com a home do ARCKHÉ.club devolveu
+`POST https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/api/readiness` com a home do ARCKHÉ AI devolveu
 HTTP 400, "Não foi possível abrir o site: page.goto: net::ERR_INSUFFICIENT_RESOURCES",
 em 780 ms. A mensagem da interface culpa a URL. O handler em `api/readiness.js:50`
 converte toda exceção em 400.
@@ -162,7 +162,7 @@ que os documentos não registram.
 
 | Efeito | Aritmética | Consequência |
 |---|---|---|
-| GEO nunca chega a 100 | `llms.txt` é sempre `info`; 6 pass + 0,7 = 6,7 de 7 = 96 | O ARCKHÉ.club obteve exatamente 96 com tudo aprovado. |
+| GEO nunca chega a 100 | `llms.txt` é sempre `info`; 6 pass + 0,7 = 6,7 de 7 = 96 | O ARCKHÉ AI obteve exatamente 96 com tudo aprovado. |
 | Schema sobe a nota | `FAQPage` ausente = 0,7; presente = 1,0 | Contradiz a recomendação "não adicione schema apenas para pontuar". |
 | WebMCP domina a geral | Site HTTPS sem WebMCP: 2 pass (contexto seguro, risco) + 5 warning + 3 fail = 4,25 de 10 = 43. Com 30% de peso, SEO/GEO/AEO perfeitos rendem no máximo cerca de 83. | Um site excelente é rotulado "Bom ponto de partida" por não adotar uma API em origin trial. |
 
@@ -306,7 +306,7 @@ Não fazer: enviar ?0; enviar apenas em desenvolvimento.
 
 ---
 
-# Parte 3 — Elevar o ARCKHÉ.club como referência nas buscas e nas IAs
+# Parte 3 — Elevar o ARCKHÉ AI como referência nas buscas e nas IAs
 
 ## 3.1 Diagnóstico externo
 
@@ -320,7 +320,7 @@ O que está bom, observado em 2 de setembro de 2026:
   `BreadcrumbList` e `FAQPage`, com `sameAs` e fundador.
 - Oito tools WebMCP somente leitura, com schemas fechados, ligadas a APIs
   públicas reais (`/api/courses/`, `/api/knowledge/`, `/api/updates/`).
-- A busca de marca ("ARCKHÉ.club cursos inteligência artificial ARCKHÉ Maldaner")
+- A busca de marca ("ARCKHÉ AI cursos inteligência artificial ARCKHÉ Maldaner")
   devolve o portal, o LinkedIn, o Sisnema e vídeos do YouTube.
 
 O que está limitando:
@@ -333,7 +333,7 @@ O que está limitando:
 | Home com H1 fraco | `ARCKHÉ.AI Portal ARCKHÉ`, três H2 | A página mais forte do domínio não declara o que é |
 | Sitemap principal sem `lastmod` | 64 URLs, zero `lastmod`; o de cursos tem 211 | Crawlers de IA priorizam frescor declarado |
 | Marca dividida | `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`, `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai`, `https://linnoff88-dev.github.io/arckhe-ai/#comunidade`, `https://linnoff88-dev.github.io/arckhe-ai/#eventos`, `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness`, `https://github.com/linnoff88-dev` | Cada superfície dilui entidade e links |
-| Colisão de entidade | "ARCKHÉ" é também o órgão ambiental da Bahia | A IA precisa de co-ocorrência forte com "ARCKHÉ.club" e "ARCKHÉ Maldaner" |
+| Colisão de entidade | "ARCKHÉ" é também o órgão ambiental da Bahia | A IA precisa de co-ocorrência forte com "ARCKHÉ AI" e "ARCKHÉ Maldaner" |
 
 ## 3.2 Plano por ordem de impacto
 
@@ -378,7 +378,7 @@ O que está limitando:
 - O estudo "Analisamos N sites brasileiros: quantos estão prontos para
   agentes?" já tem matéria-prima na tabela `scan_results`. Precisa do
   `findings` em JSONB (Parte 1.5) para sair com dados por regra.
-- Relato técnico "Implementamos WebMCP no ARCKHÉ.club": oito tools, schemas,
+- Relato técnico "Implementamos WebMCP no ARCKHÉ AI": oito tools, schemas,
   APIs, o que falhou, o que o scanner não enxerga. É citável por ser
   primário e específico.
 - Página de hub "WebMCP em português" reunindo definição, comparação com MCP,
@@ -393,7 +393,7 @@ como linha de base informal:
 
 | Prompt | Resultado observado em 2026-09-02 |
 |---|---|
-| Marca: "ARCKHÉ.club cursos inteligência artificial ARCKHÉ Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
+| Marca: "ARCKHÉ AI cursos inteligência artificial ARCKHÉ Maldaner" | Portal presente, com LinkedIn, Sisnema e YouTube |
 | Categoria: "curso WebMCP em português formação" | Presente via `https://github.com/linnoff88-dev` e `https://linnoff88-dev.github.io/arckhe-ai/#eventos`; `https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai` ausente |
 | Produto: "WebMCP Readiness scanner" | `https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness` presente, entre seis concorrentes |
 | Tecnologia: "WebMCP Chrome origin trial" | Nenhuma superfície ARCKHÉ; só Chrome, ppc.land, blogs internacionais |
@@ -447,7 +447,7 @@ setembro, virar a prova de que a formação entrega o que ensina.
 
 - [Memória e roadmap do produto](./memoria-e-roadmap-do-produto.md)
 - [Diagnóstico de estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
-- [Validação runtime do WebMCP no ARCKHÉ.club](./nota-validacao-runtime-webmcp-arckhe.md)
-- [Estratégia de relevância do ARCKHÉ.club](./estrategia-relevancia-arckhe.md)
+- [Validação runtime do WebMCP no ARCKHÉ AI](./nota-validacao-runtime-webmcp-arckhe.md)
+- [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-arckhe.md)
 - [Relatório Semrush e monitoramento em IA](./relatorio-semrush-e-monitoramento-ia.md)
 - [Prompt reutilizável em português](./prompt-aplicar-webmcp-seo-aeo-geo.md)

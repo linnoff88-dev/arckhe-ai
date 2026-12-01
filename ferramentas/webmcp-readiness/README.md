@@ -54,7 +54,7 @@ As pesquisas, decisões e propostas de evolução estão organizadas na
 - estudo do Semrush AI Visibility;
 - proposta de monitoramento em plataformas de IA;
 - validação runtime WebMCP;
-- estratégia de relevância do ARCKHÉ.club;
+- estratégia de relevância do ARCKHÉ AI;
 - diagnóstico de estabilidade no Vercel;
 - plano do scanner avançado e prompts reutilizáveis.
 

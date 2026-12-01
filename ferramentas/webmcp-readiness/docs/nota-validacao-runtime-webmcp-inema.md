@@ -1,11 +1,11 @@
-# Nota futura — validação runtime do WebMCP no ARCKHÉ.club
+# Nota futura — validação runtime do WebMCP no ARCKHÉ AI
 
 > Memória para retomarmos o trabalho no portal, no prompt e no scanner.  
 > Registrado em 1º de setembro de 2026.
 
 ## Conclusão
 
-O ARCKHÉ.club comprova boa encontrabilidade, conteúdo recuperável, fallback humano e intenção editorial de oferecer WebMCP. Isso não comprova, sozinho, que as tools estejam registradas e executáveis em runtime.
+O ARCKHÉ AI comprova boa encontrabilidade, conteúdo recuperável, fallback humano e intenção editorial de oferecer WebMCP. Isso não comprova, sozinho, que as tools estejam registradas e executáveis em runtime.
 
 Também não se deve esperar que um agente externo fazendo busca web descubra tools WebMCP. Pela arquitetura atual, elas são efêmeras, ligadas à aba aberta e descobertas por um agente de navegador compatível.
 
@@ -113,7 +113,7 @@ ou o estado necessário não estava acessível.
 
 “Não verificável” deve diminuir a confiança, não virar nota zero automaticamente.
 
-## Trabalho futuro no ARCKHÉ.club
+## Trabalho futuro no ARCKHÉ AI
 
 1. Localizar o código efetivamente usado no deploy.
 2. Procurar `document.modelContext`, `registerTool` e implementação declarativa.
@@ -191,5 +191,5 @@ MCP disponibiliza capacidades persistentes a agentes externos.
 - [WebMCP no Chrome](https://developer.chrome.com/docs/arckhe-ai/webmcp)
 - [API imperativa e descoberta de tools](https://developer.chrome.com/docs/arckhe-ai/webmcp/imperative-api)
 - [Quando usar WebMCP e MCP](https://developer.chrome.com/docs/arckhe-ai/webmcp/compare-mcp)
-- [ARCKHÉ.club](https://linnoff88-dev.github.io/arckhe-ai/)
-- [Catálogo de cursos do ARCKHÉ.club](https://linnoff88-dev.github.io/arckhe-ai/cursos/)
+- [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
+- [Catálogo de cursos do ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/cursos/)

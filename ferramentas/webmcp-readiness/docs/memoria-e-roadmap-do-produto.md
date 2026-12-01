@@ -245,7 +245,7 @@ O WebMCP Readiness não deve tentar ser uma cópia do Semrush. Seu diferencial �
 
 O monitoramento de IA será uma segunda camada, não uma substituição do scan.
 
-## O que aprendemos com o ARCKHÉ.club
+## O que aprendemos com o ARCKHÉ AI
 
 O portal já é muito recuperável e possui robots, sitemap, dados estruturados,
 canonical, páginas de conhecimento e catálogo legível. O caso demonstrou que:
@@ -283,8 +283,8 @@ canonical, páginas de conhecimento e catálogo legível. O caso demonstrou que:
 
 - [Índice da documentação](./README.md)
 - [Relatório Semrush e monitoramento em IA](./relatorio-semrush-e-monitoramento-ia.md)
-- [Validação runtime do ARCKHÉ.club](./nota-validacao-runtime-webmcp-arckhe.md)
-- [Estratégia de relevância do ARCKHÉ.club](./estrategia-relevancia-arckhe.md)
+- [Validação runtime do ARCKHÉ AI](./nota-validacao-runtime-webmcp-arckhe.md)
+- [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-arckhe.md)
 - [Estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
 - [Plano do scanner avançado](./plano-scanner-avancado.md)
 

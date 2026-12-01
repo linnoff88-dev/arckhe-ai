@@ -1,11 +1,11 @@
-# Estratégia — tornar o ARCKHÉ.club mais relevante para busca e IA
+# Estratégia — tornar o ARCKHÉ AI mais relevante para busca e IA
 
 > Análise baseada na home, catálogo, páginas de curso, área de conhecimento,
 > robots, sitemap e dados estruturados observados em setembro de 2026.
 
 ## Diagnóstico resumido
 
-O ARCKHÉ.club já está forte em encontrabilidade e estrutura técnica. O próximo
+O ARCKHÉ AI já está forte em encontrabilidade e estrutura técnica. O próximo
 salto é deixar de ser apenas recuperável e tornar-se uma fonte confiável,
 citável e recomendável.
 
@@ -30,7 +30,7 @@ citável e recomendável.
 - `EducationalOrganization`, `Course`, `BreadcrumbList` e `FAQPage`;
 - autoria e datas;
 - área de conhecimento;
-- desambiguação entre ARCKHÉ.club e o órgão ambiental;
+- desambiguação entre ARCKHÉ AI e o órgão ambiental;
 - catálogo amplo e legível;
 - endpoint de Origin Trial WebMCP carregado no portal;
 - tools encontradas estaticamente pelo scanner.
@@ -97,7 +97,7 @@ Analisamos 500 sites brasileiros: quantos estão prontos para agentes?
 ```
 
 ```text
-Implementamos WebMCP no ARCKHÉ.club: arquitetura, falhas e resultados.
+Implementamos WebMCP no ARCKHÉ AI: arquitetura, falhas e resultados.
 ```
 
 ## Prioridade 4 — identidade consistente
@@ -106,7 +106,7 @@ Implementamos WebMCP no ARCKHÉ.club: arquitetura, falhas e resultados.
 - confirmar o LinkedIn oficial de ARCKHÉ Maldaner;
 - remover textos públicos marcados como pendentes;
 - manter uma descrição institucional única;
-- explicar claramente ARCKHÉ.club, ARCKHÉ.pro e ARCKHÉ.AI;
+- explicar claramente ARCKHÉ AI, ARCKHÉ AI e ARCKHÉ.AI;
 - consolidar `sameAs`;
 - publicar contato, responsabilidade editorial e política de atualização;
 - alinhar site, GitHub, YouTube e redes sociais.
@@ -158,7 +158,7 @@ Hoje
 → “A IA encontrou um curso do ARCKHÉ.”
 
 Objetivo
-→ “A IA reconhece o ARCKHÉ.club como uma das principais fontes brasileiras
+→ “A IA reconhece o ARCKHÉ AI como uma das principais fontes brasileiras
    de formação prática em inteligência artificial e recomenda a página certa.”
 ```
 
