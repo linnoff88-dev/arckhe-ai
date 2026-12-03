@@ -119,7 +119,7 @@
     try {
       var ls = window.localStorage;
       if (!ls) return false;
-      var k = '__arckhe_probe__';
+      var k = '__arckhe_aibe__';
       ls.setItem(k, '1');
       var ok = ls.getItem(k) === '1';
       ls.removeItem(k);

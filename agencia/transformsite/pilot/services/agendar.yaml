@@ -22,9 +22,9 @@ slots:
     prefill_from: channel.user_email
   - name: motivo
     type: enum
-    values: [cursos, arckhe_pro, parceria, palestra, outro]
-    labels: {cursos: "Dúvida sobre cursos", arckhe_pro: "ARCKHÉ.PRO", parceria: "Parceria", palestra: "Palestra / evento", outro: "Outro"}
-    synonyms: {cursos: ["curso", "duvida", "aulas"], arckhe_pro: ["pro", "assinatura", "assinar"], parceria: ["parceiro", "patrocinio"], palestra: ["evento", "workshop", "treinamento"]}
+    values: [cursos, arckhe_ai, parceria, palestra, outro]
+    labels: {cursos: "Dúvida sobre cursos", arckhe_ai: "ARCKHÉ AI", parceria: "Parceria", palestra: "Palestra / evento", outro: "Outro"}
+    synonyms: {cursos: ["curso", "duvida", "aulas"], arckhe_ai: ["pro", "assinatura", "assinar"], parceria: ["parceiro", "patrocinio"], palestra: ["evento", "workshop", "treinamento"]}
     prompt: "Qual o assunto?"
   - name: detalhe
     type: text

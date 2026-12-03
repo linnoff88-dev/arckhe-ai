@@ -42,7 +42,7 @@ SR = 48000
 
 # O que aparece na tela → o que a voz lê. O mais longo primeiro.
 DICIONARIO = [
-    (r"\bARCKHÉ\.CLUB\b", "ARCKHÉ Club"), (r"\bLLM\b", "éle éle ême"), (r"\bIA\b", "i a"), (r"\bAPI\b", "a pê i"), (r"\bMP4\b", "ême pê quatro"),
+    (r"\bARCKHÉ\.CLUB\b", "ARCKHÉ AI"), (r"\bLLM\b", "éle éle ême"), (r"\bIA\b", "i a"), (r"\bAPI\b", "a pê i"), (r"\bMP4\b", "ême pê quatro"),
     (r"\bHTML\b", "agá tê ême éle"), (r"\bSVG\b", "ésse vê gê"), (r"\bCRM\b", "cê érre ême"),
     (r"\bClaude Code\b", "Clód Côud"), (r"\bClaude\b", "Clód"), (r"\bGitHub\b", "guit rãb"),
     (r"/([a-z][\w-]*)", lambda m: "barra " + m.group(1).replace("-", " ")),

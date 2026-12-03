@@ -62,7 +62,7 @@ Regras das `falas`:
 - **Penúltima fala:** gancho de comentário. É uma pergunta que chama a pessoa a contar onde ela está e como é aí (ARCKHÉ, 13/10/2026): "Você é contador ou empresário? Como isso afeta você? Comente aqui" (adapte ao tema: de onde você está assistindo, como está o seu escritório, se o seu negócio já sentiu a mudança), com `"limpa": true`. A `fonte` dela é "<b>Não substitui orientação de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - **Última fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
   - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no ARCKHÉ ponto club, com cursos gratuitos." (ARCKHÉ, 13/10/2026: o CTA diz que dá pra APRENDER no https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai)
-  - O CTA é SEMPRE só o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai: não citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ Pro, "vídeo longo", "se inscreva" nem outro destino.
+  - O CTA é SEMPRE só o https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai: não citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ AI, "vídeo longo", "se inscreva" nem outro destino.
   - `hero` igual ao da referência (GESTÃO DE / AGENTES DE IA / img/cta.jpg).
   - `caixa` tipo cta com "ARCKHÉ.AI".
 - **Contabilidade e tributos (regras duras):**

@@ -124,7 +124,7 @@ NUMW = {"zero", "um", "uma", "dois", "duas", "tres", "quatro", "cinco", "seis", 
 TELA = {r"\bésse ú ésse\b": "SUS", r"\bcê bê ésse\b": "CBS", r"\bí bê ésse\b": "IBS", r"\bí ene ésse ésse\b": "INSS",
         r"\bdê érre é\b": "DRE", r"\bcê ene pê jota\b": "CNPJ", r"\bcê érre cê\b": "CRC", r"\bcê éfe cê\b": "CFC",
         r"\béfe gê tê ésse\b": "FGTS", r"\bí pê í\b": "IPI", r"\bí cê ême ésse\b": "ICMS", r"\bispédi\b": "SPED",
-        r"\bméis\b": "MEIs", r"\bméi\b": "MEI", r"\bdás\b": "DAS", r"\bARCKHÉ ponto club\b": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", r"\bARCKHÉ club\b": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai"}
+        r"\bméis\b": "MEIs", r"\bméi\b": "MEI", r"\bdás\b": "DAS", r"\bARCKHÉ ponto club\b": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai", r"\bARCKHÉ AI\b": "https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai"}
 
 
 def chamada(hero):
