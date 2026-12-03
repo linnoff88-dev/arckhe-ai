@@ -296,7 +296,7 @@ def textos_pub(cd, d, S, t):
     titulo = (f"Top {len(S['slides'])} do GitHub · {S['data_br']}" if d["tipo"] == "top10"
               else f"Top {len(S['slides'])} do GitHub · {d['area']['curto']} · {S['data_br']}")
     leg = (f"{titulo}\n\n{t['legenda_abertura'].strip()}\n\n{links}\n\nCursos grátis de IA em https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai\n"
-           f"#github #opensource #ia #programacao #arckheclub")
+           f"#github #opensource #ia #programacao #ARCKHÉ AI")
     return titulo, leg[:2150]
 
 
