@@ -108,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">🧾</span> contaviral</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">ARCKHÉ.AI</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ.AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -120,7 +120,7 @@
     <a class="sec" href="#regras">Rules</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/contaviral" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-contaviral" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -133,10 +133,10 @@
       <p class="lead">The 10 biggest accounting and tax channels on YouTube (Brazil's Tax Reform, MEI, Simples, new rules and tax obligations), transcribed, checked and summed up in a video with the source on screen and ARCKHÉ commenting.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/contaviral" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contaviral" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/../capa/capa.png" alt="ACCOUNTING RADAR banner: what the 10 biggest accounting channels on YouTube said, in 9:16"></figure>
+    <figure><img src="https://linnoff88-dev.github.io/arckhe-ai/conteudo/contaviral/guia/" alt="ACCOUNTING RADAR banner: what the 10 biggest accounting channels on YouTube said, in 9:16"></figure>
   </div>
 </header>
 
@@ -149,7 +149,7 @@
   <span class="chip">What it is</span>
   <h2>An accounting radar that builds itself</h2>
   <p class="sub">contaviral reads what the channels published, checks every fact against the transcript and publishes a finished video. The video reports what each channel said, always with the source, without giving anyone advice.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="contaviral flow: collection, transcription, script, check, avatar and publishing" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-ai/conteudo/contaviral/guia/" alt="contaviral flow: collection, transcription, script, check, avatar and publishing" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔎 Only facts with a source</h3><p>Every fact or number must be in the transcript, with the literal excerpt. Channel, date and title appear on screen. Laws, ordinances, tax rates, deadlines and amounts only go in as the channel said them.</p></div>
     <div class="card"><h3>📜 A proposal is not a rule</h3><p>A bill, proposal or pending regulation appears as PROPOSTA (proposal), never as a rule in force. Everything is attributed to whoever said it; no "do this" for your case: every case is different, talk to your accountant.</p></div>
@@ -173,7 +173,7 @@
   <div class="grid g3" style="margin-top:26px">
     <div class="card"><div class="num">1</div><h3>Collection and transcription</h3><p>Lists the videos from the channels in <code>canais.json</code> (metadata only, yt-dlp), picks the most viewed from each channel first (up to 3 per channel, never repeating a video already used and skipping videos/lives over 75 min), takes the YouTube caption and, if there isn't one, downloads the audio and transcribes it locally (arckhevoz, Whisper large-v3).</p></div>
     <div class="card"><div class="num">2</div><h3>Script</h3><p><code>claude -p</code> reads the transcripts and writes <code>base.md</code> (each fact, who said it, the video and the literal excerpt), <code>roteiro.json</code> (lines and visuals) and <code>legenda.txt</code>.</p></div>
-    <div class="card"><div class="num">3</div><h3>Check</h3><p><code>auto/checar.py</code> checks the excerpts against the transcript, numbers spelled out in words in the speech, at least 5 topics, the notice "Não substitui orientação de um contador." (It does not replace guidance from an accountant.) and the https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai CTA. If it fails: it goes back once for correction.</p></div>
+    <div class="card"><div class="num">3</div><h3>Check</h3><p><code>auto/checar.py</code> checks the excerpts against the transcript, numbers spelled out in words in the speech, at least 5 topics, the notice "Não substitui orientação de um contador." (It does not replace guidance from an accountant.) and the https://linnoff88-dev.github.io/arckhe-ai/ CTA. If it fails: it goes back once for correction.</p></div>
     <div class="card"><div class="num">4</div><h3>Avatar</h3><p>HeyGen generates ARCKHÉ's avatar through the studio (subscription). If it fails, a version with ARCKHÉ's photo and voice comes out, which only goes to the bot.</p></div>
     <div class="card"><div class="num">5</div><h3>Video</h3><p><code>motor/palco.html</code> is rendered frame by frame by Playwright, with counters, stamps and the source on screen. The image is the thumbnail of the channel's video.</p></div>
     <div class="card"><div class="num">6</div><h3>Publishing</h3><p>On the schedule, the finished video first goes to bot v3 as a preview; at 13:00 <code>auto/publicar-pendente.sh</code> publishes it to YouTube ARCKHÉ TIA (lives2) through <code>yt-pubx</code> and sends the link to the bot.</p></div>
@@ -192,7 +192,7 @@
 <section id="canais"><div class="wrap">
   <span class="chip">The 10 channels</span>
   <h2>Who contaviral follows</h2>
-  <p class="sub">Chosen on 10/27/2026 from ARCKHÉ's list, by our own measurement (yt-dlp, median views of the last 15 videos, active channel with spoken content). Inactive channels, civil-service exam channels, political channels and channels selling "pay less tax" were left out. Details in <a href="https://github.com/linnoff88-dev/contaviral/blob/main/pesquisa/canais.md" target="_blank" rel="noopener"><code>pesquisa/canais.md</code></a> (in Portuguese).</p>
+  <p class="sub">Chosen on 10/27/2026 from ARCKHÉ's list, by our own measurement (yt-dlp, median views of the last 15 videos, active channel with spoken content). Inactive channels, civil-service exam channels, political channels and channels selling "pay less tax" were left out. Details in <a href="https://github.com/linnoff88-dev/arckhe-contaviral/blob/main/pesquisa/canais.md" target="_blank" rel="noopener"><code>pesquisa/canais.md</code></a> (in Portuguese).</p>
   <div class="grid g3">
     <div class="card"><h3>🏪 MEI and Simples</h3><p>Central do Microempreendedor, Sua Contadora, Gerando Empreendedores and Tenha Renda: the MEI revenue limit, deadlines, Simples Nacional and what the Receita (Brazil's federal tax authority) is changing.</p></div>
     <div class="card"><h3>🏛️ Tax Reform</h3><p>Flávia Holanda Gaeta (tax theses and IBS/CBS), Professor Fellipe Guerra (the Reform and Simples) and Paulo Henrique Pêgas (the "3MIN com Pêgas" series, on the IPECRJ TV channel).</p></div>
@@ -222,12 +222,12 @@
     <h3>Download the project and its siblings</h3>
     <p>contaviral lives in <code>~/projetos/contaviral</code> and uses public ARCKHÉ projects next to it. It also needs <code>yt-dlp</code>, <code>ffmpeg</code>, <code>node</code> and <code>claude</code> logged in with the subscription.</p>
     <pre><span class="k">cd</span> ~/projetos
-<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/contaviral</span>
+<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-contaviral</span>
 <span class="k">for</span> r <span class="k">in</span> arckhevoz yt-pubx cardshorts explicavideos refazvideo eventosextremospub; <span class="k">do</span>
   <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/$r</span>
 <span class="k">done</span>
 <span class="k">cd</span> ~/projetos/contaviral/motor &amp;&amp; <span class="k">npm install</span> playwright &amp;&amp; <span class="k">npx playwright install</span> chromium   <span class="c"># render: Playwright + Chromium (the motor/node_modules link is not in the clone)</span></pre>
-    <p>Each sibling has its own README with the setup: the channel credentials in <a href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">yt-pubx</a>, the Telegram bot in <a href="https://github.com/linnoff88-dev/refazvideo" target="_blank" rel="noopener">refazvideo</a>, the HeyGen studio profile and the virtual screen in <a href="https://github.com/linnoff88-dev/explicavideos" target="_blank" rel="noopener">explicavideos</a>, transcription in <a href="https://github.com/linnoff88-dev/arckhevoz" target="_blank" rel="noopener">arckhevoz</a> and the voice in <a href="https://github.com/linnoff88-dev/cardshorts" target="_blank" rel="noopener">cardshorts</a>. The test in step 3 already needs arckhevoz, cardshorts and refazvideo; publishing needs all of them. For the photo test, cardshorts must be installed with the <code>nei</code> voice (Chatterbox, on the GPU), as in its README.</p>
+    <p>Each sibling has its own README with the setup: the channel credentials in <a href="https://github.com/linnoff88-dev/arckhe-yt-pubx" target="_blank" rel="noopener">yt-pubx</a>, the Telegram bot in <a href="https://github.com/linnoff88-dev/arckhe-refazvideo" target="_blank" rel="noopener">refazvideo</a>, the HeyGen studio profile and the virtual screen in <a href="https://github.com/linnoff88-dev/arckhe-explicavideos" target="_blank" rel="noopener">explicavideos</a>, transcription in <a href="https://github.com/linnoff88-dev/arckhe-ai" target="_blank" rel="noopener">arckhevoz</a> and the voice in <a href="https://github.com/linnoff88-dev/arckhe-cardshorts" target="_blank" rel="noopener">cardshorts</a>. The test in step 3 already needs arckhevoz, cardshorts and refazvideo; publishing needs all of them. For the photo test, cardshorts must be installed with the <code>nei</code> voice (Chatterbox, on the GPU), as in its README.</p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
     <h3>Choose the channels</h3>
@@ -282,7 +282,7 @@
     <div class="card"><h3>📜 A proposal is not a rule</h3><p>A bill, proposal or pending regulation appears as PROPOSTA (proposal). Laws, ordinances, tax rates and deadlines only as the channel said them.</p></div>
     <div class="card"><h3>⚖️ Politics without sides</h3><p>Government, Congress and elections: everything is attributed to whoever said it, with no opinion from ARCKHÉ.</p></div>
     <div class="card"><h3>🚫 No advertising</h3><p>The influencer's course, mentoring, accounting firm or software don't go in, and "pay less tax" never becomes a headline.</p></div>
-    <div class="card"><h3>🗣️ ARCKHÉ's tone and CTA</h3><p>Spoken in ARCKHÉ's tone (addressing the viewer as "você"), with numbers spelled out in words. At the end, a question to comment on and the https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai CTA.</p></div>
+    <div class="card"><h3>🗣️ ARCKHÉ's tone and CTA</h3><p>Spoken in ARCKHÉ's tone (addressing the viewer as "você"), with numbers spelled out in words. At the end, a question to comment on and the https://linnoff88-dev.github.io/arckhe-ai/ CTA.</p></div>
   </div>
 </div></section>
 
@@ -290,8 +290,8 @@
   <div class="wrap">
     <div class="pill">yt-dlp + Whisper</div><div class="pill">Claude Code</div><div class="pill">Playwright + ffmpeg</div><div class="pill">HeyGen (studio)</div>
     <p style="margin-top:18px">contaviral · does not replace guidance from an accountant · quoted content belongs to the original channels · MIT license ·
-      <a href="https://github.com/linnoff88-dev/contaviral">linnoff88-dev/contaviral</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai">ARCKHÉ.AI</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-contaviral">linnoff88-dev/contaviral</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ.AI</a></p>
   </div>
 </footer>
 

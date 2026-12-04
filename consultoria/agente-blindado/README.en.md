@@ -74,4 +74,4 @@ Python 3.10+, [Claude Code](https://docs.claude.com/claude-code) (for locks 3 an
 
 ## License
 
-MIT. Educational material by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).
+MIT. Educational material by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/).

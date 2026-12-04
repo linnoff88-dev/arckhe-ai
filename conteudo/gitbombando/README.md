@@ -1,11 +1,11 @@
 # gitbombando — Bombando no GitHub
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/gitbombando](https://github.com/linnoff88-dev/gitbombando) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/gitbombando](https://github.com/linnoff88-dev/arckhe-gitbombando) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![Bombando no GitHub](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
+[![Bombando no GitHub](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -23,7 +23,7 @@ ARCKHÉ.DEV no Telegram. É para quem quer saber o que está bombando em tecnolo
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/**
 
 ---
 

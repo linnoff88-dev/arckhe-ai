@@ -149,8 +149,8 @@ The emerging **llms.txt** standard provides AI crawlers with structured content 
 > Brief description
 
 ## Main sections
-- [Page title](url): Description
-- [Another page](url): Description
+- [Page title](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/claude-seo/): Description
+- [Another page](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/claude-seo/): Description
 
 ## Optional: Key facts
 - Fact 1

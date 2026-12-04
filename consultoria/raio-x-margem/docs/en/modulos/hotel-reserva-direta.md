@@ -17,7 +17,7 @@ The direct channel can win through:
 | Block | Purpose | Path A (ready-made) | Path B (open) |
 |---|---|---|---|
 | Booking engine | book and pay on the website | the property’s PMS or booking engine; compare available providers locally | for a small property: calendar + card processing or a supported local payment method + manual confirmation |
-| Consented guest list | contact people who have already stayed | check-in form with opt-in (paper or digital) | spreadsheet/CRM ([open alternatives](../ALTERNATIVAS-ABERTAS.md)) |
+| Consented guest list | contact people who have already stayed | check-in form with opt-in (paper or digital) | spreadsheet/CRM ([open alternatives](https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/)) |
 | Pre-arrival check-in | sell extras and collect opt-in | message 3 days before arrival with a link | custom form |
 | Guarantee | reduce no-shows | policy + deposit using a locally supported payment method | card payment or local instant payment; verify availability and terms locally ([payments](cobranca.md)) |
 | Preferred program test | see whether the added commission pays off | compare 2 months with and without the program, against the same period last year | channel spreadsheet |

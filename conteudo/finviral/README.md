@@ -1,11 +1,11 @@
 # finviral
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/finviral](https://github.com/linnoff88-dev/finviral) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/finviral](https://github.com/linnoff88-dev/arckhe-finviral) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![finviral — Radar Financeiro](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
+[![finviral — Radar Financeiro](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ O finviral é um sistema que faz, sozinho, vídeos curtos (9:16) sobre o que os 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/**
 
 ## Como funciona
 

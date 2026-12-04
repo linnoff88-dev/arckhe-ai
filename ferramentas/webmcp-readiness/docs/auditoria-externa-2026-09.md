@@ -447,7 +447,7 @@ setembro, virar a prova de que a formação entrega o que ensina.
 
 - [Memória e roadmap do produto](./memoria-e-roadmap-do-produto.md)
 - [Diagnóstico de estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
-- [Validação runtime do WebMCP no ARCKHÉ AI](./nota-validacao-runtime-webmcp-arckhe.md)
-- [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-arckhe.md)
+- [Validação runtime do WebMCP no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/)
+- [Estratégia de relevância do ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/)
 - [Relatório Semrush e monitoramento em IA](./relatorio-semrush-e-monitoramento-ia.md)
 - [Prompt reutilizável em português](./prompt-aplicar-webmcp-seo-aeo-geo.md)

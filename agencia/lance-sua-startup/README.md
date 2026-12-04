@@ -1,11 +1,11 @@
 # Lance sua Startup — seu produto em 59 sites de lançamento
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/lance-sua-startup](https://github.com/linnoff88-dev/lance-sua-startup) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/lance-sua-startup](https://github.com/linnoff88-dev/arckhe-lance-sua-startup) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![Lance sua Startup](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
+[![Lance sua Startup](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -19,7 +19,7 @@ Code com a extensão do Chrome e um e-mail só para os cadastros.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo + tabela com filtros): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
+Guia completo (landing + passo a passo + tabela com filtros): **https://linnoff88-dev.github.io/arckhe-ai/**
 
 ## O que tem no kit
 
@@ -50,7 +50,7 @@ Com orçamento 0 e sem selo (a ficha de exemplo), o plano hoje fica: **A = 22 ·
 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/lance-sua-startup && cd lance-sua-startup` | 🧠 você |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-lance-sua-startup && cd lance-sua-startup` | 🧠 você |
 | 2 | Ver os sites e filtros | `python3 lancar.py lista --agente --gratis` | ⚙️ script |
 | 3 | Testar com o exemplo | `python3 lancar.py plano --marca exemplo/marca.json --saida exemplo/trabalho` | ⚙️ script |
 | 4 | Preparar e-mail de cadastro, logo e capturas em `marca/` (ex.: `marca/logo-512.png`, `marca/captura-1.png`) | — | 🧠 você |
@@ -81,4 +81,4 @@ python3 scripts/junta_sites.py
 
 ## Licença
 
-MIT. Feito pelo [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).
+MIT. Feito pelo [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/).

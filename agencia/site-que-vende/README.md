@@ -1,11 +1,11 @@
 # site-que-vende
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/site-que-vende](https://github.com/linnoff88-dev/site-que-vende) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/site-que-vende](https://github.com/linnoff88-dev/arckhe-site-que-vende) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![site-que-vende](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
+[![site-que-vende](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,10 +17,10 @@ texto, cor, camadas, movimento e amostra grátis, e devolve um relatório com a 
 no seu agente de código. Vem com uma skill para o Claude Code, dois componentes de amostra grátis (quiz e
 calculadora) e um par de páginas de exemplo, uma ruim e uma boa.
 
-[Guia completo](https://linnoff88-dev.github.io/arckhe-ai/guia/) ·
-[Exemplo ruim](https://linnoff88-dev.github.io/arckhe-ai/site-que-vende/exemplos/ruim/) (0 de 5) ·
-[Exemplo bom](https://linnoff88-dev.github.io/arckhe-ai/site-que-vende/exemplos/bom/) (5 de 5) ·
-[Amostras](https://linnoff88-dev.github.io/arckhe-ai/site-que-vende/skill/site-que-vende/amostras/exemplo.html)
+[Guia completo](https://linnoff88-dev.github.io/arckhe-ai/) ·
+[Exemplo ruim](https://linnoff88-dev.github.io/arckhe-ai/) (0 de 5) ·
+[Exemplo bom](https://linnoff88-dev.github.io/arckhe-ai/) (5 de 5) ·
+[Amostras](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ## Os 5 padrões
 
@@ -37,7 +37,7 @@ Detalhes e números dos testes: [`cinco-padroes.md`](skill/site-que-vende/refere
 ## Usar em 2 minutos
 
 ```bash
-git clone https://github.com/linnoff88-dev/site-que-vende && cd site-que-vende
+git clone https://github.com/linnoff88-dev/arckhe-site-que-vende && cd site-que-vende
 cd skill/site-que-vende/scripts && npm install && npx playwright install chromium && cd -
 
 node skill/site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria

@@ -1,11 +1,11 @@
 # transformsite
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/transformsite](https://github.com/linnoff88-dev/transformsite) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/transformsite](https://github.com/linnoff88-dev/arckhe-transformsite) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![transformsite — seu site vira chat](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
+[![transformsite — seu site vira chat](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ O agente **responde citando a fonte** (ou diz "não sei" e passa para a equipe) 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/** · 🗺️ [Roadmap](ROADMAP.md)
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/** · 🗺️ [Roadmap](ROADMAP.md)
 
 > Inspiração: o **America.gov** (2026) juntou o conteúdo de ~29 mil sites do governo americano num único
 > ponto de entrada conversacional — primeiro perguntas com fonte, depois transações. O transformsite é a
@@ -42,7 +42,7 @@ formulários legados ──convert──► services/*.yaml ──► máquina d
 ## Instalação rápida (5 minutos)
 
 ```bash
-pipx install git+https://github.com/linnoff88-dev/transformsite      # ou: pip install .
+pipx install git+https://github.com/linnoff88-dev/arckhe-transformsite      # ou: pip install .
 ollama pull qwen3.6:35b-a3b && ollama pull bge-m3                # qualquer modelo instruct serve (ex.: qwen2.5:7b)
 
 transformsite init meubot --org "Minha Empresa" --url https://www.minhaempresa.com.br --contact atendimento@minhaempresa.com.br
@@ -126,7 +126,7 @@ Sobe com Docker Compose: **app + Ollama + Evolution API (WhatsApp) + Caddy (HTTP
 ## Piloto: ARCKHÉ.AI
 
 A pasta [`pilot/`](pilot/) é o projeto real usado para validar o framework com o site
-[https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai): 386 páginas → 1.512 trechos; com 73 perguntas de teste e LLM local,
+[https://linnoff88-dev.github.io/arckhe-ai/](https://linnoff88-dev.github.io/arckhe-ai/): 386 páginas → 1.512 trechos; com 73 perguntas de teste e LLM local,
 **92,6%** de respostas com fonte válida, **100%** de "não sei" fora do escopo, **100%** de injeção
 bloqueada, p95 de 2,6 s; **13/13** roteiros de conversa. Detalhes em [`pilot/RESULTADOS.md`](pilot/RESULTADOS.md).
 
@@ -137,4 +137,4 @@ uv venv && uv pip install -e '.[dev]'
 pytest -q                       # sem rede, LLM falso determinístico
 ```
 
-Licença MIT · feito pelo [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai) — conteúdo aberto e gratuito.
+Licença MIT · feito pelo [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/) — conteúdo aberto e gratuito.

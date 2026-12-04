@@ -1,6 +1,6 @@
 # Module (appointment-based services): A Full Calendar
 
-> Addresses **no-shows**, **appointments that never get booked**, **clients who do not return on time**, **platform fees for clients you already have**, and **front-desk staff stuck booking by hand**. Applies to all profiles in the standard “Appointment-Based Services” model (clinics, salons, barbershops, studios, pet shops, and more). See [docs/setores/servicos.md](../setores/servicos.md) for sector-specific rules, such as professional licensing and health-data requirements.
+> Addresses **no-shows**, **appointments that never get booked**, **clients who do not return on time**, **platform fees for clients you already have**, and **front-desk staff stuck booking by hand**. Applies to all profiles in the standard “Appointment-Based Services” model (clinics, salons, barbershops, studios, pet shops, and more). See [docs/setores/servicos.md](https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/) for sector-specific rules, such as professional licensing and health-data requirements.
 
 ## The five components
 
@@ -21,7 +21,7 @@
 
 ## Options
 
-**A — ready-made system:** Most appointment-booking systems in this sector offer confirmations and online booking. Compare options and prices in [docs/setores/servicos.md](../setores/servicos.md). Selection criteria: support for SMS and email reminders, a waitlist, export of {clientes}, and no commission on appointments from existing clients. Marketplace discovery fees can apply to new clients: for example, Fresha charges a one-time fee for new clients who discover a business through its marketplace; Booksy lists a $29.99 monthly price and a one-time 30% Boost fee for clients brought in through Boost; Treatwell UK lists a new-client commission for marketplace referrals, 0% commission on repeat bookings, and a 2.5% processing fee. Check the terms and current price for your country. [Market research](../../mercados/global-pesquisa-2026-10.md)
+**A — ready-made system:** Most appointment-booking systems in this sector offer confirmations and online booking. Compare options and prices in [docs/setores/servicos.md](https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/). Selection criteria: support for SMS and email reminders, a waitlist, export of {clientes}, and no commission on appointments from existing clients. Marketplace discovery fees can apply to new clients: for example, Fresha charges a one-time fee for new clients who discover a business through its marketplace; Booksy lists a $29.99 monthly price and a one-time 30% Boost fee for clients brought in through Boost; Treatwell UK lists a new-client commission for marketplace referrals, 0% commission on repeat bookings, and a 2.5% processing fee. Check the terms and current price for your country. [Market research](../../mercados/global-pesquisa-2026-10.md)
 
 **B — open minimum:** a business SMS/email account, a return-date spreadsheet, and card processing or a locally available instant-payment method. In the US, FedNow exists, but the research does not confirm a direct merchant payment setup or merchant cost; verify locally. In the UK and EEA, check Faster Payments / Pay by Bank and SEPA Instant availability with your provider. See [ALTERNATIVAS-ABERTAS.md](../../ALTERNATIVAS-ABERTAS.md).
 

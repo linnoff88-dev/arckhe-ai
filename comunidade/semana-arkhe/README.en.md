@@ -119,4 +119,4 @@ The post comes out in Portuguese: the section titles are written in `semana.py` 
 
 ## License
 
-MIT. Made by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).
+MIT. Made by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/).

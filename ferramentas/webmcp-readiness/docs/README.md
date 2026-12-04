@@ -8,8 +8,8 @@ como laboratório, mas não controla seu desenvolvimento ou publicação.
 
 1. [Memória e roadmap do produto](./memoria-e-roadmap-do-produto.md)
 2. [Relatório Semrush e monitoramento em plataformas de IA](./relatorio-semrush-e-monitoramento-ia.md)
-3. [Validação runtime do WebMCP no ARCKHÉ AI](./nota-validacao-runtime-webmcp-arckhe.md)
-4. [Estratégia de relevância do ARCKHÉ AI](./estrategia-relevancia-arckhe.md)
+3. [Validação runtime do WebMCP no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/)
+4. [Estratégia de relevância do ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/webmcp-readiness/)
 5. [Diagnóstico de estabilidade no Vercel](./diagnostico-estabilidade-vercel.md)
 6. [Plano do scanner WebMCP avançado](./plano-scanner-avancado.md)
 7. [Auditoria externa de setembro de 2026](./auditoria-externa-2026-09.md) — defeitos reproduzidos no scanner, desenho da nota, prompt em três camadas e plano de relevância do ARCKHÉ AI

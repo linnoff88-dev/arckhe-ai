@@ -54,12 +54,12 @@ título: (a tarefa, com verbo: "Faça…", "Monte…", "Rode…")
 por que: (1 frase: o que muda na vida de quem fizer)
 resultado: (o que a pessoa tem FUNCIONANDO no fim — não "assistiu o vídeo")
 tempo: (ex.: 40 minutos)
-link: (o guia ou o vídeo que leva até lá)
+https://linnoff88-dev.github.io/arckhe-ai/comunidade/semana-arkhe/exemplos/2026-11-08/: (o guia ou o vídeo que leva até lá)
 
 ## Seu caso → seu caminho
 | Seu caso | Veja |
 |---|---|
-| (ex.: Usa ChatGPT no dia a dia) | [título](link) |
+| (ex.: Usa ChatGPT no dia a dia) | [título](https://linnoff88-dev.github.io/arckhe-ai/comunidade/semana-arkhe/exemplos/2026-11-08/) |
 
 ## Pode ignorar
 - (novidade) — (por que dá para deixar para depois)

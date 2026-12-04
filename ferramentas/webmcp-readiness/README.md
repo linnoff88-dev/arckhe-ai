@@ -1,7 +1,7 @@
 # WebMCP Readiness
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/webmcp-readiness](https://github.com/linnoff88-dev/webmcp-readiness) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/webmcp-readiness](https://github.com/linnoff88-dev/arckhe-webmcp-readiness) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
@@ -110,7 +110,7 @@ npx vercel deploy --prod
 URLs com credenciais, protocolos diferentes de HTTP/HTTPS e endereços privados são bloqueados. Redirecionamentos dos arquivos públicos são revalidados, as respostas têm limite de tamanho e cada análise usa um novo contexto de navegador.
 
 Projeto independente do ecossistema ARCKHÉ, utilizado como laboratório pela
-[Formação WebMCP](https://linnoff88-dev.github.io/arckhe-ai/webmcp-1-formacao/).
+[Formação WebMCP](https://linnoff88-dev.github.io/arckhe-ai/).
 
 ## Descoberta entre sistemas
 

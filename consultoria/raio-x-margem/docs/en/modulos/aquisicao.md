@@ -33,7 +33,7 @@
 
 The same module, from the implementer’s perspective: `app/cacador.html` + `coletor/`.
 
-1. **Build a list** of businesses in the local area using open sources. The available registries differ by country: examples include Companies House in the UK, SIRENE in France, and ABN data in Australia. The US has no national business register; it has state registries and NAICS classifications. Verify local sources and terms before collecting data ([coletor/README.md](../../coletor/README.md)).
+1. **Build a list** of businesses in the local area using open sources. The available registries differ by country: examples include Companies House in the UK, SIRENE in France, and ABN data in Australia. The US has no national business register; it has state registries and NAICS classifications. Verify local sources and terms before collecting data ([coletor/README.md](https://linnoff88-dev.github.io/arckhe-ai/consultoria/raio-x-margem/)).
 2. **Enrich** the list by reading each restaurant’s own website (online ordering? messaging options? loyalty? marketplace links?), with optional AI available through the user’s subscription.
 3. **Manually check** details you should not collect automatically under applicable terms: Google rating and reviews, active Instagram account, and marketplace presence. Margin Hunter opens a ready-made search.
 4. **Score** with the package criteria (0–100, using only checked information; the clear bar shows the ceiling) and review **alerts** for cases where the business thesis may fail (business size or status, few reviews, delivery-only).

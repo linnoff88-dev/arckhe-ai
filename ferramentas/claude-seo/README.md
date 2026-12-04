@@ -1,16 +1,16 @@
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/claude-seo](https://github.com/linnoff88-dev/claude-seo) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/claude-seo](https://github.com/linnoff88-dev/arckhe-claude-seo) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 <!-- Updated: 2026-03-06 -->
 
-![Claude SEO](screenshots/cover-image.jpeg)
+![Claude SEO](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/claude-seo/)
 
 # Claude SEO
 
 Comprehensive SEO analysis skill for Claude Code. Covers technical SEO, on-page analysis, content quality (E-E-A-T), schema markup, image optimization, sitemap architecture, AI search optimization (GEO), and strategic planning.
 
-![SEO Command Demo](screenshots/seo-command-demo.gif)
+![SEO Command Demo](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/claude-seo/)
 
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-blue)](https://claude.ai/claude-code)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -63,7 +63,7 @@ claude
 
 **`/seo audit` — full site audit with parallel subagents:**
 
-![SEO Audit Demo](screenshots/seo-audit-demo.gif)
+![SEO Audit Demo](https://linnoff88-dev.github.io/arckhe-ai/ferramentas/claude-seo/)
 
 ## Commands
 

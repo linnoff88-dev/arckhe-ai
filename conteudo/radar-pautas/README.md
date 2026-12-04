@@ -1,11 +1,11 @@
 # radar-pautas
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/radar-pautas](https://github.com/linnoff88-dev/radar-pautas) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/radar-pautas](https://github.com/linnoff88-dev/arckhe-radar-pautas) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![radar-pautas — as 6 pautas de IA do dia](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
+[![radar-pautas — as 6 pautas de IA do dia](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/)
 
 **🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,12 +15,12 @@ O radar-pautas é um script que lê, de uma vez, cerca de 20 sites de notícias 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/**
 
 ## Usar
 
 ```bash
-git clone https://github.com/linnoff88-dev/radar-pautas ~/projetos/radar-pautas
+git clone https://github.com/linnoff88-dev/arckhe-radar-pautas ~/projetos/radar-pautas
 cd ~/projetos/radar-pautas
 python3 radar.py --dry          # olhar as 6 pautas sem gravar
 python3 radar.py --angulos      # gravar + manchete/gancho/formato em PT (Claude Code)

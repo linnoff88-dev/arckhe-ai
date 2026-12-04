@@ -77,4 +77,4 @@ python3 scripts/junta_sites.py
 
 ## License
 
-MIT. Made by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).
+MIT. Made by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/).

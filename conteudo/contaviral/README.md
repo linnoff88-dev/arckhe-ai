@@ -1,21 +1,21 @@
 # contaviral
 ## Proveniência (Provenance)
 
-Adaptado do projeto original [linnoff88-dev/contaviral](https://github.com/linnoff88-dev/contaviral) (licença MIT preservada). Rebranding ARCKHÉ AI.
+Adaptado do projeto original [linnoff88-dev/contaviral](https://github.com/linnoff88-dev/arckhe-contaviral) (licença MIT preservada). Rebranding ARCKHÉ AI.
 
 
 
-[![contaviral — radar contábil](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/guia/)
+[![contaviral — radar contábil](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-ai/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-O contaviral faz, sozinho, vídeos curtos (9:16) com o resumo do que os 10 maiores canais de contabilidade e tributos do YouTube disseram: novas leis e portarias, Reforma Tributária (IBS, CBS, Imposto Seletivo) e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, obrigações fiscais (SPED, notas), IA nos escritórios e oportunidades para contadores. Ele assiste aos vídeos por transcrição, separa os números e os fatos com a fonte de cada um e monta um vídeo com números grandes, carimbos (MUDOU A REGRA, PROPOSTA, PRAZO, ALERTA) e o Nei comentando (avatar). Proposta é tratada como proposta, política não tem lado e nada vira conselho: não substitui orientação de um contador. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. É irmão do [futviral](https://github.com/linnoff88-dev/futviral), do [advviral](https://github.com/linnoff88-dev/advviral), do [saudeviral](https://github.com/linnoff88-dev/saudeviral) e do [finviral](https://github.com/linnoff88-dev/finviral) (mesmo motor, outro tema).
+O contaviral faz, sozinho, vídeos curtos (9:16) com o resumo do que os 10 maiores canais de contabilidade e tributos do YouTube disseram: novas leis e portarias, Reforma Tributária (IBS, CBS, Imposto Seletivo) e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, obrigações fiscais (SPED, notas), IA nos escritórios e oportunidades para contadores. Ele assiste aos vídeos por transcrição, separa os números e os fatos com a fonte de cada um e monta um vídeo com números grandes, carimbos (MUDOU A REGRA, PROPOSTA, PRAZO, ALERTA) e o Nei comentando (avatar). Proposta é tratada como proposta, política não tem lado e nada vira conselho: não substitui orientação de um contador. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. É irmão do [futviral](https://github.com/linnoff88-dev/arckhe-futviral), do [advviral](https://github.com/linnoff88-dev/arckhe-advviral), do [saudeviral](https://github.com/linnoff88-dev/arckhe-saudeviral) e do [finviral](https://github.com/linnoff88-dev/arckhe-finviral) (mesmo motor, outro tema).
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-ai/**
 
 ## Os 10 canais
 

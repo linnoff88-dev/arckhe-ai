@@ -89,4 +89,4 @@ Nothing leaves the browser. The client's numbers stay in the local draft and in 
 
 ---
 
-An open project by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai) · [MIT](LICENSE) license · version 0.8.1
+An open project by [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/) · [MIT](LICENSE) license · version 0.8.1

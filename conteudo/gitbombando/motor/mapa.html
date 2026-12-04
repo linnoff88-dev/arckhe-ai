@@ -3,8 +3,8 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;900&family=JetBrains+Mono:wght@500;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/deck.gl@9.0.38/dist.min.js"></script>
-<script src="geo.js"></script>
-<script src="cena.js"></script>
+<script src="https://linnoff88-dev.github.io/arckhe-ai/conteudo/gitbombando/motor/"></script>
+<script src="https://linnoff88-dev.github.io/arckhe-ai/conteudo/gitbombando/motor/"></script>
 <style>
 :root{--red:#ff2a1f;--amb:#6C67BD;--blu:#5ec8ff;--ink:#0b0f14}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -272,7 +272,7 @@ const preload=[]; if(C.sat){ if(C.sat.base) preload.push(carregar(C.sat.base)); 
 (C.imagens||[]).forEach(m=>preload.push(carregar(m.src)));  // imagens extras, cada uma com bbox e janela de tempo
 (C.telas||[]).forEach(m=>preload.push(carregar(m.src)));
 (C.paineis||[]).forEach(m=>{ if(m.logo) preload.push(carregar(m.logo)); });
-(C.diagramas||[]).forEach(d=>(d.nos||[]).forEach(n=>{ const m=/src="([^"]+)"/.exec(n.ic||''); if(m) preload.push(carregar(m[1])); }));   // logo no nó (28/10/2026)    // fotos de tela cheia (sem isso o quadro 0 sai preto)
+(C.diagramas||[]).forEach(d=>(d.nos||[]).forEach(n=>{ const m=/src="https://linnoff88-dev.github.io/arckhe-ai/conteudo/gitbombando/motor/"]+)"/.exec(n.ic||''); if(m) preload.push(carregar(m[1])); }));   // logo no nó (28/10/2026)    // fotos de tela cheia (sem isso o quadro 0 sai preto)
 // ---- partículas de vento (estado sequencial; reconstruído se o tempo voltar)
 let PART=null, tPart=-1;
 function campo(x,y,h){ const V=C.vento; const g=V.grade; const i=(x-g.x0)/g.dx, j=(y-g.y0)/g.dy;

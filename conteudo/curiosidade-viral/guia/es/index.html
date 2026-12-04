@@ -105,9 +105,9 @@
 <a class="brand" href="#top"><span class="emoji">🧊</span> curiosidade-viral</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" rel="noopener" target="_blank">ARCKHÉ.AI</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ.AI</a>
 <span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#oque">Qué es</a>
@@ -117,7 +117,7 @@
 <a class="sec" href="#licoes">Lecciones</a>
 <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
 <button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/curiosidade-viral" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-curiosidade-viral" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -129,7 +129,7 @@
 <p class="lead">Tú das la pregunta ("¿por qué el refrigerador calienta la cocina?"). La IA investiga con fuentes, escribe 4 ganchos, muestra el storyboard y solo después graba la voz y arma el video. Dos agentes se ocupan de la cuenta y los anuncios, sin gastar nada sin tu OK. No necesitas una tarjeta gráfica: sin ella, el reel sale con subtítulos y música.</p>
 <div class="cta">
 <a class="btn" href="#guia">Empezar la guía</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/curiosidade-viral" rel="noopener" target="_blank">Ver en GitHub</a>
+<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-curiosidade-viral" rel="noopener" target="_blank">Ver en GitHub</a>
 <a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-ai/conteudo/curiosidade-viral/videos/">Ver el video</a>
 </div>
 </div>
@@ -144,7 +144,7 @@
 <span class="chip">Qué es</span>
 <h2>Hacerse viral se volvió la parte fácil. El kit se encarga de las dos partes.</h2>
 <p class="sub">En un experimento real de una semana, una cuenta que empezó desde cero tuvo un reel con más de 4 millones de visualizaciones y llegó a cerca de 19 mil seguidores. Lo que marcó la diferencia después fue el modelo: qué ofrecer, cómo medir y quién decide.</p>
-<figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Las piezas del kit: gancho con 5 pruebas, storyboard, voz local, agente de la cuenta, agente de los anuncios, enlace por reel" loading="lazy" src="../assets/../capa/capa.png" style="width:100%;display:block"/></figure>
+<figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Las piezas del kit: gancho con 5 pruebas, storyboard, voz local, agente de la cuenta, agente de los anuncios, enlace por reel" loading="lazy" src="https://linnoff88-dev.github.io/arckhe-ai/conteudo/curiosidade-viral/guia/" style="width:100%;display:block"/></figure>
 <div class="grid g3">
 <div class="card"><h3>🎣 Gancho que supera 5 pruebas</h3><p>Lo extraño va primero, es algo de la persona, plantea una pregunta, se entiende a la primera y funciona sin sonido. Escribes 4 y los comparas de dos en dos.</p></div>
 <div class="card"><h3>🗂️ Storyboard antes de gastar</h3><p>Una ficha por escena con boceto, frases, duración y lo que se ve. La voz, las imágenes y el render solo empiezan después de que des tu "adelante".</p></div>
@@ -182,8 +182,8 @@
 <div class="card"><h3>Python 3 con numpy</h3><p>Para el verificador, el storyboard, los agentes y la música en código. En las versiones nuevas de Ubuntu/Debian, <code>pip</code> del sistema está bloqueado: usa el paquete del sistema.</p><pre><span class="k">sudo apt install</span> python3-numpy
 <span class="c"># en Mac: python3 -m pip install numpy</span></pre></div>
 <div class="card"><h3>Claude Code o Codex</h3><p>Escribe datos, ganchos, guion y escenas. Es quien "usa" la skill: las instrucciones que el kit le da a la IA.</p><pre><span class="k">claude</span>   <span class="c"># o: codex</span></pre></div>
-<div class="card"><h3>Voz local (opcional, requiere GPU)</h3><p>O <code>voz.py</code> usa Chatterbox (clona tu voz a partir de 10–20 s de audio) y Whisper (marca el tiempo de cada palabra), ejecutándose en una tarjeta gráfica NVIDIA. Indica dónde están con las variables de abajo. El worker de voz viene de <a href="https://github.com/linnoff88-dev/arckhevoz" target="_blank" rel="noopener">arckhevoz</a> (gratis): clónalo y sigue su README. ¿No tienes GPU? Omite la voz: el reel sale con subtítulos y música (<code>montar.py --sem-voz</code>).</p><pre><span class="k">export</span> CHATTERBOX_PYTHON=<span class="s">~/miniconda3/envs/chatterbox/bin/python3</span>
-<span class="k">export</span> ARCKHÉVOX_DIR=<span class="s">~/arckhevoz</span>   <span class="c"># carpeta con venv y Whisper: git clone https://github.com/linnoff88-dev/arckhevoz</span>
+<div class="card"><h3>Voz local (opcional, requiere GPU)</h3><p>O <code>voz.py</code> usa Chatterbox (clona tu voz a partir de 10–20 s de audio) y Whisper (marca el tiempo de cada palabra), ejecutándose en una tarjeta gráfica NVIDIA. Indica dónde están con las variables de abajo. El worker de voz viene de <a href="https://github.com/linnoff88-dev/arckhe-ai" target="_blank" rel="noopener">arckhevoz</a> (gratis): clónalo y sigue su README. ¿No tienes GPU? Omite la voz: el reel sale con subtítulos y música (<code>montar.py --sem-voz</code>).</p><pre><span class="k">export</span> CHATTERBOX_PYTHON=<span class="s">~/miniconda3/envs/chatterbox/bin/python3</span>
+<span class="k">export</span> ARCKHÉVOX_DIR=<span class="s">~/arckhevoz</span>   <span class="c"># carpeta con venv y Whisper: git clone https://github.com/linnoff88-dev/arckhe-ai</span>
 <span class="k">export</span> VC_VOZ=<span class="s">~/mi-voz.wav</span>   <span class="c"># obligatorio: TU voz (si no, busca la voz por defecto del autor)</span></pre></div>
 </div>
 </div></section>
@@ -194,7 +194,7 @@
 <div class="step"><div class="b">1</div><div>
 <h3>Instala</h3>
 <p>Activa la skill en Claude Code y Codex, ejecuta las pruebas y crea el tuyo <code>preferencias.md</code> (público y cierre).</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/curiosidade-viral.git</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-curiosidade-viral.git</span>
 <span class="k">cd</span> curiosidade-viral
 <span class="k">bash</span> instalar.sh</pre>
 </div></div>
@@ -335,8 +335,8 @@ Total proposto: 85/dia (teto 150).</pre>
 <div class="wrap">
 <div class="pill">Claude Code / Codex</div><div class="pill">HyperFrames</div><div class="pill">voz local</div><div class="pill">Python</div>
 <p style="margin-top:18px">curiosidade-viral · kit gratis de ARCKHÉ, licencia MIT ·
-      <a href="https://github.com/linnoff88-dev/curiosidade-viral">linnoff88-dev/curiosidade-viral</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai">ARCKHÉ.AI</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-curiosidade-viral">linnoff88-dev/curiosidade-viral</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ.AI</a></p>
 </div>
 </footer>
 <script>

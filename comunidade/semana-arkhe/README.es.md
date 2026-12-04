@@ -119,4 +119,4 @@ La publicación sale en portugués: los títulos de las secciones están en `sem
 
 ## Licencia
 
-MIT. Hecho por [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/arckhe-ai).
+MIT. Hecho por [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/).
