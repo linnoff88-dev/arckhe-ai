@@ -1,4 +1,76 @@
-<!doctype html> <html lang="pt-BR" class="dark"> <head> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>M3 — Escrita e Comunicação — IA para Não-Técnicos — ArckhÉ.AI Academy</title> <meta name="description" content="Como pensar e aplicar IA mesmo sem saber programar — o curso de entrada da ARCKHÉ AI Academy."> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
+<!doctype html> <html lang="pt-BR" class="dark"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>M3 — Escrita e Comunicação — IA para Não-Técnicos — ArckhÉ.AI Academy</title> <meta name="description" content="Como pensar e aplicar IA mesmo sem saber programar — o curso de entrada da ARCKHÉ AI Academy."> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
   primary: '#697B93',
   dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
-} } } }; </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#0a0e1a;color:#e8ecf7}.lesson{scroll-margin-top:80px}details summary{cursor:pointer;list-style:none}</style> </head> <body class="dark bg-dark-900 min-h-screen text-slate-200"> <header class="sticky top-0 z-30 border-b border-white/10 bg-dark-900/95 backdrop-blur"> <div class="max-w-4xl mx-auto px-5 py-3 flex items-center justify-between"> <a href="../../index.html" class="text-xs font-bold tracking-widest text-slate-400 hover:text-white">&larr; ARCKHÉ.AI ACADEMY</a> <span class="text-xs font-semibold" style="color:#697b93">IA para Não-Técnicos</span> </div> </header> <main class="max-w-4xl mx-auto px-5 py-10"> <div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">IA para Não-Técnicos</div> <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-2">M3 — Escrita e Comunicação</h1> <p class="text-slate-400 mb-8">Como pensar e aplicar IA mesmo sem saber programar — o curso de entrada da ARCKHÉ AI Academy.</p> <section class="lesson mb-12" id="a1"> <h2 class="text-2xl font-bold text-white mb-3">3.1 · E-mails, relatórios e mensagens</h2> <p class="text-slate-300 leading-relaxed mb-4">O trio mais rentável: (1) E-mail difícil — cole o contexto, peça 2 variantes com tons diferentes; (2) Relatório — cole os dados brutos, peça resumo executivo de 5 linhas + tabela; (3) Mensagem curta — 'reduza para 2 frases mantendo o pedido'. A IA nunca substitui sua assinatura de responsabilidade — só acelera o rascunho.</p> <div class="rounded-xl border border-white/10 bg-dark-800 p-4"><div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">PRÁTICA / ENTREGÁVEL</div><p class="text-sm text-slate-300">Use hoje: o próximo e-mail que você tiver preguiça de escrever sai da IA, sai de você revisado em 1 minuto.</p></div> </section> <section class="lesson mb-12" id="a2"> <h2 class="text-2xl font-bold text-white mb-3">3.2 · Texto profissional sem jargão</h2> <p class="text-slate-300 leading-relaxed mb-4">Peça: 'reescreva para uma pessoa inteligente que não é da área, sem jargão, mantendo a precisão'. É o princípio 'IA sem jargão' da ARCKHÉ aplicado à escrita: clareza não é simplificar demais — é escolher a palavra certa no nível certo de audiência.</p> <div class="rounded-xl border border-white/10 bg-dark-800 p-4"><div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">PRÁTICA / ENTREGÁVEL</div><p class="text-sm text-slate-300">Teste o 'teste da tia': seu texto final precisa ser entendido por alguém fora da área sem perguntas. Se precisar de 3 notas de rodapé, reescreva.</p></div> </section> <section class="lesson mb-12" id="a3"> <h2 class="text-2xl font-bold text-white mb-3">3.3 · 5 templates prontos para uso</h2> <p class="text-slate-300 leading-relaxed mb-4">(1) 'Pauta da semana' — cole notícias e peça 3 ângulos publicáveis; (2) 'Resposta a reclamação' — contexto + pedido de tom firme e solução; (3) 'Briefing para fornecedor' — escopo, prazos, critérios de aceite; (4) 'Ata de reunião em ações' — cole a transcrição e peça tabela tarefa/dono/prazo; (5) 'Post de autoridade' — conceito + exemplo + CTA.</p> <div class="rounded-xl border border-white/10 bg-dark-800 p-4"><div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">PRÁTICA / ENTREGÁVEL</div><p class="text-sm text-slate-300">Copie os 5 templates para um arquivo. Use 2 ainda esta semana.</p></div> </section> </main><footer class="max-w-4xl mx-auto px-5 py-10 flex flex-wrap gap-3 items-center justify-between border-t border-white/10 text-sm"> <a href="modulo-1-2.html" class="px-4 py-2 rounded-lg bg-dark-700 hover:bg-dark-600">&larr; Anterior</a> <a href="modulo-2-2.html" class="px-4 py-2 rounded-lg bg-primary/20 hover:bg-primary/30 text-primary">Próximo &rarr;</a> </footer> </body></html>
+} } } }; </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#0a0e1a;color:#e8ecf7}.lesson{scroll-margin-top:80px}details summary{cursor:pointer;list-style:none}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body class="dark bg-dark-900 min-h-screen text-slate-200"> <header class="sticky top-0 z-30 border-b border-white/10 bg-dark-900/95 backdrop-blur"> <div class="max-w-4xl mx-auto px-5 py-3 flex items-center justify-between"> <a href="../../index.html" class="text-xs font-bold tracking-widest text-slate-400 hover:text-white">&larr; ARCKHÉ.AI ACADEMY</a> <span class="text-xs font-semibold" style="color:#697b93">IA para Não-Técnicos</span> </div> </header> <main class="max-w-4xl mx-auto px-5 py-10"> <div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">IA para Não-Técnicos</div> <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-2">M3 — Escrita e Comunicação</h1> <p class="text-slate-400 mb-8">Como pensar e aplicar IA mesmo sem saber programar — o curso de entrada da ARCKHÉ AI Academy.</p> <section class="lesson mb-12" id="a1"> <h2 class="text-2xl font-bold text-white mb-3">3.1 · E-mails, relatórios e mensagens</h2> <p class="text-slate-300 leading-relaxed mb-4">O trio mais rentável: (1) E-mail difícil — cole o contexto, peça 2 variantes com tons diferentes; (2) Relatório — cole os dados brutos, peça resumo executivo de 5 linhas + tabela; (3) Mensagem curta — 'reduza para 2 frases mantendo o pedido'. A IA nunca substitui sua assinatura de responsabilidade — só acelera o rascunho.</p> <div class="rounded-xl border border-white/10 bg-dark-800 p-4"><div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">PRÁTICA / ENTREGÁVEL</div><p class="text-sm text-slate-300">Use hoje: o próximo e-mail que você tiver preguiça de escrever sai da IA, sai de você revisado em 1 minuto.</p></div> </section> <section class="lesson mb-12" id="a2"> <h2 class="text-2xl font-bold text-white mb-3">3.2 · Texto profissional sem jargão</h2> <p class="text-slate-300 leading-relaxed mb-4">Peça: 'reescreva para uma pessoa inteligente que não é da área, sem jargão, mantendo a precisão'. É o princípio 'IA sem jargão' da ARCKHÉ aplicado à escrita: clareza não é simplificar demais — é escolher a palavra certa no nível certo de audiência.</p> <div class="rounded-xl border border-white/10 bg-dark-800 p-4"><div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">PRÁTICA / ENTREGÁVEL</div><p class="text-sm text-slate-300">Teste o 'teste da tia': seu texto final precisa ser entendido por alguém fora da área sem perguntas. Se precisar de 3 notas de rodapé, reescreva.</p></div> </section> <section class="lesson mb-12" id="a3"> <h2 class="text-2xl font-bold text-white mb-3">3.3 · 5 templates prontos para uso</h2> <p class="text-slate-300 leading-relaxed mb-4">(1) 'Pauta da semana' — cole notícias e peça 3 ângulos publicáveis; (2) 'Resposta a reclamação' — contexto + pedido de tom firme e solução; (3) 'Briefing para fornecedor' — escopo, prazos, critérios de aceite; (4) 'Ata de reunião em ações' — cole a transcrição e peça tabela tarefa/dono/prazo; (5) 'Post de autoridade' — conceito + exemplo + CTA.</p> <div class="rounded-xl border border-white/10 bg-dark-800 p-4"><div class="text-xs font-bold tracking-widest mb-1" style="color:#697b93">PRÁTICA / ENTREGÁVEL</div><p class="text-sm text-slate-300">Copie os 5 templates para um arquivo. Use 2 ainda esta semana.</p></div> </section> </main><footer class="max-w-4xl mx-auto px-5 py-10 flex flex-wrap gap-3 items-center justify-between border-t border-white/10 text-sm"> <a href="modulo-1-2.html" class="px-4 py-2 rounded-lg bg-dark-700 hover:bg-dark-600">&larr; Anterior</a> <a href="modulo-2-2.html" class="px-4 py-2 rounded-lg bg-primary/20 hover:bg-primary/30 text-primary">Próximo &rarr;</a> </footer> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

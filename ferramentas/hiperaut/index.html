@@ -1,7 +1,38 @@
-<!doctype html> <html lang="pt-BR" class="dark"> <head> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Calculadora de Hiperautomação — ARCKHÉ AI Tools</title> <meta name="description" content="Descubra quanto o seu negócio deixa na mesa: calcule o potencial de hiperautomação (R$/mês), o ROI de 90 dias e os agentes recomendados. ARCKHÉ AI Tools."> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
+<!doctype html> <html lang="pt-BR" class="dark"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Calculadora de Hiperautomação — ARCKHÉ AI Tools</title> <meta name="description" content="Descubra quanto o seu negócio deixa na mesa: calcule o potencial de hiperautomação (R$/mês), o ROI de 90 dias e os agentes recomendados. ARCKHÉ AI Tools."> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
   primary: '#34d399',
   dark: { 900: '#0a0e1a', 800: '#0f1526', 700: '#1e293b', 600: '#334155' }
-} } } }; </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#0a0e1a;color:#e8ecf7}</style> </head> <body class="dark bg-dark-900 min-h-screen"> <header class="sticky top-0 z-30 border-b border-white/10 bg-dark-900/95 backdrop-blur"> <div class="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between"> <a href="../../index.html" class="text-xs font-bold tracking-widest text-slate-400 hover:text-white">&larr; ARCKHÉ.AI</a> <span class="text-xs font-semibold text-primary">ARCKHÉ AI TOOLS — CALCULADORA DE HIPERAUTOMAÇÃO</span> </div> </header> <main class="max-w-5xl mx-auto px-5 py-12"> <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-3">Quanto seu negócio deixa na mesa?</h1> <p class="text-slate-400 text-lg max-w-2xl mb-10">Calcule o potencial de hiperautomação da sua operação: R$/mês recuperáveis, ROI em 90 dias e os agentes recomendados. 100% no seu navegador — nada sai da página.</p> <div class="grid md:grid-cols-5 gap-6"> <section class="md:col-span-2 rounded-xl border border-white/10 bg-dark-800 p-5 h-fit"> <div class="text-xs font-bold tracking-widest text-primary mb-3">1 · SUA OPERAÇÃO</div> <div class="space-y-3 text-sm"> <div><label class="text-xs font-bold tracking-widest text-slate-400">FATURAMENTO MENSAL (R$)</label><input id="i-fat" type="number" value="80000" class="mt-1 w-full rounded-lg bg-dark-700 border border-white/10 px-3 py-2"></div> <div><label class="text-xs font-bold tracking-widest text-slate-400">PESSOAS NA EQUIPE</label><input id="i-pessoas" type="number" value="4" class="mt-1 w-full rounded-lg bg-dark-700 border border-white/10 px-3 py-2"></div> <div><label class="text-xs font-bold tracking-widest text-slate-400">CUSTO MENSAL POR PESSOA (R$, c/ encargos)</label><input id="i-custo" type="number" value="6000" class="mt-1 w-full rounded-lg bg-dark-700 border border-white/10 px-3 py-2"></div> </div> <div class="text-xs font-bold tracking-widest text-primary mt-6 mb-3">2 · TAREFAS REPETIDAS</div> <div id="tasks" class="space-y-3"></div> <button onclick="addTask()" class="mt-3 w-full rounded-lg border border-dashed border-white/20 py-2 text-xs text-slate-400 hover:border-primary/60 hover:text-primary">+ Adicionar tarefa</button> </section> <section class="md:col-span-3 space-y-5"> <button onclick="calc()" class="w-full rounded-xl bg-primary text-dark-900 font-extrabold py-4 text-lg hover:opacity-90">CALCULAR POTENCIAL &rarr;</button> <div id="out" class="rounded-xl border border-white/10 bg-dark-800 p-6 text-sm text-slate-400">Preencha os dados e clique em calcular. O resultado aparece aqui: economia mensal, ROI e agentes recomendados.</div> </section> </div> <section class="mt-14"> <h2 class="text-2xl font-bold text-white mb-2">Por que 'hiperautomação'?</h2> <p class="text-slate-400 text-sm max-w-3xl">Hiperautomação (o termo do ecossistema ARCKHÉ) é automatizar o máximo de processos com IA + agentes, mantendo o humano no 20% de decisão. A calculadora usa a régua conservadora do <a class="text-primary" href="https://linnoff88-dev.github.io/arckhe-ai/ferramentas/">Kit Empresa de IA</a>: cada tarefa libera apenas o percentual que um agente realista assume (70–90%), descontado o custo da plataforma. O número que sai é o <em>piso</em> da sua economia — não o teto.</p> </section> <footer class="mt-14 pt-6 border-t border-white/10 text-sm text-slate-500"> ARCKHÉ AI Tools — O Ecossistema de IA para o Futuro Inteligente · A versão completa (dashboard, relatórios recorrentes e agentes prontos) estará nos planos pagos da ARCKHÉ AI. </footer> </main> <script> const CATS = {
+} } } }; </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#0a0e1a;color:#e8ecf7}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body class="dark bg-dark-900 min-h-screen"> <header class="sticky top-0 z-30 border-b border-white/10 bg-dark-900/95 backdrop-blur"> <div class="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between"> <a href="../../index.html" class="text-xs font-bold tracking-widest text-slate-400 hover:text-white">&larr; ARCKHÉ.AI</a> <span class="text-xs font-semibold text-primary">ARCKHÉ AI TOOLS — CALCULADORA DE HIPERAUTOMAÇÃO</span> </div> </header> <main class="max-w-5xl mx-auto px-5 py-12"> <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-3">Quanto seu negócio deixa na mesa?</h1> <p class="text-slate-400 text-lg max-w-2xl mb-10">Calcule o potencial de hiperautomação da sua operação: R$/mês recuperáveis, ROI em 90 dias e os agentes recomendados. 100% no seu navegador — nada sai da página.</p> <div class="grid md:grid-cols-5 gap-6"> <section class="md:col-span-2 rounded-xl border border-white/10 bg-dark-800 p-5 h-fit"> <div class="text-xs font-bold tracking-widest text-primary mb-3">1 · SUA OPERAÇÃO</div> <div class="space-y-3 text-sm"> <div><label class="text-xs font-bold tracking-widest text-slate-400">FATURAMENTO MENSAL (R$)</label><input id="i-fat" type="number" value="80000" class="mt-1 w-full rounded-lg bg-dark-700 border border-white/10 px-3 py-2"></div> <div><label class="text-xs font-bold tracking-widest text-slate-400">PESSOAS NA EQUIPE</label><input id="i-pessoas" type="number" value="4" class="mt-1 w-full rounded-lg bg-dark-700 border border-white/10 px-3 py-2"></div> <div><label class="text-xs font-bold tracking-widest text-slate-400">CUSTO MENSAL POR PESSOA (R$, c/ encargos)</label><input id="i-custo" type="number" value="6000" class="mt-1 w-full rounded-lg bg-dark-700 border border-white/10 px-3 py-2"></div> </div> <div class="text-xs font-bold tracking-widest text-primary mt-6 mb-3">2 · TAREFAS REPETIDAS</div> <div id="tasks" class="space-y-3"></div> <button onclick="addTask()" class="mt-3 w-full rounded-lg border border-dashed border-white/20 py-2 text-xs text-slate-400 hover:border-primary/60 hover:text-primary">+ Adicionar tarefa</button> </section> <section class="md:col-span-3 space-y-5"> <button onclick="calc()" class="w-full rounded-xl bg-primary text-dark-900 font-extrabold py-4 text-lg hover:opacity-90">CALCULAR POTENCIAL &rarr;</button> <div id="out" class="rounded-xl border border-white/10 bg-dark-800 p-6 text-sm text-slate-400">Preencha os dados e clique em calcular. O resultado aparece aqui: economia mensal, ROI e agentes recomendados.</div> </section> </div> <section class="mt-14"> <h2 class="text-2xl font-bold text-white mb-2">Por que 'hiperautomação'?</h2> <p class="text-slate-400 text-sm max-w-3xl">Hiperautomação (o termo do ecossistema ARCKHÉ) é automatizar o máximo de processos com IA + agentes, mantendo o humano no 20% de decisão. A calculadora usa a régua conservadora do <a class="text-primary" href="https://linnoff88-dev.github.io/arckhe-ai/ferramentas/">Kit Empresa de IA</a>: cada tarefa libera apenas o percentual que um agente realista assume (70–90%), descontado o custo da plataforma. O número que sai é o <em>piso</em> da sua economia — não o teto.</p> </section> <footer class="mt-14 pt-6 border-t border-white/10 text-sm text-slate-500"> Arckhé Tools — O Ecossistema de IA para o Futuro Inteligente · A versão completa (dashboard, relatórios recorrentes e agentes prontos) estará nos planos pagos da Arckhé. </footer> </main> <script> const CATS = {
   conteudo: "Agente de Conteúdo (radar + fábrica de peças)",
   atendimento: "Agente de Atendimento (canal + escala humana)",
   vendas: "Agente de Vendas (qualificação + follow-up)",
@@ -63,4 +94,45 @@ function calc() {
   <div class="mb-4"><div class="text-xs font-bold tracking-widest text-slate-400 mb-2">AGENTES RECOMENDADOS</div><ul class="space-y-1.5 text-sm text-slate-300 list-disc pl-5">${top || "<li>Adicione tarefas para ver a recomendação</li>"}</ul></div>
   <div class="text-xs text-slate-500 mb-4">Premissas: custo/hora = ${(custoHora).toFixed(2)} R$ (equipe total ÷ 160h) · plataforma estimada R$ ${plat}/mês · porcentagem de absorção por tarefa informada por você.</div>
   <button onclick="navigator.clipboard.writeText('${resumo.replace(/'/g, "\\'")}').then(()=>alert('Resumo copiado! Cole na proposta.'))" class="rounded-lg bg-primary/20 text-primary text-xs font-bold px-4 py-2 hover:bg-primary/30">COPIAR RESUMO PARA A PROPOSTA</button>`;
-} </script> </body> </html> 
+} </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
