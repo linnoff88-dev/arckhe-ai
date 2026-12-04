@@ -1,105 +1,7 @@
-<!doctype html>
-<html lang="pt-BR" class="dark">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARCKHÉ AI Expert — Mapa de Negócios com IA</title>
-<meta name="description" content="12 modelos de negócio com IA ranqueados, teste de 6 perguntas para achar o seu ponto de entrada e o plano de 90 dias. ARCKHÉ AI Expert.">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
+<!doctype html> <html lang="pt-BR" class="dark"> <head> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>ARCKHÉ AI Expert — Mapa de Negócios com IA</title> <meta name="description" content="12 modelos de negócio com IA ranqueados, teste de 6 perguntas para achar o seu ponto de entrada e o plano de 90 dias. ARCKHÉ AI Expert."> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
   primary: '#697B93',
   dark: { 900: '#0a0e1a', 800: '#0f1526', 700: '#1e293b', 600: '#334155' }
-} } } };
-</script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
-.ark-page{max-width:980px;margin:0 auto;padding:44px 20px}
-.ark-page a.top{color:#7dd3fc;font-size:14px;text-decoration:none}
-.ark-page h1{font-size:36px;margin:16px 0 6px;background:linear-gradient(90deg,#697B93,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
-.ark-page p.sub{color:#94a3b8;font-size:17px;margin:0}
-.ark-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:34px}
-.ark-card{display:block;background:#0f1526;border:1px solid #1e293b;border-radius:14px;padding:20px;text-decoration:none;color:#e8ecf7;transition:transform .15s,border-color .15s}
-.ark-card:hover{transform:translateY(-3px);border-color:#697B93}
-.ark-ct{font-weight:700;font-size:17px;margin-bottom:6px}
-.ark-cd{color:#94a3b8;font-size:14px;line-height:1.5}
-.ark-foot{margin-top:44px;font-size:13px;color:#475569;border-top:1px solid #1e293b;padding-top:14px}
-.ark-ext{font-size:11px;color:#697B93}
-</style>
-<style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
-.ark-page{max-width:980px;margin:0 auto;padding:44px 20px}
-.ark-page a.top{color:#7dd3fc;font-size:14px;text-decoration:none}
-.ark-page h1{font-size:36px;margin:16px 0 6px;background:linear-gradient(90deg,#697B93,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
-.ark-page p.sub{color:#94a3b8;font-size:17px;margin:0}
-.ark-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:34px}
-.ark-card{display:block;background:#0f1526;border:1px solid #1e293b;border-radius:14px;padding:20px;text-decoration:none;color:#e8ecf7;transition:transform .15s,border-color .15s}
-.ark-card:hover{transform:translateY(-3px);border-color:#697B93}
-.ark-ct{font-weight:700;font-size:17px;margin-bottom:6px}
-.ark-cd{color:#94a3b8;font-size:14px;line-height:1.5}
-.ark-foot{margin-top:44px;font-size:13px;color:#475569;border-top:1px solid #1e293b;padding-top:14px}
-.ark-ext{font-size:11px;color:#697B93}
-</style>
-</head>
-<body class="dark bg-dark-900 min-h-screen">
-<header class="sticky top-0 z-30 border-b border-white/10 bg-dark-900/95 backdrop-blur">
-<div class="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between">
-<a href="../index.html" class="text-xs font-bold tracking-widest text-slate-400 hover:text-white">&larr; ARCKHÉ.AI</a>
-<span class="text-xs font-semibold text-primary">ARCKHÉ AI EXPERT — MAPA DE NEGÓCIOS COM IA</span>
-</div>
-</header>
-
-<main class="max-w-5xl mx-auto px-5 py-12">
-<h1 class="text-4xl md:text-5xl font-extrabold text-white mb-3">Mapa de Negócios com IA</h1>
-<p class="text-slate-400 text-lg max-w-2xl mb-10">O pilar <strong class="text-white">ARCKHÉ AI Expert</strong> transforma você em freelancer/solopreneur de IA: 12 modelos ranqueados, um teste para achar o seu ponto de entrada e um plano de 90 dias. Sem equipe, sem fábrica — você + agentes de IA.</p>
-
-<div class="grid md:grid-cols-2 gap-4 mb-12" id="cards"></div>
-
-<section class="mb-14">
-<h2 class="text-2xl font-bold text-white mb-2">Qual é o seu? — Teste de 6 perguntas</h2>
-<p class="text-slate-400 mb-5">Responda com sinceridade; o mapa recomenda o ponto de entrada com melhor aderência.</p>
-<div id="quiz" class="rounded-xl border border-white/10 bg-dark-800 p-6 space-y-5"></div>
-<div id="quiz-result" class="hidden mt-5 rounded-xl border border-primary/40 bg-primary/10 p-6"></div>
-</section>
-
-<section class="mb-14">
-<h2 class="text-2xl font-bold text-white mb-2">Ofertas prontas por setor</h2>
-<p class="text-slate-400 mb-5">Copie a oferta, adapte os números para o seu setor e venda esta semana.</p>
-<div class="grid md:grid-cols-2 gap-4" id="ofertas"></div>
-</section>
-
-<section>
-<h2 class="text-2xl font-bold text-white mb-2">Plano de 90 dias</h2>
-<p class="text-slate-400 mb-5">O ritmo ARCKHÉ: oferta antes da perfeição, sistema antes da escala.</p>
-<a href="plano-90-dias.html" class="inline-block rounded-xl bg-primary/20 text-primary font-semibold px-6 py-3 hover:bg-primary/30">Abrir o plano de 90 dias &rarr;</a>
-</section>
-
-<section style="margin-top:48px">
-  <h2 class="text-2xl font-bold text-white mb-2">Projetos empresariais do pilar</h2>
-  <p class="text-slate-400 mb-5">Atuação profissional, estratégia e entrega para clientes.</p>
-  <div class="ark-grid">
-    <a class="ark-card" href="ai-consult/">
-  <div class="ark-ct">AI Strategy Factory</div>
-  <div class="ark-cd">O curso da consultoria: pipeline que gera 19 entregáveis para uma empresa em minutos, por centavos.</div>
-</a>
-<a class="ark-card" href="https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/" target="_blank" rel="noopener">
-  <div class="ark-ct">Builder ou Engineer: chegue pronto na próxima vaga de IA <span class="ark-ext">&#8599;</span></div>
-  <div class="ark-cd">As empresas que mais usam IA já separam dois perfis de entrada: o AI Engineer, que constrói modelos e sistemas, e o AI Builder, que vem de qualquer área e usa a IA para resolver…</div>
-</a>
-  </div>
-</section>
-
-<footer class="mt-14 pt-6 border-t border-white/10 text-sm text-slate-500">
-ARCKHÉ AI Expert — O Ecossistema de IA para o Futuro Inteligente · Conteúdo ARCKHÉ (autoral) · <a href="../index.html" class="text-slate-400">voltar ao hub</a>
-</footer>
-</main>
-
-<script>
-const N = [
+} } } }; </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"> <style>:root{color-scheme:dark}*{box-sizing:border-box}.ark-page{max-width:980px;margin:0 auto;padding:44px 20px}.ark-page a.top{color:#7dd3fc;font-size:14px;text-decoration:none}.ark-page h1{font-size:36px;margin:16px 0 6px;background:linear-gradient(90deg,#697b93,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}.ark-page p.sub{color:#94a3b8;font-size:17px;margin:0}.ark-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:34px}.ark-card{display:block;background:#0f1526;border:1px solid #1e293b;border-radius:14px;padding:20px;text-decoration:none;color:#e8ecf7;transition:transform .15s,border-color .15s}.ark-card:hover{transform:translateY(-3px);border-color:#697b93}.ark-ct{font-weight:700;font-size:17px;margin-bottom:6px}.ark-cd{color:#94a3b8;font-size:14px;line-height:1.5}.ark-foot{margin-top:44px;font-size:13px;color:#475569;border-top:1px solid #1e293b;padding-top:14px}.ark-ext{font-size:11px;color:#697b93}</style> <style>:root{color-scheme:dark}*{box-sizing:border-box}.ark-page{max-width:980px;margin:0 auto;padding:44px 20px}.ark-page a.top{color:#7dd3fc;font-size:14px;text-decoration:none}.ark-page h1{font-size:36px;margin:16px 0 6px;background:linear-gradient(90deg,#697b93,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}.ark-page p.sub{color:#94a3b8;font-size:17px;margin:0}.ark-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:34px}.ark-card{display:block;background:#0f1526;border:1px solid #1e293b;border-radius:14px;padding:20px;text-decoration:none;color:#e8ecf7;transition:transform .15s,border-color .15s}.ark-card:hover{transform:translateY(-3px);border-color:#697b93}.ark-ct{font-weight:700;font-size:17px;margin-bottom:6px}.ark-cd{color:#94a3b8;font-size:14px;line-height:1.5}.ark-foot{margin-top:44px;font-size:13px;color:#475569;border-top:1px solid #1e293b;padding-top:14px}.ark-ext{font-size:11px;color:#697b93}</style> </head> <body class="dark bg-dark-900 min-h-screen"> <header class="sticky top-0 z-30 border-b border-white/10 bg-dark-900/95 backdrop-blur"> <div class="max-w-5xl mx-auto px-5 py-3 flex items-center justify-between"> <a href="../index.html" class="text-xs font-bold tracking-widest text-slate-400 hover:text-white">&larr; ARCKHÉ.AI</a> <span class="text-xs font-semibold text-primary">ARCKHÉ AI EXPERT — MAPA DE NEGÓCIOS COM IA</span> </div> </header> <main class="max-w-5xl mx-auto px-5 py-12"> <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-3">Mapa de Negócios com IA</h1> <p class="text-slate-400 text-lg max-w-2xl mb-10">O pilar <strong class="text-white">ARCKHÉ AI Expert</strong> transforma você em freelancer/solopreneur de IA: 12 modelos ranqueados, um teste para achar o seu ponto de entrada e um plano de 90 dias. Sem equipe, sem fábrica — você + agentes de IA.</p> <div class="grid md:grid-cols-2 gap-4 mb-12" id="cards"></div> <section class="mb-14"> <h2 class="text-2xl font-bold text-white mb-2">Qual é o seu? — Teste de 6 perguntas</h2> <p class="text-slate-400 mb-5">Responda com sinceridade; o mapa recomenda o ponto de entrada com melhor aderência.</p> <div id="quiz" class="rounded-xl border border-white/10 bg-dark-800 p-6 space-y-5"></div> <div id="quiz-result" class="hidden mt-5 rounded-xl border border-primary/40 bg-primary/10 p-6"></div> </section> <section class="mb-14"> <h2 class="text-2xl font-bold text-white mb-2">Ofertas prontas por setor</h2> <p class="text-slate-400 mb-5">Copie a oferta, adapte os números para o seu setor e venda esta semana.</p> <div class="grid md:grid-cols-2 gap-4" id="ofertas"></div> </section> <section> <h2 class="text-2xl font-bold text-white mb-2">Plano de 90 dias</h2> <p class="text-slate-400 mb-5">O ritmo ARCKHÉ: oferta antes da perfeição, sistema antes da escala.</p> <a href="plano-90-dias.html" class="inline-block rounded-xl bg-primary/20 text-primary font-semibold px-6 py-3 hover:bg-primary/30">Abrir o plano de 90 dias &rarr;</a> </section> <section style="margin-top:48px"> <h2 class="text-2xl font-bold text-white mb-2">Projetos empresariais do pilar</h2> <p class="text-slate-400 mb-5">Atuação profissional, estratégia e entrega para clientes.</p> <div class="ark-grid"> <a class="ark-card" href="ai-consult/"> <div class="ark-ct">AI Strategy Factory</div> <div class="ark-cd">O curso da consultoria: pipeline que gera 19 entregáveis para uma empresa em minutos, por centavos.</div> </a> <a class="ark-card" href="https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/" target="_blank" rel="noopener"> <div class="ark-ct">Builder ou Engineer: chegue pronto na próxima vaga de IA <span class="ark-ext">&#8599;</span></div> <div class="ark-cd">As empresas que mais usam IA já separam dois perfis de entrada: o AI Engineer, que constrói modelos e sistemas, e o AI Builder, que vem de qualquer área e usa a IA para resolver…</div> </a> </div> </section> <footer class="mt-14 pt-6 border-t border-white/10 text-sm text-slate-500"> ARCKHÉ AI Expert — O Ecossistema de IA para o Futuro Inteligente · Conteúdo ARCKHÉ (autoral) · <a href="../index.html" class="text-slate-400">voltar ao hub</a> </footer> </main> <script> const N = [
  {t:"Agência de Conteúdo com IA", d:"Fábrica de pautas + virais por nicho: radar diário, reels 9:16, carrossel e e-mail. Você entrega presença digital em escala.", e:"'Calendário de 30 dias de conteúdo + 5 reels prontos para o seu nicho' — pacote de entrada por mês.", f:2,r:5,v:2},
  {t:"Atendimento com Agentes por Setor", d:"Agente de WhatsApp/Telegram para clínicas, salões, imobiliárias e academias: agenda, confirmação, lista de espera, equipe no Telegram.", e:"'Atendente virtual 24/7 para sua clínica' — setup + assinatura mensal de manutenção.", f:3,r:5,v:3},
  {t:"SEO/GEO — Visibilidade para IAs", d:"Auditoria de prontidão para agentes de IA + otimização para Google/Bing/IAs: o cliente ser citado pelas respostas.", e:"'Diagnóstico de Visibilidade IA em 48h' — relatório + 10 correções prioritárias.", f:2,r:4,v:3},
@@ -168,7 +70,4 @@ function showResult() {
   r.innerHTML = `<div class="text-sm font-bold text-primary mb-1">Seu ponto de entrada recomendado</div>
   <div class="text-lg font-extrabold text-white mb-2">${NAMES[top[0]]} <span class="text-slate-500 text-sm">(topo: ${NAMES[top[1]]}, ${NAMES[top[2]]})</span></div>
   <p class="text-sm text-slate-300">Comece pela <a href="n${String(Object.keys(NAMES).indexOf(top[0])).padStart(2,"0")}.html" class="text-primary">oferta de entrada</a> do topo da sua lista, execute o <a href="plano-90-dias.html" class="text-primary">plano de 90 dias</a> e, ao ter 2 clientes, adicione o segundo modelo. A escada do mapa existe para você subir — não para começar no topo.</p>`;
-}
-</script>
-</body>
-</html>
+} </script> </body> </html> 
