@@ -103,22 +103,22 @@ function learningRecommendations(categories) {
     {
       category: "webmcp",
       title: "Formação WebMCP — Sites e Agentes do Zero ao Expert",
-      provider: "INEMA.CLUB",
-      url: "https://inematds.github.io/webmcp-1-formacao/",
+      provider: "ARCKHÉ.CLUB",
+      url: "https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/",
       reason: "Para transformar as correções WebMCP em uma implementação progressiva e segura."
     },
     {
       category: "geo",
       title: "AIV 2026 — AI Visibility como serviço",
-      provider: "INEMA.CLUB",
-      url: "https://inematds.github.io/aiv2026/guia/",
+      provider: "ARCKHÉ.CLUB",
+      url: "https://linnoff88-dev.github.io/arckhe-aiv2026/guia/",
       reason: "Para aprofundar SEO, AEO, GEO, evidências e presença nas respostas de IA."
     },
     {
       category: weakest[0],
-      title: "Curadoria de cursos e projetos INEMA",
-      provider: "INEMA PRO",
-      url: "https://www.inema.pro/",
+      title: "Curadoria de cursos e projetos ARCKHÉ",
+      provider: "ARCKHÉ PRO",
+      url: "https://www.arckhé.pro/",
       reason: "Para localizar a próxima formação pelo problema e pelo resultado desejado."
     }
   ];

@@ -3,7 +3,7 @@
 import process from 'node:process'
 import { chromium } from 'playwright-core'
 
-const targetUrl = process.argv[2] ?? 'https://www.inema.club/'
+const targetUrl = process.argv[2] ?? 'https://linnoff88-dev.github.io/arckhe-ai/'
 const executablePath = process.env.CHROME_PATH
 
 if (!executablePath) {
